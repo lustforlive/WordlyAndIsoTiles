@@ -1,0 +1,162 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:Wordly.Gui.ViewModels"
+             xmlns:conv="using:Avalonia.Data.Converters"
+             x:Class="Wordly.Gui.Views.FlashcardsView">
+
+  <ScrollViewer HorizontalScrollBarVisibility="Disabled">
+    <StackPanel Margin="12" Spacing="16">
+
+      <!-- Счётчики, селекторы и режимы: две строки, чтобы ничего не наезжало -->
+      <Grid ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto">
+        <StackPanel Grid.Column="0" Grid.Row="0" Orientation="Horizontal" Spacing="24" VerticalAlignment="Center">
+          <TextBlock FontSize="15">
+            <Run Text="Осталось: " /><Run Text="{Binding RemainingText}" FontWeight="Bold" />
+          </TextBlock>
+          <TextBlock FontSize="15">
+            <Run Text="Верно: " /><Run Text="{Binding SessionCorrectText}" FontWeight="Bold" />
+          </TextBlock>
+          <TextBlock FontSize="15">
+            <Run Text="Отвечено: " /><Run Text="{Binding SessionAnsweredText}" FontWeight="Bold" />
+          </TextBlock>
+        </StackPanel>
+        <StackPanel Grid.Column="1" Grid.Row="0" Orientation="Horizontal" Spacing="16" VerticalAlignment="Center">
+          <CheckBox Content="Проверять перевод вводом"
+                    IsChecked="{Binding TypeAnswerMode}"
+                    ToolTip.Tip="Вкл: печатаете перевод — приложение проверяет. Выкл: карточки-самопроверка «знаю/не знаю»" />
+          <CheckBox Content="Показывать слово первым"
+                    IsChecked="{Binding WordToFront}"
+                    IsVisible="{Binding ShowFlipCard}" />
+        </StackPanel>
+        <StackPanel Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="1" Orientation="Horizontal" Spacing="20" Margin="0,10,0,0">
+          <StackPanel Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
+            <TextBlock Text="Уровень новых слов:" VerticalAlignment="Center" FontSize="13" Opacity="0.8" />
+            <ComboBox ItemsSource="{x:Static vm:FlashcardsViewModel.LevelNames}"
+                      SelectedItem="{Binding WordLevel}" Width="86"
+                      ToolTip.Tip="CEFR-уровень новых слов: A1 — самые простые. Уровень накопительный: для B1 подходят слова A1, A2 и B1" />
+          </StackPanel>
+          <StackPanel Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
+            <TextBlock Text="Язык карточек:" VerticalAlignment="Center" FontSize="13" Opacity="0.8" />
+            <ComboBox SelectedIndex="{Binding LearningLanguageIndex}"
+                      ItemsSource="{x:Static vm:FlashcardsViewModel.LanguageNames}" Width="130"
+                      ToolTip.Tip="Какой язык учить. Ответ на карточке всегда вводится по-русски" />
+          </StackPanel>
+        </StackPanel>
+      </Grid>
+
+      <!-- Карточка: ввод перевода -->
+      <Border IsVisible="{Binding ShowTypingQuestion}"
+              Padding="32,40" CornerRadius="12" MinHeight="260"
+              Background="{DynamicResource SystemControlBackgroundAltHighBrush}"
+              BorderBrush="{DynamicResource SystemControlBorderBrush}" BorderThickness="1">
+        <StackPanel VerticalAlignment="Center" Spacing="14">
+          <TextBlock Text="{Binding CardBadge}" TextAlignment="Center" Opacity="0.55" FontSize="12" />
+          <TextBlock Text="{Binding FrontText}"
+                     FontSize="{Binding FrontFontSize}" FontWeight="Bold"
+                     TextAlignment="Center" TextWrapping="Wrap" />
+          <Button Content="🔊 Прослушать" Command="{Binding PlayAudioCommand}"
+                  HorizontalAlignment="Center" Padding="12,6" />
+          <TextBlock Text="{Binding PhoneticQuestionText}" TextAlignment="Center" Opacity="0.7"
+                     IsVisible="{Binding PhoneticQuestionText, Converter={x:Static conv:StringConverters.IsNotNullOrEmpty}}" />
+
+          <TextBox x:Name="AnswerBox" PlaceholderText="{Binding InputPlaceholder}"
+                   Text="{Binding InputText}" MaxWidth="420"
+                   HorizontalAlignment="Center" />
+
+          <TextBlock Text="{Binding HintText}" TextAlignment="Center" Opacity="0.6" FontSize="12"
+                     TextWrapping="Wrap" />
+
+          <StackPanel Orientation="Horizontal" Spacing="8" HorizontalAlignment="Center" Margin="0,6,0,0">
+            <Button Content="Проверить (Enter)" Command="{Binding CheckCommand}" Padding="18,8" />
+            <Button Content="Не знаю" Command="{Binding GiveUpCommand}" Padding="18,8"
+                    ToolTip.Tip="Показать ответ; слово вернётся в первую коробку. Если у слова ещё нет эталонного перевода — покажет английское определение" />
+          </StackPanel>
+        </StackPanel>
+      </Border>
+
+      <!-- Карточка: вердикт проверки -->
+      <Border IsVisible="{Binding ShowTypingFeedback}"
+              Padding="32,40" CornerRadius="12" MinHeight="260"
+              Background="{DynamicResource SystemControlBackgroundAltHighBrush}"
+              BorderBrush="{DynamicResource SystemControlBorderBrush}" BorderThickness="1">
+        <StackPanel VerticalAlignment="Center" Spacing="14">
+          <TextBlock Text="{Binding VerdictTitle}"
+                     FontSize="32" FontWeight="Bold"
+                     Foreground="{Binding VerdictBrush}"
+                     TextAlignment="Center" />
+          <TextBlock TextAlignment="Center" FontSize="15" Opacity="0.85"
+                     IsVisible="{Binding !ShowNoTranslationHint}">
+            <Run Text="Правильный ответ: " />
+            <Run Text="{Binding CorrectAnswerText}" FontWeight="Bold" />
+          </TextBlock>
+          <StackPanel IsVisible="{Binding ShowNoTranslationHint}" Spacing="8">
+            <TextBlock TextAlignment="Center" TextWrapping="Wrap" Opacity="0.9">
+              <Run Text="Определение: " FontWeight="SemiBold" />
+              <Run Text="{Binding DefinitionText}" />
+            </TextBlock>
+            <TextBlock Text="Перевод не найден в API — задайте его в карточке слова (вкладка «Мой словарь» → поле «Перевод»), и дальше карточка будет проверять по нему."
+                       TextAlignment="Center" Opacity="0.75" FontSize="12" TextWrapping="Wrap" />
+          </StackPanel>
+          <TextBlock Text="{Binding BoxText}" TextAlignment="Center" Opacity="0.7" FontSize="12" />
+          <Button Content="Далее (Enter)" Command="{Binding NextCommand}"
+                  HorizontalAlignment="Center" Padding="22,8" Margin="0,6,0,0" />
+        </StackPanel>
+      </Border>
+
+      <!-- Карточка: флип-режим самопроверки -->
+      <Border IsVisible="{Binding ShowFlipCard}"
+              Padding="32,40" CornerRadius="12" MinHeight="260"
+              Background="{DynamicResource SystemControlBackgroundAltHighBrush}"
+              BorderBrush="{DynamicResource SystemControlBorderBrush}" BorderThickness="1">
+        <StackPanel VerticalAlignment="Center" Spacing="14">
+          <TextBlock Text="{Binding FrontText}"
+                     FontSize="{Binding FrontFontSize}" FontWeight="Bold"
+                     TextAlignment="Center" TextWrapping="Wrap" />
+
+          <TextBlock Text="Вспомните ответ и нажмите «Перевернуть» (пробел)"
+                     TextAlignment="Center" Opacity="0.6" FontSize="12"
+                     IsVisible="{Binding !IsRevealed}" />
+
+          <StackPanel IsVisible="{Binding IsRevealed}" Spacing="10">
+            <Separator />
+            <TextBlock Text="{Binding RevealText}" FontSize="22" FontWeight="SemiBold"
+                       TextAlignment="Center" TextWrapping="Wrap" />
+            <TextBlock Text="{Binding PhoneticText}" TextAlignment="Center" Opacity="0.8"
+                       IsVisible="{Binding PhoneticText, Converter={x:Static conv:StringConverters.IsNotNullOrEmpty}}" />
+            <TextBlock Text="{Binding ExampleText}" TextAlignment="Center" Opacity="0.8" FontStyle="Italic"
+                       TextWrapping="Wrap"
+                       IsVisible="{Binding ExampleText, Converter={x:Static conv:StringConverters.IsNotNullOrEmpty}}" />
+          </StackPanel>
+
+          <TextBlock Text="{Binding BoxText}" TextAlignment="Center" Opacity="0.7" FontSize="12" />
+        </StackPanel>
+      </Border>
+
+      <!-- Пустая очередь -->
+      <Border IsVisible="{Binding !HasCards}"
+              Padding="32,40" CornerRadius="12" MinHeight="220"
+              Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+        <StackPanel VerticalAlignment="Center" Spacing="10">
+          <TextBlock Text="{Binding FrontText}" FontSize="24" FontWeight="SemiBold"
+                     TextAlignment="Center" TextWrapping="Wrap" />
+          <TextBlock Text="{Binding BoxText}" TextAlignment="Center" Opacity="0.8" TextWrapping="Wrap" />
+        </StackPanel>
+      </Border>
+
+      <!-- Кнопки управления -->
+      <StackPanel Orientation="Horizontal" Spacing="8" HorizontalAlignment="Center">
+        <Button Content="Начать сессию" Command="{Binding StartSessionCommand}" Padding="18,8" />
+        <!-- флип-режим -->
+        <Button Content="Перевернуть (Space)" Command="{Binding FlipCommand}"
+                IsVisible="{Binding ShowFlipCard}"
+                IsEnabled="{Binding !IsRevealed}" Padding="18,8" />
+        <Button Content="Знаю (1)" Command="{Binding KnowCommand}"
+                IsVisible="{Binding ShowFlipCard}"
+                IsEnabled="{Binding IsRevealed}" Padding="18,8" />
+        <Button Content="Не знаю (2)" Command="{Binding DontKnowCommand}"
+                IsVisible="{Binding ShowFlipCard}"
+                IsEnabled="{Binding IsRevealed}" Padding="18,8" />
+      </StackPanel>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

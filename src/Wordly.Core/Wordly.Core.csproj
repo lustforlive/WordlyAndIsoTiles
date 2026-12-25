@@ -1,0 +1,45 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Wordly.Core</RootNamespace>
+    <Description>Wordly core library: dictionary API clients, SQLite storage, Leitner spaced repetition, settings and state export/import. Reusable from Console, WPF, WinForms, MAUI, Avalonia or Web apps.</Description>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <!-- Копировать все зависимые сборки в bin (нужно для #r в Jupyter-ноутбуке) -->
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="sqlite-net-pcl" Version="1.9.172" />
+    <PackageReference Include="SQLitePCLRaw.bundle_green" Version="2.1.11" />
+    <!-- Явное обновление нативной библиотеки e_sqlite3: в 2.1.11 известная уязвимость GHSA-2m69-gcr7-jv3q -->
+    <PackageReference Include="SQLitePCLRaw.lib.e_sqlite3" Version="2.1.14" GeneratePathProperty="true" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <!-- RID платформы для нативных библиотек: RuntimeIdentifier или RID самой SDK -->
+    <_WordlyNativeRid Condition="'$(RuntimeIdentifier)' != ''">$(RuntimeIdentifier)</_WordlyNativeRid>
+    <_WordlyNativeRid Condition="'$(RuntimeIdentifier)' == ''">$(NETCoreSdkRuntimeIdentifier)</_WordlyNativeRid>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources/*.txt" />
+  </ItemGroup>
+
+  <Target Name="CopyNativeSqliteFlat" AfterTargets="Build">
+    <!--
+      Для Jupyter-ноутбука (#r на собранную DLL): .NET Interactive ищет нативные
+      библиотеки только в собственной папке, поэтому копируем e_sqlite3 текущей
+      платформы плоско в корень bin — оттуда его подхватывает резолвер в ноутбуке.
+    -->
+    <ItemGroup>
+      <_WordlyNativeSqlite Include="$(PkgSQLitePCLRaw_lib_e_sqlite3)/runtimes/$(_WordlyNativeRid)/native/*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(_WordlyNativeSqlite)" DestinationFolder="$(OutputPath)" SkipUnchangedFiles="true" />
+  </Target>
+
+</Project>

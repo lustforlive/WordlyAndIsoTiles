@@ -1,0 +1,22 @@
+## .NET MAUI / Visual Studio
+
+# Build results
+bin/
+obj/
+*.user
+*.suo
+
+# Visual Studio
+.vs/
+*.vspscc
+*.vssscc
+
+# Rider / VS for Mac
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

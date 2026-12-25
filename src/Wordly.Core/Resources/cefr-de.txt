@@ -1,0 +1,1262 @@
+# CEFR-словарь (de): Talhakasikci/cefr-vocabulary-dataset (свободно для учебных проектов)
+# Формат: слово<TAB>уровень<TAB>ipa<TAB>определение
+ab	A1	/ap/	beginning at that time or location; from
+abbiegen	B1	[ˈapbiːɡn̩]	to turn, to turn off [auxiliary sein]
+aber	A1	/ˈaːbɐ/	but; however; though
+abfahren	A1	[ˈapfaːrən]	to depart, to leave [auxiliary sein]
+abfliegen	A1	/ˈʔapˌfliːɡŋ̩/	to take off (from the ground), to fly away
+abgase	B1	/abgasə/	nominative/accusative/genitive plural of Abgas
+abgeben	A1	[ˈap.ɡeːbn̩]	to give up, relinquish, let go, concede, hand over, etc. (power, money, valuable objects, etc.)
+abheben	B1	/ˈʔapˌheːbm̩/	to lift off  to take off
+abholen	A1	/ˈʔaphoːln̩/	to collect, pick up or fetch someone or something
+abhängen	B1	/ˈʔaphɛŋən/	
+abhängig	B1	/ˈaphɛŋɪç/	dependent .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with von ‘on something’]
+ablehnen	B1	/ˈapleːnən/	to decline, refuse, reject, turn down
+abmachen	B1	/ˈapˌmaxn̩/	to agree on, to settle on, to make (an appointment)
+abnehmen	B1	/ˈapˌneːmən/	to take off (to remove something that is attached to something or on top of it)
+abonnieren	B1	/abɔˈniːʁən/	to subscribe
+absagen	B1	/ˈapzaːɡn̩/	to cancel, to call off (an activity or event)
+abschließen	A2	/ˈʔapʃliːsn̩/	to end, to finish or complete (one's studies, a task)
+abschreiben	B1	/ˈʔapʃʁaɪ̯bm̩/	to transcribe, copy (reproduce writing)
+absolut	B1	/ap.zoˈluːt/	absolute
+abstimmen	B1	/ˈapˌʃtɪmən/	to vote .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with über (+ accusative) ‘on a proposal or plan’]
+abwaschen	B1	/ˈapˌvaʃən/	to wash up (clean utensils, dishes, vegetables,  etc.)
+abwesend	B1	/ˈapˌveːzənt/	absent (being away from a place)
+abwärts	B1	/ˈapvɛʁt͡s/	downwards, downhill
+achten	B1	/ˈaxtən/	to care about, to pay attention to .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with auf (+ accusative)]
+achtung	A1	[ˈʔaχtʊŋ(k)]	attention
+aktiv	A2	[akˈtiːf]	active
+aktuell	A2	/akˈtu̯ɛl/	current, currently in action, live (in the sense of broadcasting)
+akzeptieren	B1	/ˌakt͡sɛpˈtiːʁən/	to accept, to approve, to take, to agree to (e.g. a proposal)
+allein	A1	/(ʔ)aˈlaɪn/	alone
+allerdings	B1	/ˈʔalɐdɪŋs/	but, however
+allgemein	B1	/ˌalɡəˈmaɪ̯n/	general (common, basic, usual), universal
+alltäglich	B1	/alˈtɛːklɪç/	everyday (representative of day-to-day life or operations)
+als	A2	/als/	at (approximately) the same moment, when, while, as
+also	A1	/ˈʔalzoː/	so, therefore
+alt	A1	/alt/	old
+alternativ	B1	/altəʁnatɪf/	alternative
+an	A1	/an/	on, upon, at, in, against
+analysieren	B1	/ˌanalyːˈziːʁən/	to analyze
+anbieten	A1	/ˈʔanbiːtn̩/	to offer, to provide .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone’ and accusative ‘something’]
+ander	B1	/ˈʔandər/	See anderer.
+andererseits	B1	[ˈandəʁɐzaɪ̯t͡s]	on the other hand
+anders	A2	/ˈandɐs/	different, differently
+anerkennen	B1	/ˈan.(ʔ)ɛrˌkɛnən/	to acknowledge, to recognize, to accept
+anfangen	A1	/ˈanˌfaŋən/	to begin; to commence
+anfangs	B1	[ˈanfaŋs]	initially, at the beginning
+angeben	B1	/ˈanˌɡeːbən/	to indicate, specify to state, supply, give, report (data, e.g. one’s details in a form, an answer in a survey, a source for a quote)
+angenehm	B1	/ˈʔanɡəˌneːm/	pleasant, pleasing
+anhaben	B1	/ˈanˌhaːbən/	to wear; to have on (a piece of clothing) see usage notes
+anklicken	A1	[ˈanˌklɪkn̩]	to click on (with a mouse)
+ankommen	A1	/ˈʔanˌkɔmən/	to arrive
+ankreuzen	A1	/ankʁɔɪtsən/	to cross, check, checkmark, tick off (mark with a cross)
+ankündigen	B1	/ˈankʏndɪɡn̩/	to announce
+anmachen	A1	/ˈanˌmaχən/	to switch on, to turn on (a lamp, a stove, an electronic device, etc.)
+anmelden	B1	/ˈʔanmɛldn̩/	to announce, declare
+annehmen	B1	/ˈa(n)ˌneːmən/	to assume, to suppose (as given)
+anrufen	A1	[ˈʔanʁuːfɱ̩]	to call, to ring  .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative or  dative or bei (+ dative) or in (+ dative) ]
+anschaffen	B1	/ˈanˌʃafən/	to get, to obtain in particular by bargain
+anschließen	B1	/ˈʔanʃliːsn̩/	to connect, to attach
+anschnallen	B1	/ˈanˌʃnalən/	to fasten someone's seatbelt
+ansehen	A2	/ˈʔanˌzeːən/	to look at, to have a look at
+ansprechen	B1	/ˈʔanʃpʁɛçn̩/	to speak to; to address
+anstellen	B1	/ˈʔanʃtɛln̩/	to queue, to line up
+antworten	A1	/ˈantvɔʁtn̩/	to answer, to reply .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with auf (+ accusative) ‘to a letter, question, etc.’ or dative ‘to someone’]
+arbeiten	A1	/ˈaʁbaɪ̯tən/	to work (to do a specific task by employing physical or mental powers) .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with an (+ dative)]
+arbeitslos	A1	/ˈaʁbaɪ̯tsloːs/	unemployed (having no work despite being willing to work)
+arm	A2	[aʁm]	poor (having little money)
+auch	A1	/aʊ̯x/	also, too, as well (in addition to whatever or whoever has previously been listed)
+auf	A1	/aʊ̯f/	.mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative] on, upon (positioned at the top of)
+aufgeben	B1	/ˈaʊ̯fˌɡeːbm̩/	to give up on (one's efforts)
+aufhalten	B1	/ˈʔaʊ̯fhaltn̩/	to halt, to stop; to hold (someone) up
+aufheben	B1	/ˈaʊ̯fˌheːbən/	to pick up (something lying on the ground)
+aufhören	A2	/ˈaʊ̯fˌhøːrən/	to listen up
+aufladen	B1	[ˈʔaʊ̯fˌlaːdn̩]	to load onto, to load up, to charge
+auflösen	B1	/ˈʔaʊ̯fløːzn̩/	to break up, dissipate, sever
+aufmachen	A2	/ˈaʊ̯fˌmaxən/	to open (a container, a door or window)
+aufmerksam	B1	[ˈaʊ̯fˌmɛʁkzaːm]	attentive, alert, observant
+aufnehmen	B1	/ˈʔaʊ̯fneːmən/	to pick up, lift up
+aufpassen	A2	[ˈaʊ̯fpasən]	to watch out, to be alert
+aufregen	B1	/ˈaʊ̯fˌʁeːɡn̩/	to excite; to upset
+aufregend	A2	/ˈaʊ̯fˌʁeːɡn̩t/	present participle of aufregen
+aufräumen	A2	[ˈʔaʊ̯fʁɔʏ̯mən]	to tidy up
+aufschreiben	B1	/ˈʔaʊ̯fʃʁaɪ̯bm̩/	to write down, mark down, to make a note (of something)
+aufstehen	A1	/ˈʔaufˌʃteːən/	to get up (move from a sitting or lying position to a standing position; to get up from bed) [auxiliary sein]
+auftreten	B1	[ˈʔaʊ̯ftʁeːtn̩]	to occur, appear, arise
+aufwachen	B1	[ˈʔaʊfˌvaxən]	to awake, to wake up
+aufwärts	B1	/ˈaʊ̯fvɛʁt͡s/	upwards, uphill
+aus	A1	/aʊ̯s/	out
+ausdrucken	B1	[ˈʔaʊ̯sdʁʊkŋ̩]	to print out
+auseinander	B1	[ˌaʊ̯sʔaɪ̯ˈnandɐ]	apart
+ausfallen	B1	/ˈaʊ̯sˌfalən/	to sortie, to sally
+ausfüllen	A1	/ˈaʊ̯sˌfʏlən/	to fill in; to fill completely; to take up
+ausgeben	A2	/ˈaʊ̯sɡeːbən/	to spend, to expend; to pay out .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘money, etc.’ and für (+ accusative) ‘on someone/something’]
+ausgebildet	B1	/ˈaʊ̯sɡəˌbɪldət/	past participle of ausbilden
+ausgehen	A2	/ˈʔaʊ̯sɡeːən/	to go out (to leave one's abode to go to public places)
+ausgezeichnet	B1	[ˈaʊ̯sɡəˌtsaɪ̯̯çnət]	past participle of auszeichnen
+ausländisch	A1	/aʊslɛndɪʃ/	foreign
+ausmachen	A1	/ˈʔaʊ̯smaxn̩/	to turn off, switch off
+auspacken	A2	/ˈaʊ̯sˌpakn̩/	to unbox, to unpack, to unwrap (a package, gift, etc.)
+ausreichen	B1	[ˈʔaʊ̯sˌʁaɪ̯çn̩]	to suffice
+ausreichend	B1	/ˈʔaʊ̯sˌʁaɪ̯çənt/	present participle of ausreichen
+ausrichten	B1	[ˈʔaʊ̯sʁɪçtn̩]	to align
+ausschließen	B1	[ˈʔaʊ̯sʃliːsn̩]	to exclude, to debar
+ausschließlich	B1	/aʊsʃliːslɪç/	exclusive
+aussehen	A1	/ˈaʊ̯sˌzeː.ən/	to look, seem .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with adjective ‘in a given state’ or wie (+ nominative) ‘like someone/something’]
+aussprechen	A2	/ˈaʊ̯sˌʃprɛçən/	to pronounce (sound a word, give it a pronunciation)
+aussteigen	A1	/ˈʔaʊ̯sʃtaɪ̯ɡŋ̩/	to exit, get off
+ausstellen	B1	/ˈʔaʊ̯sʃtɛln̩/	to exhibit, display
+austragen	A2	[ˈaʊsˌtʁaːɡən]	to (go from house to house and) deliver sth.,
+auswählen	B1	/ˈaʊ̯sˌvɛːlən/	to choose, to select, to pick
+ausziehen	B1	/ˈʔaʊ̯st͡siːən/	to move out, to vacate [auxiliary sein]
+automatisch	A1	/aʊtomatɪʃ/	automatic
+außen	B1	/ˈʔaʊ̯sn̩/	outside
+außer	A2	/ˈaʊ̯sɐ/	except; besides; apart from
+außerdem	A2	[ˈaʊ̯sɐdeːm]	in addition; furthermore, besides
+außerhalb	A2	/ˈaʊ̯sɐhalp/	outside (of), beyond
+backen	A2	/ˈbakən/	to bake; to roast
+baden	A1	/ˈbaːdn̩/	to bathe, to give a bath to or have a bath.
+bald	A1	/balt/	soon (near in time)
+bar	A1	/baʁ/	bare
+basteln	A2	/ˈbastəln/	to perform handicrafts or DIY, to build, to craft (especially something from paper, fabric, and related materials, by cutting, folding, gluing, etc., e.g. such objects as kites, lanterns, calendars, greeting cards),
+bauen	A2	[ˈbaʊ̯ən]	to build, to construct
+beachten	B1	/bəˈʔaχtn̩/	to note, notice, observe
+beantragen	B1	[bəˈʔantʁaːɡŋ̩]	to apply for
+beantworten	A2	/bəˈʔantˌvɔɐ̯tn̩/	to answer (a question)
+bedeuten	A1	/bəˈdɔɪ̯tn̩/	to imply, to mean, to signify, to indicate, to spell, to betoken
+bedienen	B1	[bəˈdiːnən]	to serve
+beeinflussen	B1	/bəˈʔaɪ̯nflʊsn̩/	to influence
+beenden	A2	[bəˈʔɛndn̩]	to finish, to complete, to (bring/put to an) end
+befreit	B1	/bəˈfʁaɪ̯t/	past participle of befreien
+befriedigend	B1	/bəfʁiːdɪgənd/	present participle of befriedigen
+begegnen	B1	/bəˈɡeː.ɡnən/	meet, to encounter, to come across [with dative ‘someone/something’]
+begeistert	B1	/bəˈɡaɪ̯stɐt/	past participle of begeistern
+beginnen	A1	/bəˈɡɪnən/	to begin; to commence; to be started
+begleiten	B1	/bəˈɡlaɪ̯tən/	to accompany
+begrenzt	B1	/bəˈɡʁɛnt͡st/	past participle of begrenzen
+begründen	A2	[bəˈɡʁʏn(d)n̩]	to justify, to explain (to give a reason for a chosen course of action) .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with mit (+ dative) ‘by doing something, with an argument’]
+begrüßen	B1	/bəˈɡʁyːsən/	to welcome .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘someone’]
+behalten	B1	[bəˈhaltn̩]	to keep, to retain (money, items, etc. in one's possession)
+behandeln	B1	[bəˈhandl̩n]	to treat (medicinally)
+behaupten	B1	/bəˈhaʊ̯ptən/	to claim, maintain, assert
+behindern	B1	/bəˈhɪndɐn/	to hinder, to impede, to obstruct
+bei	A1	/baɪ̯/	by, near
+beide	A1	/ˈbaɪ̯də/	both
+beinahe	B1	/baɪ̯ˈnaːə/	almost; nearly
+beißen	B1	/ˈbaɪ̯sən/	to bite
+bekannt	A1	/bəˈkant/	past participle of bekennen
+bekommen	A1	/bəˈkɔmən/	to receive; to get [auxiliary haben]
+beleidigen	B1	/bəlaɪdɪgən/	to offend, to insult, to annoy
+beliebt	A2	/bəˈliːpt/	past participle of belieben
+bemerken	B1	/bəˈmɛʁkən/	to notice, to perceive
+benutzen	A1	[bəˈnʊtsn̩]	to make use (of)
+benötigen	B1	/bəˈnøːtɪɡən/	to need, to require
+beobachten	B1	/bəˈoːbaxtən/	to watch, to observe
+bequem	A2	/bəˈkveːm/	comfortable, convenient
+beraten	A2	[bəˈʁaːtn̩]	to discuss
+berechnen	B1	/bəˈrɛçnən/	to calculate
+bereit	B1	/bəˈʁaɪ̯t/	ready .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with für (+ accusative) or auf (+ accusative) ‘for something’ or zu (+ infinitive) ‘to do something’]
+bereits	B1	[bəˈʁaɪ̯ts]	already
+berichten	A2	/bəˈʁɪçtən/	to relate, to tell, to give an account of
+beruflich	B1	/bəʁʊflɪç/	professional
+berufstätig	B1	/bəˈʁuːfsˌtɛːtɪç/	employed
+beruhigen	B1	/bəˈʁuːiɡən/	to calm down, to quiet
+berühmt	A2	[bəˈʁyːmtʰ]	past participle of berühmen
+beschließen	B1	/bəˈʃliːsən/	to conclude, end; to terminate
+beschreiben	A2	/bəˈʃʁaɪ̯bm̩/	to describe
+beschränken	B1	/ˈbəˌʃʁɛŋkn̩/	to limit; to restrict .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘someone/something’ and auf (+ accusative) ‘to something’]
+beschädigen	B1	/bəˈʃɛːdiɡən/	to damage
+beschäftigen	B1	[ˌbəˈʃɛftɪɡən]	to occupy, to keep occupied, to employ, to engage (possess or use the time, capacity or service of)
+besetzen	B1	/bəˈzɛtsən/	to occupy
+besetzt	A1	[bəˈzɛtst]	past participle of besetzen
+besichtigen	A1	/bəˈzɪçtɪɡən/	to visit (a city, tourist site, monument etc.)
+besitzen	B1	/bəˈzɪtsən/	to own, to possess
+besonders	A2	[bəˈzɔndɐs]	especially, particularly
+besorgen	B1	/bəsoʁgən/	to deal, to manage, to procure
+besprechen	B1	/bəˈʃpʁɛçən/	to discuss (to converse or debate concerning a particular topic)
+besser	A1	/ˈbɛsɐ/	comparative degree of gut; better
+bestehen	A2	/bəˈʃteːən/	to succeed, to pass (an exam)
+bestellen	A1	/bəˈʃtɛlən/	to order (e.g. food at a restaurant, items for delivery)
+bestimmt	B1	[bəˈʃtɪmt]	past participle of bestimmen (“to determine”)
+bestrafen	B1	/bəˈʃtʁaːfən/	to punish
+bestätigen	A2	/bəˈʃtɛːtɪɡən/	to confirm, to corroborate
+besuchen	A1	/bəˈzuːxn̩/	to visit, to see
+betreuen	B1	/bəˈtʁɔɪ̯ən/	to look after; to take care
+betrunken	B1	/bəˈtʁʊŋkŋ̩/	past participle of betrinken
+betrügen	B1	/bəˈtryːɡən/	to deceive (usually deliberately)
+bevor	B1	/bəˈfoːr/	before
+bewegen	B1	/bəˈveːɡən/	to motivate; to persuade; to prompt (someone or something to do something); to make (someone or something to do something); to induce; to get (someone or something to do something)
+beweisen	B1	/bəˈvaɪ̯zən/	to prove
+bewölkt	A2	[bəˈvœlkt]	past participle of bewölken
+bezahlen	A1	/bəˈtsaːlən/	to pay, give money
+bieten	B1	/ˈbiːtən/	to offer; to present
+billig	A1	[ˈbɪlɪç]	appropriate, meet, fair
+bis	A1	/bɪs/	until
+bisher	B1	/bɪsˈheːɐ̯/	so far, until now, as yet
+bisschen	A1	/ˈbɪsçən/	(a) bit; (a) little
+bitte	A1	/ˈbɪtə/	please, if you please (used to make a polite request or affirm an offer)
+bitten	A1	/ˈbɪtn̩/	to ask, to beg, to plead, to bid, to request .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[ with accusative or bei (+ dative) ‘someone’, along with um (+ accusative) ‘for something, e.g. help, understanding, pardon, the next dance, etc.’; or  with accusative ‘someone’ and accusative ‘for something’; or with accusative ‘someone’, along with zu (+ infinitive) ‘to do something’ or dass (+ clause) ‘that someone do something’]
+bitter	A1	/ˈbɪ.tɐ/	bitter
+blass	B1	/blas/	pale
+bleiben	A1	/ˈblaɪ̯bən/	to remain (to continue to be)
+blind	B1	/blɪnt/	blind
+blitzen	B1	/blɪtsən/	to lighten
+blond	A2	/blɔnt/	blond; fair; unlike English, not commonly used of anything other than hair (except beer, see hereunder)
+bloß	B1	/bloːs/	mere, sole
+bluten	B1	/ˈbluːtən/	to bleed
+blöd	A2	/bløːt/	stupid, dim-witted
+blühen	B1	/ˈblyːən/	to blossom or bloom
+braten	A2	/ˈbʁaːtən/	to pan-fry
+brauchen	A1	/ˈbʁaʊ̯xən/	to need, to be in need of, to require .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative or  genitive ‘something/someone’]
+brechen	B1	/ˈbʁɛçən/	to break [auxiliary haben]
+breit	A1	/bʁaɪ̯t/	broad, wide
+bremsen	B1	/ˈbʁɛmzən/	to brake, slow down, decelerate
+brennen	B1	/ˈbʁɛnən/	to burn; to light on fire
+bringen	A1	/ˈbrɪŋən/	to bring, to fetch, to take, to convey, to bear
+buchen	A2	/bʊxən/	beech
+buchstabieren	A1	/ˌbuːx.ʃtaˈbiː.rən/	to spell (name the letters of a word)
+bunt	A2	/bʊnt/	spotted, speckled
+böse	A1	/ˈbøːzə/	evil; malicious; wicked
+chatten	A2	/ˈtʃɛtn̩/	to chat
+chattet	A2	/xattət/	inflection of chatten: third-person singular present second-person plural present second-person plural subjunctive I plural imperative
+da	A1	/daː/	there
+dabei	A2	/daˑˈbaɪ̯/	pronominal adverb of bei (replaces bei + demonstrative or personal pronoun, unless referring to people)
+dafür	B1	/daˈfyːʁ/	for that, for it
+dagegen	B1	/daˈɡeːɡən/	against it, against that
+daher	B1	/ˈdaːheːɐ̯/	from there, thence
+dahin	B1	/daˈhɪn/	there (to or into that place; thither)
+damals	A2	/ˈdaːmaːls/	at that time (in the past); at the time, then
+damit	B1	/daˈmɪt/	pronominal adverb of mit
+danach	B1	/daˈnaːχ/	after it, after that; thereafter , afterwards
+daneben	A1	/danəbən/	next to it, next to that
+dankbar	B1	/dankbaʁ/	grateful, thankful .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘to someone’ and für (+ accusative) ‘for something’]
+danke	A1	[ˈdaŋkə]	inflection of danken: first-person singular present first/third-person singular subjunctive I singular imperative
+danken	A1	[ˈdaŋkn̩]	to thank .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone’]
+dann	A1	/dan/	then, after that
+darstellen	B1	/ˈdaːʁˌʃtɛlən/	to depict; represent
+dass	A2	/das/	that
+dauer	B1	/daʊəʁ/	inflection of dauern: first-person singular present singular imperative
+dauern	A1	/ˈdaʊ̯ɐn/	to last, to continue, to persist (for a period of time)
+dauernd	B1	/daʊəʁnd/	present participle of dauern
+dekorieren	B1	/dəkoʁiːʁən/	to decorate
+denken	A2	/ˈdɛŋkən/	to think [with an (+ accusative) ‘about something’ or  accusative ‘something, e.g. a thought’]
+denn	A1	/dɛn/	for; because; since
+der	A1	/deːr/	the
+derselbe	B1	/deːɐ̯ˈzɛlbə/	the same
+deshalb	A2	/ˈdɛshalp/	therefore; for that (reason), because of that
+deswegen	B1	/ˈdɛsˈveːɡn̩/	therefore, because of that
+deutlich	A2	/dɔɪtlɪç/	articulate, clear
+dich	A1	/dɪç/	accusative of du; you, thee .
+dicht	B1	/dɪçt/	thick, tight, dense
+dick	A2	/dɪk/	thick
+dienen	B1	[ˈdiːnən]	to serve .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with bei (+ dative) ‘in public office or the military’]
+diesmal	B1	/diːsmal/	this time
+digital	B1	/diɡiˈtaːl/	digital
+dir	A1	/diːɐ̯/	dative of du; you, to you.
+direkt	A2	/diˈʁɛkt/	direct, straight, without deviation or interruption
+diskutieren	A2	/dɪskuˈtiːʁən/	to discuss .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with über (+ accusative) ‘&lt;someone/something&gt;’]
+doch	A2	/dɔx/	
+donnern	B1	[ˈdɔnɐn]	to thunder
+doppelt	B1	/ˈdɔpəlt/	past participle of doppeln
+dort	A1	/dɔʁt/	there, yonder
+dorthin	B1	/dɔʁtˈhɪn/	there (to that place), thither
+draußen	A1	/ˈdraʊ̯sən/	outside
+drehen	B1	/ˈdʁeː(ə)n/	to turn
+drin	B1	/dʁɪn/	inside
+dringend	A2	/dʁɪŋənd/	present participle of dringen
+drinnen	A2	/ˈdʁɪnən/	inside (a room)
+drucken	A1	/ˈdrʊkən/	to print
+drüben	A2	/ˈdryːbən/	over (implying some distance from the listener)
+drücken	A1	/ˈdʁʏkən/	to press, to push
+dumm	A2	/dʊm/	dumb, stupid
+dunkel	A2	/ˈdʊŋkəl/	dark
+durch	A1	/dʊʁç/	by means of; by; through
+durcheinander	B1	/dʊʁçʔaɪ̯ˈnandɐ/	disordered, confused
+durchschnittlich	B1	/ˈdʊɐ̯(ç)ʃnɪtlɪç/	average, ordinary, mean, medium
+durstig	B1	/ˈdʊʁstɪç/	thirsty
+duzen	B1	/ˈduːtsn̩/	to address informally using the pronoun du, to thou
+dünn	A2	/dʏn/	thin, slender, slim
+dürfen	A1	/ˈdʏrfən/	to be allowed (to do something); to be permitted (to do something); may
+eben	B1	/eːbən/	flat, smooth, even
+ebenfalls	B1	/ˈeːbn̩fals/	also, likewise, as well
+ebenso	B1	/ˈeːbənzoː/	equally, as much
+echt	A2	/ɛçt/	authentic, genuine, true
+eckig	B1	[ˈʔɛkɪç]	angular
+egal	A2	/eˈɡaːl/	all the same, unimportant
+eher	B1	/ˈeːər/	comparative degree of bald / früh: sooner, earlier
+ehrlich	B1	/ˈeːrlɪç/	decent, honorable, honest
+eigentlich	A2	/ˈaɪ̯ɡəntlɪç/	Used to frame a statement as being a more (formally) truthful description of the situation in comparison to another claim or assumption really, actually, in truth
+eilen	B1	[ˈaɪ̯lən]	to hurry, to rush  [auxiliary sein]
+eilig	A1	/ˈʔaɪ̯lɪç/	speedy, hasty
+einbrechen	B1	[ˈʔaɪ̯nˌbʁɛçn̩]	to break in (for example, to steal something)
+eindeutig	B1	[ˈaɪ̯nˌdɔɪ̯tɪç]	unambiguous, unequivocal, explicit, unique
+einerseits	B1	[ˈʔaɪ̯nɐzaɪ̯ts]	on the one hand
+einfach	A1	/ˈʔaɪ̯nfax/	easy
+einfallen	B1	/ˈaɪ̯nˌfalən/	to occur (to someone), to come (to someone); to come to mind .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘to someone’]
+einfügen	B1	/ˈaɪ̯nˌfyːɡən/	to insert; put in the middle; put in between
+einführen	B1	[ˈʔaɪ̯nfyːɐ̯n]	to introduce, to begin (a new law, custom, style, etc.)
+einheitlich	B1	[ˈʔaɪnhaɪtlɪç]	uniform, unified
+einkaufen	A1	/ˈaɪ̯nˌkaʊ̯fən/	to shop
+einladen	A1	/ˈaɪ̯nˌlaːdən/	to invite
+einmal	A1	/ˈaɪ̯nmaːl/	once, one time (one and only one time)
+einnehmen	B1	/ˈaɪ̯nˌneːmən/	to take, take up, assume, span (a position, space, area)
+einpacken	A2	/ˈʔaɪ̯nˌpakŋ̩/	to wrap up; to pack up (a gift, etc.)
+einrichten	B1	/ˈaɪ̯nˌʁɪçtn̩/	to establish
+einsam	B1	/ˈaɪ̯nzaːm/	lonely, lone
+einschalten	B1	/ˈʔaɪ̯nʃaltn̩/	to turn on, to switch on, to power up, to enable (to put a mechanism, device or system into operation)
+einschließlich	B1	/ˈaɪ̯nʃliːslɪç/	including, comprising
+einsetzen	B1	/ˈʔaɪ̯nzɛtsn̩/	to put in; set in; insert
+einsteigen	A1	/ˈʔaɪ̯nʃtaɪ̯ɡŋ̩/	to get in or on .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with in (+ accusative) ‘a vehicle’]
+einstellen	B1	[ˈʔaɪ̯nʃtɛln̩]	to hire (to add someone to a position of employment) .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative]
+eintragen	B1	/ˈaɪ̯nˌtʁaːɡən/	to endorse
+eintreten	B1	/ˈʔaɪ̯ntʁeːtən/	to enter, to come into [auxiliary sein]
+einverstanden	B1	/ˈaɪ̯nfɛʁˌʃtandn̩/	in agreement, agreeing
+einzahlen	B1	/ˈaɪ̯nˌtsaːlən/	to deposit (to put money or funds into an account)
+einzeln	B1	[ˈaɪ̯nt͡səln]	single; lone
+einziehen	A2	/ˈaɪ̯nˌt͡siːə̯n/	to thread (elastic, thread etc.) [auxiliary haben]
+elegant	B1	/eleˈɡant/	elegant
+elektrisch	B1	/ələktʁɪʃ/	electric
+elektronisch	B1	/elɛkˈtʁoːnɪʃ/	electronic
+empfangen	B1	/ɛmˈ(p)faŋən/	to receive (e.g. a present, a guest)
+empfehlen	A1	/ʔɛmˈpfeːlən/	to propose, to advise in favor of  to recommend; to advocate .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone’ and accusative ‘someone/something’]  to demonstrate one’s merits, to approve oneself
+empfiehlt	A2	/əmpfiːhlt/	third-person singular present of empfehlen
+enden	A1	/ˈɛndən/	to end
+endgültig	B1	/ˈɛntɡʏltɪç/	final, ultimate
+endlich	A2	/ˈɛntlɪç/	finite, limited
+eng	A2	/ɛŋ/	narrow, tight
+entdecken	B1	/ɛntˈdɛkən/	to discover, to spot, to learn for the first time
+entfernen	B1	/ɛntˈfɛrnən/	to remove
+entgegenkommen	B1	[ʔɛntˈɡeːɡənˌkɔmən]	to come towards the face of something or someone
+enthalten	B1	[ʔɛntˈhal.tn̩]	to contain, comprise, include
+entlang	B1	/ɛntˈlaŋ/	along
+entlassen	B1	/ˌɛntˈlasn̩/	to release
+entscheiden	B1	/ʔɛntˈʃaɪ̯dn̩/	to decide, to make a decision .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with ob (+ clause) ‘whether ...’ or zu (+ infinitive) ‘to do something’]
+entschuldigen	A1	/ɛntˈʃʊldɪɡən/	to excuse (something or  someone)
+entschuldigt	A2	/əntʃʊldɪgt/	past participle of entschuldigen
+entsorgen	B1	[ɛntˈzɔʁ.ɡn̩]	to dispose of
+entspannend	B1	/əntspannənd/	present participle of entspannen
+entstehen	B1	/ʔɛntˈʃteːən/	to come into being, to arise, to be produced
+enttäuschen	B1	/ɛn(t)ˈtɔʏ̯ʃən/	to disappoint (displease by not fulfilling an expectation)
+entwickeln	B1	/ʔɛntˈvɪkl̩n/	to develop, to gain (strength, a skill, a talent, an ability, etc.; slowly, often by natural growth or practice)
+er	A1	/eːr/	he
+erfahren	B1	/ʔɛɐ̯ˈfaːɐ̯n/	to find out, learn, to come to know
+erfinden	B1	/ɛʁˈfɪndən/	to invent
+erfolgreich	B1	/əʁfolgʁaɪç/	successful
+erforderlich	B1	/ɛɐ̯ˈfɔʁdɐlɪç/	necessary, required, essential
+erfordern	B1	/əʁfoʁdəʁn/	to necessitate, to require
+erfüllen	B1	/ɛrˈfʏlən/	to fill (with something physical or abstract)
+ergänzen	B1	[ɛɐ̯ˈɡɛntsən]	to fill, fill out, complete
+erhalten	B1	/ɛʁˈhaltən/	to receive (something given, sent, won, etc.)
+erhöhen	B1	/ɛɐ̯ˈhøːən/	to heighten, raise
+erinnern	B1	[ʔɛɐ̯ˈʔɪnɐn]	to remind .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘someone’ and an (+ accusative) ‘of someone/something’]
+erinnert	A2	/əʁɪnnəʁt/	past participle of erinnern
+erkennen	B1	/ɛɐ̯ˈkɛnən/	to recognize, perceive
+erklären	A1	/ɛɐ̯ˈklɛːʁən/	to explain, to make clear .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘to someone’]
+erlauben	A1	[ʔɛɐ̯ˈlaʊ̯bm̩]	to allow; to permit .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative]
+erleben	B1	/ʔɛɐ̯ˈleːbm̩/	to experience
+erledigen	B1	[ʔɛɐ̯ˈleːdɪɡŋ̩]	
+erleichtern	B1	/ʔɛɐ̯ˈlaɪ̯çtɐn/	
+ernähren	B1	/ʔɛɐ̯ˈnɛːɐ̯n/	to nourish, to feed
+erreichen	A2	/ɛɐ̯ˈʁaɪ̯çən/	to reach (to attain by stretching)
+erreicht	A2	/əʁʁaɪçt/	past participle of erreichen
+erst	A2	/eːrst/	first, at first
+erzählen	A1	/ɛɐ̯ˈt͡sɛːlən/	to tell, to narrate, to recount .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘something’ and dative ‘to someone’]
+es	A1	/ɛs/	Refers to a neuter noun (person, animal, thing or abstract) it, they
+essen	A1	[ˈʔɛsn̩]	to eat
+etwa	B1	/ˈɛtva/	approximately
+etwas	A2	/ˈɛtvas/	something
+euer	A1	/ˈɔʏ̯ɐ/	genitive singular of ihr.
+eventuell	B1	/e.vɛnˈtu̯ɛl/	potential, possible, contingent, liable
+ewig	B1	/ˈeːvɪç/	eternal, everlasting
+extra	B1	/ˈɛks.tʁa/	separate (not included in or directly connected to the object being discussed)
+extrem	B1	/ɛksˈtʁeːm/	extreme
+fahren	A1	[ˈfaːʁən]	to go at speed
+fair	B1	/fɛːr/	fair (just, honest, equitable, adequate)
+fallen	A2	/ˈfalən/	to fall; to drop
+falls	B1	/fals/	if, in the event that
+falsch	A1	/falʃ/	false, unfactual, untrue
+fangen	B1	/ˈfaŋən/	to catch (grab something flying in the air)
+fantastisch	A2	[fanˈtastɪʃ]	fantastic
+fassen	B1	/ˈfasn̩/	to gird, to surround, to confine into a form
+fast	A2	/fast/	almost; nearly
+faul	A2	/faʊ̯l/	foul, rotten, rancid
+faulenzen	B1	/ˈfaʊ̯ˌlɛn(t)sən/	to laze
+fehlen	A1	/ˈfeːlən/	for there to be a lack .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘to someone/something’ and an (+ dative) ‘of something’]
+feiern	A1	/ˈfaɪ̯ɐn/	to celebrate; to party; applicable from the most solemn to the most revelrous forms
+fernsehen	A1	/ˈfɛʁnˌzeː.ən/	to watch television
+fertig	A1	/ˈfɛrtɪç/	ready for use; done; fully prepared
+festhalten	B1	[ˈfɛstˌhaltn̩]	to hold on (to) (to keep another object or person in place)
+festlegen	B1	/ˈfɛstleːɡn̩/	to set, to determine
+festnehmen	B1	[ˈfɛstˌneːmən]	to arrest (take into legal custody)
+festsetzen	B1	/fəstsətsən/	to set (to determine)
+feststehen	B1	[ˈfɛstˌʃteːən]	to stand firm
+feststellen	B1	/ˈfɛstˌʃtɛlən/	to determine, to ascertain, to establish, to find, to see
+fett	A2	/fɛt/	fat
+feucht	B1	/fɔʏ̯çt/	wet, humid, moist, soggy, dank
+finanziell	B1	/ˌfinanˈt͡si̯ɛl/	financial
+finanzieren	B1	/finanˈtsiːɐ̯n/	to pay for, to finance, to fund
+finden	A1	[ˈfɪndn̩]	to find; to discover
+flach	B1	/flaχ/	shallow (wide and not deep)
+fleißig	A2	/ˈflaɪ̯sɪç/	diligent, hard-working, industrious, busy, assiduous, sedulous
+flexibel	B1	/flɛˈksiːbl̩/	flexible (easily bent without breaking)
+fliegen	A1	/ˈfliːɡn̩/	to fly; to travel by air [auxiliary sein]
+fliehen	B1	/ˈfliː.ən/	to flee; to escape [auxiliary sein]
+fließen	B1	/ˈfliːsn̩/	to flow
+fließend	B1	/fliːsənd/	present participle of fließen
+folgen	B1	/ˈfɔlɡŋ̩/	to follow  .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone’]
+folgenden	B1	/folgəndən/	inflection of folgend: strong genitive masculine/neuter singular weak/mixed genitive/dative all-gender singular strong/weak/mixed accusative masculine singular strong dative plural weak/mixed all-case plural
+fordern	B1	/ˈfɔʁdəʁn/	to demand, ask
+fortsetzen	B1	/ˈfɔʁtˌzɛt͡sən/	to continue with something
+fotografieren	A2	/fotoɡʁaˈfiːʁən/	to photograph
+fragen	A1	/ˈfʁaːɡən/	to ask .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘someone’ and accusative ‘something’]
+frech	B1	/fʁɛç/	cheeky, barefaced, rude, saucy
+frei	A1	/fʁaɪ̯/	free; unenslaved; unimprisoned
+freiwillig	A2	/ˈfʁaɪ̯ˌvɪ.lɪç/	voluntary
+fremd	A1	/fʁɛmt/	strange
+fressen	B1	/ˈfʁɛsn̩/	to eat; to feed on; to devour
+freundlich	A2	/ˈfʁɔɪ̯ntlɪç/	friendly, benign
+frieren	B1	/ˈfriːrən/	to be cold, feel cold [auxiliary haben]
+frisch	A2	/fʁɪʃ/	fresh
+froh	A2	/fʁoː/	glad; (momentarily) happy; (momentarily) cheerful .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with über (+ accusative) or  genitive ‘about/with something’]
+fröhlich	B1	/ˈfʁøːlɪç/	merry; cheerful; either as a character trait or fleetingly
+früh	A2	/fʁyː/	early
+früher	A1	/fʁyhəʁ/	comparative degree of früh: earlier
+frühstücken	A1	/ˈfʁyːˌʃtʏkən/	to have breakfast, to breakfast (to eat the morning meal)
+funktionieren	B1	/ˌfʊŋ(k)tsjoˈniːrən/	to work, function
+furchtbar	A2	/ˈfuʁçtbaːɐ̯/	terrible
+fällig	B1	/ˈfɛlɪç/	due (payable or supposed to occur at the current time)
+fördern	B1	/ˈfœrdərn/	to further, foster, advance, encourage, support (promote the development of)
+fühlen	B1	/ˈfyːlən/	to feel (a thing, sensation, emotion - a noun)
+führen	B1	/ˈfyːʁən/	to lead
+für	A1	/fyːɐ̯/	for
+füttern	B1	/ˈfʏtərn/	to feed (to give food to)
+ganz	A2	/ɡan(t)s/	entire, whole, complete
+gar	B1	/ɡaːr/	cooked, done (of food such as meat or vegetables: ready for consumption)
+garantieren	B1	/ɡaʁanˈtiːʁən/	to guarantee
+geben	A1	[ɡeːb(ə)n]	to give (changing ownership) .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone’ and accusative ‘something’]
+geboren	A1	/ɡəˈboːʁən/	past participle of gebären
+gebrauchen	B1	[ɡəˈbʁaʊ̯xn̩]	to use
+geehrt	B1	/ɡəˈeːʁt/	past participle of ehren
+geeignet	B1	/gəaɪgnət/	past participle of eignen
+gefallen	A1	/ɡəˈfaln̩/	to please; to appeal to .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone’]
+gefährlich	A2	/ɡəˈfɛːɐ̯lɪç/	dangerous, hazardous
+gegen	A1	/ˈɡe.ɡən/	against
+gegenüber	A2	[ɡeːɡŋ̍ˈʔyːbɐ]	opposite
+geheim	B1	/ɡəˈhaɪ̯m/	secret, clandestine
+gehen	A1	/ˈɡeːən/	to go, to walk
+gehören	A1	/ɡəˈhøːʁən/	to belong to, be the property of .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone/something’]
+gelingen	B1	/ɡəˈlɪŋən/	to turn out well, to work out, to go smoothly, to succeed, to come off
+gelten	B1	/ˈɡɛltn̩/	to be valid; to count; to hold true
+gemeinsam	B1	/ɡəˈmaɪnza(ː)m/	common, mutual, shared
+gemütlich	B1	/ɡəˈmyːtlɪç/	cosy, gemütlich
+genau	A2	/ɡəˈnaʊ̯/	exact
+genauso	B1	/ɡəˈnaʊ̯zoː/	just as, just the same
+genehmigen	B1	/ɡəˈneːmɪɡən/	to permit, to sanction, to approve
+genießen	B1	/ɡəˈniːsn̩/	to enjoy (an experience); to relish; to savor
+genug	A2	/ɡəˈnuːk/	enough, sufficient, an adequate number or amount of
+genügen	B1	/ɡəˈnyː.ɡn̩/	to suffice, to be enough .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘for someone/something’]
+gerade	A1	/ɡəˈraːdə/	even
+geradeaus	A2	/ɡəˌʁaːdəˈʔaʊ̯s/	straight ahead, straightforward (in a forward direction)
+gerecht	B1	/ɡəˈʁɛçt/	just, fair
+gering	B1	/ɡəˈʁɪŋ/	little, low
+gern	A2	/ɡɛrn/	willingly; gladly; with pleasure; usually expressed verbally in English, with like, enjoy etc.
+geschehen	B1	/ɡəˈʃeːən/	to occur; to happen
+geschieden	B1	/ɡəˈʃidən/	past participle of scheiden
+geschlossen	A1	/ɡəˈʃlɔsn̩/	past participle of schließen
+gespannt	B1	[ɡəˈʃpant]	past participle of spannen
+gestern	A1	/ˈɡɛstərn/	yesterday
+gestorben	A1	/ɡəˈʃtɔʁbən/	past participle of sterben
+gesund	A2	/ɡəˈzʊnt/	healthy (enjoying health)
+gewinnen	A1	/ɡəˈvɪnən/	to win; to be victorious
+gewohnt	B1	[ɡəˈvoːnt]	usual, customary, familiar
+gewöhnen	B1	/ɡəˈvøːnən/	to accustom, inure, make accustomed .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with an (+ accusative) ‘to something’]
+gewöhnlich	B1	/ɡəˈvøːnlɪç/	usual, normal, ordinary, everyday
+geöffnet	A1	/ɡəˈʔœfnət/	past participle of öffnen
+gießen	B1	/ˈɡiːsən/	to pour; usually only of liquids, especially of large quantities
+giftig	B1	/ˈɡɪftɪç/	poisonous
+glatt	B1	[ɡlat]	without roughness or unevenness: smooth; sleek, slick; even; clean (of a shave or cut); straight (of hair)
+glauben	A1	/ˈɡlaʊ̯bən/	to believe something (to consider true)
+gleich	A1	/ɡlaɪ̯ç/	equal
+gleichberechtigt	B1	/glaɪçbəʁəçtɪgt/	having equal rights
+gleichfalls	B1	/glaɪçfalls/	likewise
+gleichzeitig	B1	[ˈɡlaɪ̯çˌtsaɪ̯tɪç]	simultaneous, concurrent, coincident, concomitant
+glücklich	A1	/ˈɡlʏklɪç/	happy; both momentarily and generally in life
+golf	B1	/ɡɔlf/	bay, gulf
+gratis	B1	/ˈɡʁaːtɪs/	free, without charge
+gratulieren	A1	/ɡʁatuˈliːʁən/	to congratulate .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone’ and zu (+ dative) ‘on an occasion, e.g. a birthday’]
+greifen	B1	/ˈɡʁaɪ̯fən/	to grab; to grasp; to grip (something)
+grillen	A1	/gʁɪllən/	to grill
+grillieren	B1	/ɡʁɪˈliːʁən/	to grill
+groß	A1	/ɡʁoːs/	big, large, large-scale
+gründen	B1	/ˈɡʁʏndn̩/	to found, to establish
+gründlich	B1	/ˈɡrʏntlɪç/	thorough, in-depth
+grüßen	B1	/ˈɡʁyːsən/	to greet .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘someone’]
+gucken	B1	/ˈkʊkən/	to look, to direct one's gaze at something
+gut	A1	/ɡuːt/	good (acting in the interest of what is beneficial, ethical, or moral)
+gültig	A1	/ˈɡʏltɪç/	valid, validated, legal
+günstig	A1	/ˈɡʏnstɪç/	favourable, propitious, opportune
+haben	A1	/ˈhaːbən/	forms the perfect aspect (have) .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with past participle]
+hageln	B1	/hagəln/	to hail
+halb	B1	/halb/	half, halfway
+halbtags	B1	/ˈhalpˌtaːks/	half-time
+hallo	A1	/ˈhalo/	hello a general greeting used when meeting someone an initial response when picking up a phone call a call for response to try and catch someone's attention
+halten	A1	/ˈhaltn̩/	to hold
+hart	A2	/hart/	hard
+hassen	B1	/ˈhasn̩/	to hate
+heben	B1	/ˈheːbən/	to lift; to raise
+heim	B1	/haɪ̯m/	home, to the house; always as a direction, thus never in the sense of at home
+heimlich	B1	/ˈhaɪ̯mlɪç/	
+heiraten	A1	/ˈhaɪ̯ˌraːtən/	to marry; to get married
+heizen	B1	/ˈhaɪ̯tsn̩/	to heat
+heiß	A2	/haɪ̯s/	hot (having a high temperature)
+heißen	A1	/ˈhaɪ̯sən/	to have a name; to be named; to be called; but implying that one “owns” this name, not necessarily that one goes by it
+helfen	A1	/ˈhɛlfn̩/	to help (someone); to assist; to aid .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone’ and bei (+ dative) ‘with’]
+hell	A1	/hɛl/	clear, bright, light
+her	B1	/heːr/	
+herausfinden	B1	/həʁaʊsfɪndən/	to find out
+herein	B1	[hɛˈʁaɪ̯n]	in (in the direction of the speaker)
+herstellen	A2	[ˈhɛɐ̯ʃtɛln̩]	to produce, manufacture
+herunterfahren	B1	/həʁʊntəʁfahʁən/	to drive down
+herunterladen	A2	/hɛˈʁʊntɐˌlaːdən/	to download (to transfer data from a remote computer to a local one)
+herzlich	A1	/ˈhɛʁt͡s.lɪç/	warm, warmhearted, friendly, affectionate, cordial
+heute	A1	/ˈhɔʏ̯tə/	today
+heutig	B1	/ˈhɔʏ̯tɪç/	today's (of the day of today)
+hier	A1	/hiːr/	here; in this place; refers to an environment one is currently in, or to something within reach
+hierher	B1	/hiːɐ̯ˈheːɐ̯/	to here, here (to this place), hither
+hinten	A1	/ˈhɪntən/	behind; in the back
+hinter	A2	/ˈhɪntər/	behind, after
+hinterher	B1	/ˈhɪntɐˌhɛɐ̯/	behind
+hinterlassen	B1	/hɪntɐˈlasn̩/	to leave, to leave behind (after leaving a location)
+hinweisen	B1	/ˈhɪnˌvaɪ̯zən/	to indicate
+historisch	B1	/hɪsˈtoːʁɪʃ/	historical, historic
+hoch	A1	/hoːx/	high, tall
+hochladen	B1	/ˈhoːxlaːdn̩/	to upload (to transfer data)
+hoffen	A2	/ˈhɔfən/	to hope .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with auf (+ accusative) ‘for something’]
+hoffentlich	A2	/ˈhɔfn̩tlɪç/	hopefully
+holen	A1	/ˈhoːlən/	to (go) get, to fetch (to go somewhere and take something to bring back)
+hungrig	B1	/ˈhʊŋ.ʁɪç/	hungry (desirous of food)
+hupen	B1	[ˈhuːpm̩]	to honk, to sound the horn
+husten	A2	/ˈhuːstən/	to cough
+hängen	A2	/ˈhɛŋən/	to hang, to be suspended .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with an (+ dative) ‘on something’]
+hässlich	A2	/ˈhɛslɪç/	ugly
+häufig	B1	[ˈhɔɪ̯.fɪç]	frequent
+höchstens	B1	/ˈhøːçtəns/	at most
+höflich	B1	/ˈhøːflɪç/	polite (well-mannered)
+hören	A1	/ˈhøːrən/	to hear (to perceive sounds (or a sound) through the ear)
+hübsch	B1	/hʏpʃ/	pretty, handsome
+ich	A1	/ɪç/	I
+ideal	B1	/ideˈaːl/	ideal (optimal, perfect)
+illegal	B1	/ˈɪleɡaːl/	illegal
+immer	A1	/ˈɪmɐ/	always at all times without exception
+in	A1	/ʔɪn/	.mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative] in, inside, within, at (inside a building)
+indem	B1	/ɪnˈdeːm/	by (indicates a means)
+individuell	B1	/ɪndɪfɪdʊəll/	individual
+informieren	B1	/ɪnfoʁˈmiːʁən/	to inform, to update .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with über ‘of/about’]
+inklusive	B1	/ɪnklʊsɪfə/	including
+innen	B1	/ˈɪnən/	within
+innerhalb	B1	/ˈɪnɐhalp/	within, inside (of)
+insgesamt	B1	/ˈɪnsɡəˌzamt/	overall, altogether, in total, all in all, by and large, on the whole
+installieren	B1	/ˈɪnstaˈliːʁən/	to install (set up something for use)
+integrieren	B1	/ɪntəˈɡʁiːʁən/	to integrate
+intelligent	A2	/ʔɪntɛliˈɡɛnt/	intelligent
+intensiv	B1	/ɪntɛnˈziːf/	intense
+interessant	A2	/ˌɪn.tə.ʁɛˈsant/	interesting
+interessieren	B1	/ˌɪn.tə.ʁɛˈsiː.ʁən/	to interest
+interessiert	B1	/ɪntəʁˈsiːɐ̯t/	past participle of interessieren
+interkulturell	B1	/ɪntəʁkʊltʊʁəll/	intercultural
+international	A1	/ɪntəʁnatɪonal/	international
+inzwischen	B1	/ɪnˈt͡svɪʃn̩/	since then, by now, in the meantime
+irgendwann	B1	/ˈɪʁɡəntˈvan/	sometime, somewhen, anytime
+ja	A1	[jäː]	obviously; certainly; of course; as you know; as is generally known (indicates and emphasises that one is expressing an established fact)
+je	B1	/jeː/	ever
+jeder	A2	/ˈjeːdɐ/	each
+jederzeit	B1	/ˈjeːdɐˌt͡saɪ̯t/	anytime
+jedoch	B1	/jeːˈdɔx/	however, yet, nevertheless
+jemals	B1	/jəmals/	ever
+jemand	A2	/ˈjeːmant/	someone, somebody
+jetzt	A1	/jɛtst/	now (at this moment, right now)
+jeweils	B1	/ˈjeːvaɪ̯ls/	in each case
+joggen	A2	/ˈd͡ʒɔɡən/	to jog
+jung	A1	/jʊŋ(k)/	young
+kalt	A2	/kalt/	cold, chilly; the physical perception of something (objects, weather, body etc.) to have a low temperature
+kaputt	A1	/kaˈpʊt/	destroyed, broken, out of order
+kaputtgehen	B1	/kaˈpʊtˌɡeːən/	to break, break down, fall to pieces, go to pot
+kaputtmachen	B1	/kapʊttmaxən/	to break
+kaufen	A1	[ˈkaʊ̯fn̩]	to buy, to purchase
+kaum	B1	/kaʊ̯m/	barely, hardly
+kein	A1	/kaɪ̯n/	no; not a(n); not one; not any
+kennen	A1	/ˈkɛnən/	to know; to be acquainted with; to be familiar with
+kennenlernen	A1	[ˈkɛnənˌlɛɐ̯nən]	to get to know, become acquainted with (a person, place, thing); to befriend.
+klagen	B1	/ˈklaːɡən/	to complain (to express feelings of pain, dissatisfaction, or resentment)
+klappen	A2	/ˈklapən/	to clap (make a soft clapping sound, particularly of something being closed)
+klar	A1	[kläː(ɐ̯)]	clear; transparent; bright
+klasse	B1	/ˈklasə/	great, awesome
+kleben	B1	[ˈkleːbm̩]	to glue .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with an or auf (+ accusative) ‘onto’]
+klein	A1	/klaɪ̯n/	small, little, wee
+klettern	B1	/ˈklɛtɐn/	to climb (e.g. up a tree)
+klicken	B1	/ˈklɪkən/	to click (make a clear sound, as of a lock being closed, or two marbles striking each other)
+klingeln	B1	/ˈklɪŋl̩n/	to ring (to produce the sound of a bell or a similar sound)
+klingen	B1	/ˈklɪŋən/	to ring; to clink
+klopfen	B1	/ˈklɔpfən/	to knock, to rap (strike rather gently with something hard)
+klug	A2	/kluːk/	intelligent, prudent, wise, smart, clever
+klären	B1	/ˈklɛːʁən/	to clarify, to clear up (an issue or misunderstanding), to fill in unknown details, to resolve, to sort out (a problem or a question)
+knapp	B1	/knap/	scarce
+kochen	A1	/ˈkɔχən/	to cook, to prepare food (chiefly hot food for lunch or supper)
+komisch	A2	/ˈkoːmɪʃ/	comedic, comic, pertaining to comedy
+kommen	A1	/ˈkɔmən/	to come; to arrive
+komplett	B1	/kɔmˈplɛt/	complete, entire (including all possible parts or elements)
+kompliziert	B1	/komplɪtsiːʁt/	past participle of komplizieren
+konsumieren	B1	/kɔnzuˈmiːʁən/	to consume
+kontrollieren	A2	/kɔntʁɔˈliːʁən/	to check .mw-parser-output .defdate{font-size:smaller}
+kopieren	B1	/koˈpiːɐ̯n/	to copy
+korrekt	B1	/kɔˈʁɛkt/	correct
+korrigieren	B1	/kɔʁiˈɡiːʁən/	to correct
+kosten	A1	/ˈkɔstən/	to cost
+kostenlos	A2	/ˈkɔstn̩loːs/	without cost, free
+krank	A1	/kʁaŋk/	ill, sick (in bad health)
+kreativ	B1	/kreaˈtiːf/	creative
+kriegen	A1	/ˈkriːɡən/	to get
+kritisch	B1	/ˈkʁiːtɪʃ/	critical
+kritisieren	B1	/kʁitiˈziːʁən/	to criticize, to criticise
+kräftig	B1	/ˈkʁɛftɪç/	bold, intense, powerful, robust, strong, sturdy, vigorous, vivid
+kulturell	A1	/kʊltʊʁəll/	cultural
+kurz	A1	/kʊʁt͡s/	short, quick, brief
+kämpfen	B1	/kɛm(p)fən/	to fight, to struggle
+können	A1	/ˈkœnən/	to be able (to do or be something), to have the possibility of, can.
+kühl	A2	/kyːl/	cool
+kündigen	A2	[ˈkʏndɪɡən]	to cancel, to terminate (a continuous obligation) .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative or accusative]
+künstlich	B1	/ˈkʏnstlɪç/	artificial
+kürzlich	B1	/ˈkʏʁtslɪç/	recently, lately (in the recent past)
+küssen	B1	[ˈkʰʏsn̩]	to kiss
+lachen	A1	/ˈlaxən/	to laugh
+landen	B1	/ˈlandən/	to land (to reach solid ground in an air, water or space vessel) [auxiliary sein]
+lang	A1	/laŋ(k)/	long; lengthy (in space or time)
+lange	A1	[ˈlaŋə]	long, for a long time
+langsam	A1	/ˈlaŋzaːm/	slow (taking a long time to move or travel; not happening in a short time)
+langweilig	A2	/ˈlaŋvaɪ̯lɪç/	
+lassen	A2	[ˈlasn̩]	to allow; to permit; to let .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with infinitive]
+laufen	A1	/ˈlaʊ̯fən/	to walk; to jog; to run (to move on foot; either at a normal or an increased speed)
+laut	A1	/laʊ̯t/	loud, noisy
+leben	A1	/ˈleːbən/	to live, to be alive
+lecker	B1	/ˈlɛkɐ/	yummy, tasty
+ledig	A1	/ˈleːdɪç/	unmarried
+leer	A2	/leːɐ̯/	empty
+legen	A1	/ˈleːɡən/	causative of liegen: to lay; to put, place, position (someone or something) such that it afterwards lies
+leicht	A1	/laɪ̯çt/	light (not heavy)
+leiden	B1	/ˈlaɪ̯dən/	to suffer, to experience pain, sorrow, etc.
+leider	A1	/ˈlaɪ̯dɐ/	unfortunately
+leihen	A2	/ˈlaɪ̯ən/	to borrow
+leise	A1	/ˈlaɪ.zə/	quiet, soft, low
+leisten	B1	/ˈlaɪ̯stn̩/	to perform (a task, work), to accomplish (a task), to achieve (a goal)
+leiten	B1	/ˈlaɪ̯tən/	to lead
+lernen	A1	/ˈlɛɐnən/	to learn, to acquire knowledge
+lesen	A1	/ˈleːzn̩/	to read (to look at and understand symbols, words, or data)
+lieb	B1	/liːp/	lovable; dear; darling; sweet; good-hearted; kind
+lieben	A1	/ˈliːbən/	to love, to have a strong affection for (someone or something)
+lieber	A1	/ˈliːbɐ/	comparative degree of lieb
+liefern	A2	/ˈliːfɐn/	to supply, provide .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘goods etc.’ and an (+ accusative) ‘to someone/somewhere’]
+liegen	A1	/ˈliːɡən/	to lie (to be in a horizontal position)  to lie down
+links	A1	/lɪŋks/	on the left
+loben	B1	/lobən/	to praise
+locker	B1	/lockəʁ/	loose
+losfahren	B1	/ˈloːsˌfaːʁən/	to set off, to hit the road
+lustig	A1	/ˈlʊstɪç/	funny, humorous
+lächeln	B1	/ˈlɛçəln/	to smile
+längst	B1	/lɛŋst/	long ago, long
+löschen	B1	/ˈlœʃən/	to quench (fire, thirst, or lime)
+lösen	B1	[ˈløːzn̩]	to loose; to loosen; to detach; to remove
+lügen	A2	/ˈlyːɡən/	to tell a lie; to lie (to intentionally give false information)
+machen	A1	/ˈmaxən/	to make, to produce, to create (an object, arrangement, situation, etc.)
+mager	B1	/ˈmaːɡɐ/	lean, without fat
+malen	A2	/ˈmaːlən/	to paint (do paintwork)
+man	A1	/man/	one, you, they (indefinite pronoun, referring to people at large; construed as a third-person singular)
+manchmal	A2	/ˈmançmaːl/	sometimes
+markieren	B1	/maʁˈkiːʁən/	to mark (indicate)
+maximal	B1	/maksiˈmaːl/	maximal
+mehr	A1	/meːɐ̯/	something more
+mehrere	B1	/meːrərə/	multiple, several; more than one; a number of
+mein	A1	/maɪ̯n/	my
+meinen	A2	/ˈmaɪ̯nən/	to opine, to think; to believe; to suppose
+meinetwegen	B1	/ˈmaɪ̯nətˌveːɡən/	because of me; for my sake
+meistens	A2	/ˈmaɪ̯stn̩s/	mostly (for the most part)
+melden	B1	/ˈmɛldən/	to report, to inform
+menschlich	B1	/mɛnʃlɪç/	human, manlike
+merken	A2	/ˈmɛʁkŋ̍/	to notice, to sense, to be able to tell
+merkwürdig	B1	/ˈmɛʁkˌvʏʁdɪç/	strange, odd
+messen	B1	/ˈmɛsn̩/	to measure (something) (to ascertain a quantity)
+mieten	A1	/ˈmiːtn̩/	to hire, to rent
+mild	B1	/mɪlt/	mild (in all of its common senses)
+mindestens	A2	/ˈmɪndəstəns/	at least (at a lower limit)
+minimal	B1	/miniˈmaːl/	minimal
+mischen	B1	/ˈmɪʃn̩/	to mix
+mit	A1	/mɪt/	with (in the company of, alongside)
+mitbringen	A1	/ˈmɪtˌbʁɪŋən/	to bring (along, with), to accompany
+miteinander	B1	/ˌmɪt.(ʔ)aɪ̯ˈnan.dɐ/	together (with)
+mitkommen	A1	/ˈmɪtˌkɔmən/	to come with, to join and come along with (another person)
+mitmachen	A1	/ˈmɪtˌmaχən/	to take part, to participate, to join in .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with bei ‘participate in, join in on’]
+mitnehmen	A1	/ˈmɪtˌneːmən/	to take with; to carry along
+mitteilen	B1	/ˈmɪtˌtaɪ̯lən/	to inform about, to tell, to disclose, to impart, to report, to announce
+mitten	B1	/mɪttən/	In the middle.
+mittlerweile	B1	/mɪtlɐˈvaɪ̯lə/	meanwhile, in the meantime
+modern	A2	/ˈmoːdɐn/	to rot, to molder
+morgen	A1	/ˈmɔrɡən/	tomorrow
+musikalisch	B1	/muziˈkaːlɪʃ/	musical
+mutig	B1	/ˈmuːtɪç/	courageous
+männlich	A1	/ˈmɛnlɪç/	male
+möbliert	B1	/møˈbliːʁt/	past participle of möblieren
+möchten	A1	/ˈmœçtn̩/	first/third-person plural subjunctive II of mögen
+mögen	A1	/ˈmøːɡən/	to like (something or someone)
+möglich	A1	/ˈmøːklɪç/	possible (what can be done or achieved)
+möglichst	B1	/ˈmøːklɪçst/	as much as possible
+müde	A1	/ˈmyːdə/	tired
+mündlich	B1	/ˈmʏntˌlɪç/	oral
+müssen	A1	/ˈmʏsən/	to have to (do something); must; to be obliged (to do something); to need (to do something).
+nach	A1	/naːx/	after, past (later in time)
+nachdem	B1	/naːxˈdeːm/	after (that)
+nachdenken	B1	/ˈnaːxˌdɛŋkŋ̩/	to think, to reflect, to ponder .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with über (+ accusative) ‘about a subject’]
+nachher	B1	/ˈnaːxˌheːɐ̯/	in a short while (in the near future, but not more than a few hours)
+nachschlagen	B1	/ˈnaːxˌʃlaːɡŋ̩/	to look up
+nass	A2	/nas/	wet (soaked with liquid)
+natürlich	A2	/naˈtyːʁlɪç/	natural, normal
+neben	A2	/ˈneːbən/	next to, beside, alongside, adjacent to, near, near to
+nebenan	A2	/ˌneːbənˈan/	next door
+nebenbei	B1	/neːbm̩ˈbaɪ̯/	besides, additionally, along the way
+neblig	A2	/ˈneːblɪç/	foggy
+negativ	B1	/ˈneːɡaˌtiːf/	negative (undesirable)
+nehmen	A1	/ˈneːmən/	to take (something into one's possession or on one's body)
+nein	A1	/naɪ̯n/	no
+nennen	A2	/ˈnɛnən/	to name (to give a name to)
+nervös	A2	[nɛɐ̯ˈvøːs]	nervous (anxious)
+nett	A2	/nɛt/	nice; friendly; likable
+neu	A1	/nɔʏ̯/	new
+neugierig	B1	/ˈnɔʏ̯ˌɡiːʁɪç/	nosy, curious, inquisitive, prying .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with auf (+ accusative)]
+neulich	B1	/ˈnɔɪ̯lɪç/	recently (in the recent past)
+nicht	A1	/nɪçt/	not, non- (negates the meaning of a verb, adjective, or adverb)
+nichts	A1	[nɪçt͡s]	nothing
+nie	A1	/niː/	never, never at all (referring to an indefinite period of time)
+niedrig	B1	/ˈniːdʁɪç/	low
+niemand	A2	/ˈniːmant/	nobody, no one
+nirgends	A2	/ˈnɪʁɡn̩ts/	nowhere (in no place)
+nirgendwo	B1	/ˈnɪʁɡn̩tvoː/	nowhere (in no place)
+noch	A1	/nɔx/	still, yet (up to and including a given time)
+nochmals	B1	/ˈnɔχmaːls/	again, once more
+normal	A1	/nɔrˈmaːl/	ordinary, normal
+normalerweise	B1	/nɔʁˈmaːlɐvaɪ̯zə/	normally
+notieren	A2	/noˈtiːʁən/	to note, to note down, to write down, to jot down
+notwendig	A2	/ˈnoːtˌvɛndɪç/	necessary; essential; indispensable .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with für (+ accusative) ‘for something’]
+nun	B1	/nuːn/	now, at this moment
+nur	A1	/nuːɐ̯/	only, just, merely, simply
+nutzen	B1	/ˈnʊtsən/	to make use of; to deploy; to exploit; to harness; to take (the opportunity of)
+nächste	A2	/ˈnɛːçstə/	inflection of nah: strong/mixed nominative/accusative feminine singular superlative degree strong nominative/accusative plural superlative degree weak nominative all-gender singular superlative degree weak accusative feminine/neuter singular superlative degree
+nähen	B1	/ˈnɛːən/	to sew
+nämlich	B1	/ˈnɛːmlɪç/	(the) very same, selfsame
+nötig	B1	/ˈnøːtɪç/	necessary
+nützen	B1	/ˈnʏtsən/	alternative form of nutzen
+nützlich	A2	/ˈnʏtslɪç/	useful; helpful
+ob	B1	/ɔp/	Introduces an indirect question, a doubt. if, whether.
+oben	A1	/ˈʔoːbən/	above
+obwohl	B1	/ɔpˈvoːl/	although, though, while
+oder	A1	/ˈoːdər/	or
+offen	A2	/ˈɔfən/	open
+offenbar	B1	/ˈɔfn̩baːɐ̯/	apparent (evident)
+offiziell	B1	/ˌɔfiˈtsjɛl/	official
+oft	A1	/ɔft/	often
+ohne	A1	/ˈoːnə/	without .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dass (+ clause) or zu (+ infinitive) ‘doing something’]
+online	A2	/ˈɔnlaɪ̯n/	online
+operieren	B1	/opəˈʁiːʁən/	to operate (perform operation)
+optimistisch	B1	/optɪmɪstɪʃ/	optimistic
+ordentlich	B1	/ˈɔʁdəntlɪç/	tidy, orderly
+ordnen	B1	/ˈɔʁdnən/	to put in order, to order, to arrange
+organisieren	A2	/ɔʁɡaniˈziːʁən/	to organize
+original	B1	/oʁiɡiˈnaːl/	original
+packen	A2	/ˈpakən/	to pack (luggage, a bundle, etc.); to get packed
+parallel	B1	/paʁaˈleːl/	parallel
+parken	A2	/paʁkən/	to park
+parkieren	B1	/paʁkiːʁən/	to park
+passen	A2	/ˈpasən/	to fit .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone/something’]
+passieren	A2	/paˈsiːʁən/	to happen [auxiliary sein]
+passiv	B1	/passɪf/	passive
+pauschal	B1	/paʊˈʃaːl/	in total, in a lump sum, all-inclusive, flat (with units of time, distance, etc.: not exceeding)
+peinlich	B1	/ˈpaɪ̯nˌlɪç/	woeful, hurtful
+per	B1	/pɛr/	by, by means of, through, via
+perfekt	B1	/pɛɐ̯ˈfɛkt/	perfect
+persönlich	B1	/pɛʁˈzøːnlɪç/	personal
+pflanzen	B1	/ˈpflantsən/	to plant
+pflegen	B1	/ˈpfleːɡən/	providing care or service for someone/something [weak verb]  to nurse; to care for someone in poor health
+planen	A2	/ˈplaːnən/	to plan (some action or event)
+plötzlich	A2	/ˈplœt͡slɪç/	suddenly, abruptly .mw-parser-output .defdate{font-size:smaller}
+politisch	B1	/poˈliːtɪʃ/	political (concerning or related to politics)
+populär	B1	/ˌpopuˈlɛːɐ̯/	popular
+positiv	B1	/ˈpoːziˌtiːf/	positive
+praktisch	A2	/ˈpʁaktɪʃ/	practical
+preiswert	A2	/ˈpraɪ̯s.veːɐ̯t/	worth its price
+prima	B1	[ˈpʁiːma]	great, super
+privat	A2	/pʁiˈvaːt/	private
+pro	A2	/pʁo/	per, each
+probieren	A2	/pʁoˈbiːʁən/	to try
+produzieren	B1	/pʁoduˈtsiːʁən/	to produce
+prost	B1	/pʁost/	
+protestieren	B1	/pʁotɛsˈtiːʁən/	to protest (to make a strong objection) .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with gegen (+ accusative) ‘against something’] to protest (to hold a rally or public protest against something)
+präsentieren	B1	/pʁɛzɛnˈtiːʁən/	to present, to showcase
+prüfen	A2	/ˈpʁyːfn̩/	to check, test, examine to subject (something) to an inspection or review
+putzen	A2	[ˈpʰʊtsən]	to clean, especially by rubbing with something wet, to brush (one's teeth)
+pünktlich	A1	/ˈpʏŋktlɪç/	punctual, on time
+raten	A2	/ˈʁaːtn̩/	to advise; to recommend
+ratschlag	B1	/ʁatʃlag/	piece of advice;  advice
+rauchen	A1	/ˈʁaʊ̯xən/	to smoke, give off smoke
+reagieren	B1	/ʁeaˈɡiːʁən/	to react; to respond .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with auf (+ accusative) ‘to something’]
+realisieren	B1	/ˌʁeːaliˈziːʁən/	to realize (to make real, to implement)
+realistisch	B1	/ʁəalɪstɪʃ/	realistic
+rechnen	A2	/ˈʁɛçnən/	to count, reckon, calculate, compute
+recht	B1	/ʁɛçt/	right, right-hand
+rechtlich	B1	[ˈʁɛçtlɪç]	legal
+rechts	A1	/ʁɛçt͡s/	on the right
+rechtzeitig	B1	/ʁəçtsaɪtɪg/	punctual
+reden	A2	/ˈʁeːdən/	to talk, to speak, to orate .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with mit (+ dative) ‘with someone’ or  zu (+ dative) ‘to someone’, along with über (+ accusative) ‘about something’]
+reduzieren	B1	/ʁeduˈt͡siːʁən/	to reduce
+regelmäßig	B1	/ˈʁeːɡəlˌmɛːsɪç/	regular; according to the rule; expected; not forming an exception
+regeln	B1	/ˈʁeːɡl̩n/	to regulate
+regional	B1	/ʁeɡi̯oˈnaːl/	regional
+regnen	A1	/ˈʁeː.ɡnən/	to rain
+reich	A2	/ʁaɪ̯ç/	rich, wealthy (having a lot of money and possessions)
+reichen	B1	/ˈʁaɪ̯çn̩/	to reach (extend a certain distance)
+reif	B1	/ʁaɪ̯f/	ripe
+rein	B1	/ʁaɪn/	pure, clear, plain
+reinigen	B1	/ˈʁaɪ̯niɡən/	to clean
+reisen	A1	[ˈʁaɪ̯zn̩]	to travel
+reiten	A2	/ˈʁaɪ̯tən/	to ride; to do horseriding [auxiliary sein]
+relativ	B1	/ʁelaˈtiːf/	relative
+rennen	B1	[ˈʁɛnən]	to run; to race; to sprint (said of competing sportsmen, animals etc.) [auxiliary sein]
+renovieren	A2	/ʁenoˈviːʁən/	to renovate
+reparieren	A1	/ʁepaˈʁiːʁən/	to repair
+reservieren	A2	/ʁəsəʁfiːʁən/	to reserve
+retten	B1	/ˈʁɛtn̩/	to save, to rescue .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘someone/something’ and vor (+ dative) ‘from something’]
+richtig	A1	/ˈʁɪçtɪç/	correct, accurate, right
+riechen	A1	/ˈʁiːçn̩/	to smell (something); to sniff (something)
+riesig	B1	/ˈʁiːzɪç/	gigantic, huge
+roh	B1	/ʁoː/	raw (uncooked)
+romantisch	A2	/ʁomantɪʃ/	romantic
+rufen	A2	/ˈʁuːfən/	to call out, to shout, to cry
+ruhig	A1	/ˈʁuː.ɪç/	quiet
+rund	A2	/rʊnt/	round, rounded, similar as in English, especially: circular spherical, globular
+runterwerfen	B1	/ʁʊntəʁvəʁfən/	
+rückwärts	B1	/ˈʁʏkˌvɛʁts/	backwards
+sagen	A1	/zaːɡən/	to say (to pronounce; communicate verbally)
+salzig	B1	/ˈzaltsɪç/	briny, salty
+sammeln	A2	/ˈzaml̩n/	to gather; to assemble; to collect
+satt	B1	/zat/	not hungry, satiated, full, done
+sauber	A2	/ˈzaʊ̯bɐ/	clean
+sauer	A2	/ˈzaʊ̯ər/	sour; acid; acidic
+schade	A2	/ˈʃaːdə/	a pity, a shame; bummer; unfortunate; disappointing
+schaden	B1	/ˈʃaːdn̩/	to hurt, to be harmful
+schaffen	A2	/ˈʃafən/	to create, to call into being
+schalten	B1	/ˈʃaltən/	to switch
+scharf	A2	/ʃarf/	sharp; able to cut
+schauen	B1	/ˈʃaʊ̯ən/	to watch, to view (Can we verify this sense?)
+scheinen	A1	/ˈʃaɪnən/	to shine; to gleam
+schenken	A2	/ˈʃɛŋkən/	to give as a present, to gift
+schicken	A1	/ˈʃɪkən/	to send, to dispatch
+schieben	B1	/ˈʃiːbən/	to push; to shove
+schief	B1	/ʃiːf/	skew, oblique, askew, leaning, slanting, aslant, inclined (neither parallel nor perpendicular)
+schießen	B1	[ˈʃiːsn̩]	to shoot; to fire [auxiliary haben]
+schimpfen	A2	/ˈʃɪmpfən/	to tell off, to scold, to yell at .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with mit (+ dative) ‘someone’]
+schlafen	A1	[ˈʃlaːfn̩]	to sleep
+schlagen	B1	/ˈʃlaːɡŋ̩/	to beat; to hit; to knock; to strike; to punch; to hammer; to pound
+schlecht	A1	/ʃlɛçt/	bad, evil, wicked (the opposite of good; immoral)
+schließen	A1	[ˈʃliːsn̩]	to shut; to close; to shut down
+schlimm	A2	/ʃlɪm/	bad, terrible, serious , dire, horrible, awful
+schmecken	A1	[ˈʃmɛkn̩]	to taste .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with adjective ‘good, bad, sweet, salty, etc.’ or nach (+ dative) ‘like something’]
+schmutzig	A2	/ˈʃmʊt͡sɪç/	dirty, filthy, grimy
+schneien	A2	[ˈʃnaɪən]	to snow [auxiliary haben]
+schnell	A1	/ʃnɛl/	quick, fast
+schon	A1	/ʃoːn/	already (happening rather early, continuing rather long)
+schrecklich	A2	/ˈʃʁɛklɪç/	awful, terrible, horrible
+schreiben	A1	/ˈʃraɪ̯bən/	to write, to write out (use letters to make words and texts)
+schreien	B1	/ˈʃʁaɪ̯ən/	to shout; to yell; to cry; to scream; to howl
+schriftlich	A2	/ˈʃʁɪftlɪç/	written
+schuldig	B1	/ˈʃʊldɪç/	.mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with genitive] guilty (of), culpable
+schwach	A2	/ˈʃvax/	weak, lacking in strength
+schwanger	A2	/ˈʃvaŋər/	pregnant  .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with mit (+ dative) ‘with a child’ and von (+ dative) ‘from the father’]
+schweigen	B1	/ˈʃvaɪ̯ɡən/	to be silent; to keep quiet
+schwer	A1	/ʃveːɐ̯/	heavy, weighty
+schwierig	A2	/ˈʃviːrɪç/	difficult, hard, challenging, tough
+schwimmen	A1	/ˈʃvɪmən/	to swim (to use swimming motions to move in the water) [auxiliary sein]
+schwitzen	B1	/ˈʃvɪtsən/	to sweat; to perspire (of living beings)
+schädlich	A2	/ˈʃɛːtlɪç/	harmful
+schätzen	B1	/ˈʃɛtsn̩/	to estimate; to guess; to suppose; to assume
+schön	A1	/ʃøːn/	beautiful, lovely, pretty, handsome
+schütteln	B1	/ˈʃʏtl̩n/	to shake
+schützen	B1	/ˈʃʏ.t͡sn̩/	to defend; to protect; to shelter; to guard
+sehen	A1	/ˈzeː.ən/	to see; to have sight
+sehr	A1	/zeːr/	very
+sein	A1	/zaɪ̯n/	forms the present perfect and past perfect tenses of certain verbs
+seit	A1	/zaɪ̯t/	since
+seitdem	B1	/saɪtdəm/	since, ever since
+selbst	A2	/zɛlpst/	personally, by oneself
+selbstständig	A1	/ˈzɛlpstˌʃtɛndɪç/	independent
+selbstverständlich	B1	/ˌzɛlpst.fɛɐ̯.ˈʃtɛn.tlɪç/	natural, self-evident
+selten	B1	/ˈzɛltən/	rare, infrequent, uncommon, scarce
+seltsam	B1	/ˈzɛltˌzaːm/	strange, weird, odd, funny, curious
+senden	B1	/ˈzɛndən/	to broadcast; to transmit
+senkrecht	B1	/ˈzɛŋkˌʁɛçt/	vertical (perpendicular to some roughly horizontal line, e.g. the surface of the earth)
+sich	A1	/zɪç/	Reflexive pronoun of the third person singular or plural: herself, himself, itself, oneself, themselves
+sicher	A2	/ˈzɪçər/	safe, secure (not dangerous or in danger)
+sichern	B1	/ˈzɪçɐn/	to secure
+sichtbar	B1	/ˈzɪçtbaːɐ̯/	visible
+sie	A1	/ziː/	she
+siegen	B1	/ˈziːɡən/	to be victorious, to win
+singen	A2	/ˈzɪŋən/	to sing
+sinken	B1	/ˈzɪŋkən/	to sink; to submerge; to set; to fall from the sky
+sinnlos	B1	/ˈzɪnloːs/	meaningless, pointless, senseless
+sinnvoll	B1	/ˈzɪnfɔl/	meaningful
+sitzen	A1	/ˈzɪtsn̩/	to sit; to perch [auxiliary haben or sein]
+so	A1	/zoː/	so, such, that
+sobald	B1	/zoˈbalt/	as soon as, by the time
+sodass	B1	/zoˈdas/	so that
+sofort	A1	/zoˈfɔʁt/	immediately, at once
+sogar	A2	/zoˈɡaːɐ̯/	(usable with nouns, verbs or modifiers) even, actually, in fact
+solange	B1	/zoˈlaŋə/	meanwhile
+sollen	A1	/ˈzɔlən/	should; to be obligated (to do something); ought; shall
+sondern	B1	[ˈzɔndɐn]	rather, but (instead).
+sonnig	A2	/ˈzɔnɪç/	sunny
+sonst	A2	/zɔnst/	otherwise (under different circumstances)
+sorgen	B1	/ˈzɔrɡən/	to take care of, to care for, to look after .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with für (+ accusative) ‘someone/something’]
+soviel	B1	/sofiːl/	as far as, so far as
+sowieso	B1	/ˈzoːvizo/	anyway, anyhow, in any case
+sozial	B1	/zoˈtsi̯aːl/	social
+spannend	A2	/ˈʃpanənt/	present participle of spannen
+sparen	A2	/ˈʃpaːrən/	to save up; to accumulate, to put aside (for a specific purpose)
+sparsam	B1	/ˈʃpaːʁzam/	economical, thrifty, frugal
+speichern	A2	/ˈʃpaɪ̯çɐn/	to store, save (keep safe for future use)
+speziell	B1	/ʃpeˈtsi̯ɛl/	special
+spielen	A1	/ˈʃpiːlən/	to play (engage in some activity for fun or entertainment) .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with mit (+ dative) ‘with someone/something’]
+spitz	B1	/ʃpɪt͡s/	pointed, pointy
+sportlich	A2	/ʃpoʁtlɪç/	sport; sporting, athletic (of or pertaining to sports)
+sprechen	A1	/ˈʃprɛçən/	to speak (some language, the truth, etc.)
+springen	B1	/ˈʃpʁɪŋən/	to spring; to leap; to bounce
+spät	A1	/ʃpɛːt/	late
+später	A1	/ˈʃpɛːtɐ/	comparative degree of spät; later
+spätestens	B1	[ˈʃpɛː.təs.tn̩s]	at the latest, not later than
+spülen	B1	/ˈʃpyːln̩/	to rinse or wash (dishes, clothes, etc.)
+spüren	B1	/ˈʃpyːʁən/	to sense, to detect, to perceive
+stammen	B1	/ˈʃtamən/	to descend, to originate, to be derived
+stark	A2	/ʃtark/	strong (intense, powerful, unyielding)
+starten	B1	/ˈʃtartən/	to start (airplane, event etc.) [auxiliary sein]
+statistisch	B1	[ʃtaˈtɪstɪʃ]	statistical
+statt	B1	/ʃtat/	instead of
+stattfinden	A2	[ˈʃtatfɪndn̩]	to take place, to happen
+staubsaugen	B1	[ˈʃtaʊ̯pˌzaʊ̯ɡn̩]	to vacuum (to use a vacuum cleaner)
+stechen	B1	/ˈʃtɛçn̩/	to stick (someone or something); to poke
+stecken	B1	/ˈʃtɛkən/	, causative of stecken when intransitive, to stick; to put; to insert; to pin
+stehen	A1	/ˈʃteː.ən/	to stand (to be upright, support oneself in an erect position)
+stehlen	B1	/ˈʃteːlən/	to steal .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘something’ and dative ‘from someone’]
+steigen	B1	/ˈʃtaɪ̯ɡən/	to ascend, to climb, to rise
+steil	B1	/ʃtaɪ̯l/	steep
+stellen	A1	/ˈʃtɛlən/	causative of stehen: to put, place, position (someone or something) such that it stands upright
+sterben	A2	/ˈʃtɛrbən/	to die
+stilistisch	B1	/ˌʃtiˈlɪstɪʃ/	stylistic
+still	B1	/ʃtɪl/	quiet, silent
+stimmen	B1	/ˈʃtɪmən/	to be right, to be correct, to be proper, to be true
+stinken	B1	/ˈʃtɪŋkən/	to stink .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with nach (+ dative) ‘of’]
+stolz	B1	/ʃtɔlt͡s/	proud .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with auf (+ accusative) ‘of someone/something’]
+stoppen	B1	/ˈʃtɔpən/	to stop
+strafbar	B1	/ˈʃtʁaːfbaːɐ̯/	liable to criminal prosecution; criminal (for which the law provides a criminal punishment)
+streiken	B1	/ˈʃtʁaɪ̯kən/	to strike (to stop working in protest)
+streng	A2	/ʃtʁɛŋ/	strict, rigorous
+stressig	A2	/ʃtʁəssɪg/	stressful
+studieren	A1	/ʃtuˈdiːrən/	to study at university or college level; to be a student (of)
+stumm	B1	/ʃtʊm/	mute; dumb (unable to speak)
+städtisch	B1	/ˈʃtɛtɪʃ/	urban
+ständig	B1	/ˈʃtɛndɪç/	permanent, constant
+stören	A2	/ʃtøːɐ̯n/	to disturb, to interfere, to bother
+stürzen	B1	/ˈʃtyʁtsən/	to fall down, to drop, to tumble [auxiliary sein]
+suchen	A1	/ˈzuːxən/	to search, to look for .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative or nach (+ dative) ‘something/someone’]
+super	A2	/ˈzuːpɐ/	super, great, awesome
+surfen	A2	/ˈsœʁfn̩/	to surf
+sympathisch	A2	/zʏmˈpaːtɪʃ/	friendly, likable even at a first impression
+sämtliche	B1	/sɛmtlɪçə/	inflection of sämtlich: strong/mixed nominative/accusative feminine singular strong nominative/accusative plural weak nominative all-gender singular weak accusative feminine/neuter singular
+süchtig	B1	/ˈzʏçtɪç/	addicted .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with nach (+ dative) ‘to’]
+süß	A2	/zyːs/	sweet
+tanken	B1	/ˈtaŋkən/	to fuel, to refuel (fill a fuel tank of a vehicle)
+tanzen	A1	/ˈtan(t)sən/	to dance
+tatsächlich	B1	/taːtˈzɛçlɪç/	actual, real, factual
+taub	B1	/taʊ̯p/	deaf (not hearing)
+tauchen	B1	/ˈtaʊ̯xən/	to dive
+tauschen	B1	/ˈtaʊ̯ʃən/	to trade, to exchange, to swap, to barter .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘items, goods, etc.’ and gegen (+ accusative) ‘for something else’]
+technisch	B1	[ˈtɛçnɪʃ]	technical
+teilen	A2	/ˈtaɪ̯lən/	to split, to share
+teilnehmen	A2	[ˈtaɪ̯lneːmən]	to participate (in) .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with an (+ dative)]
+telefonieren	A1	/telefoˈniːʁən/	to have a telephone call .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with mit (+ dative) ‘with someone’]
+testen	B1	/ˈtɛstən/	to test (by experiment or scientific method)
+teuer	A1	/tɔʏ̯ɐ/	expensive, dear (high in price)
+theoretisch	B1	/teoˈʁeːtɪʃ/	theoretical
+tief	A2	/tiːf/	deep (having a long distance to the bottom; of bodies of water, wells, etc.)
+tippen	B1	/ˈtɪpən/	to tap, to strike lightly (often repeatedly)
+tolerant	B1	/toləˈʁant/	tolerant
+toll	A2	/tɔl/	great, nice, wonderful
+tot	A1	/toːt/	dead, deceased
+total	A2	/toˈtaːl/	total, absolute, complete, utter
+traditionell	B1	[tʁaditsi̯oˈnɛl]	traditional
+tragen	A2	/ˈtʁaːɡn̩/	to carry, to bear (something on one's person)
+trainieren	A2	/tʁɛˈniːʁən/	to work out, to exercise, to train
+transportieren	B1	[ˌtʁanspɔʁˈtiːʁən]	to transport
+traurig	A2	/ˈtʁaʊ̯.ʁɪç/	sad
+treffen	B1	/ˈtʁɛfən/	to meet; to encounter
+treiben	B1	/ˈtʁaɪ̯bm̩/	to drive (e.g. livestock); to propel; to force [auxiliary haben]
+treten	B1	[ˈtʰʁ̥eːtn̩]	to step, to walk (a short distance) [auxiliary sein]
+treu	B1	/tʁɔɪ̯/	loyal; faithful; true
+trinken	A1	/ˈtʁɪŋkən/	to drink (to drink liquids (in bottles, glasses, etc.) by mouth)
+trocken	A2	/ˈtʁɔkən/	dry (not wet; lacking water)
+trocknen	B1	/ˈtʁɔknən/	to dry (to become dry, cease being wet) [auxiliary sein]
+trotz	B1	/trɔts/	in spite of, despite
+trotzdem	B1	/ˈtʁɔtsdeːm/	anyhow, nevertheless
+träumen	A2	/ˈtʁɔɪ̯mən/	to dream .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[ with reflexive dative]
+tschüs	A2	/tʃyːs/	alternative form of tschüss
+tschüss	A1	/t͡ʃʏs/	bye, cheers, ciao
+tun	A1	/tuːn/	To do (to perform or execute an action).
+typisch	A2	/ˈtyːpɪʃ/	typical
+tödlich	B1	/ˈtøːtlɪç/	deadly, mortal, lethal, fatal
+um	A1	/ʊm/	about
+umarmen	B1	/ʊmˈʔaʁmən/	to embrace, to hug
+umgehen	B1	/ʊmˈɡeːən/	to avoid, bypass, to go around
+umgekehrt	B1	[ˈʊmɡəˌkeːɐ̯t]	past participle of umkehren
+umso	B1	[ˈʊmzoː]	the (forming the parallel comparative with je)
+umsonst	B1	/ʊmˈzɔnst/	free of charge, gratis
+umsteigen	A2	/ˈʔʊmʃtaɪ̯ɡŋ̩/	to change, to interchange,  to switch (from one means of transport to another)
+umtauschen	B1	[ˈʊmˌtaʊ̯ʃn̩]	to exchange
+umziehen	A1	[ˈʊmˌt͡siːən]	to move [auxiliary sein]
+unbedingt	A2	/ˈʊnbəˌdɪŋt/	absolute
+und	A1	/ʊnt/	and
+unentschieden	B1	/ʊnəntʃiːdən/	undecided, undetermined
+ungefähr	B1	/ˈʊnɡəfɛːɐ̯/	approximate
+ungewöhnlich	B1	/ˈʊnɡəˌvøːnlɪç/	uncommon, unusual, unordinary
+unglaublich	B1	/ʊnˈɡlau̯plɪç/	unbelievable, incredible
+unheimlich	B1	/ˈʊnˌhaɪ̯m.lɪç/	uncanny, creepy, eerie (causing fearful discomfort)
+unten	A1	/ˈʊntn̩/	below
+unter	A1	/ˈʊntɐ/	under
+unterbrechen	B1	/ʊntərˈbrɛçən/	to interrupt
+unterlassen	B1	/ˌʊntəʁˈlasən/	to refrain from, to eschew; to forbear, to stop doing something
+unternehmen	A2	/ˌʊntɐˈneːmən/	to undertake
+unterrichten	B1	[ˌʊntɐˈʁɪçtn̩]	to teach, to school
+untersagt	B1	/ʊntəʁsagt/	past participle of untersagen
+unterscheiden	B1	/ʊntərˈʃaɪ̯dən/	to distinguish, differentiate
+unterschiedlich	B1	/ˈʊntɐˌʃiːtlɪç/	different; differing, varying
+unterschreiben	A1	[ˌʊn.tɐˈʃʁaɪ̯.bn̩]	to sign (write one’s signature)
+unterstreichen	B1	[ʔʊntɐˈʃtʁaɪ̯çən]	to underscore, to underline
+unterstützen	B1	/ʊntɐˈʃtʏt͡sən/	to support, to assist, to help, to aid
+untersuchen	A2	/ʊntərˈzuːxən/	to examine, investigate (inspect or study carefully in order to reach a conclusion)
+unterwegs	B1	/ʊntərˈveːks/	on one’s way, underway, en route, in transit, going, travelling
+ursprünglich	B1	/ˈuːʁʃpʁʏŋlɪç/	original, initial, first
+vegetarisch	B1	/ˌveːɡeˈtaːʁɪʃ/	vegetarian
+verantwortlich	B1	[fɛɐ̯ˈʔantvɔʁtlɪç]	responsible
+verbieten	B1	/fəʁbiːtən/	to forbid, prohibit (someone from doing something)
+verbinden	B1	[fɛɐ̯ˈbɪndn̩]	to join, to combine, to connect, to interlink
+verboten	A1	/fɛɐ̯ˈboːtn̩/	past participle of verbieten
+verbrauchen	B1	/fɐˈbʁaʊ̯χən/	to consume, to use up
+verbringen	B1	[fɛɐ̯ˈbʁɪŋən]	to spend, to pass (a period of time)
+verdienen	A1	/fɛɐ̯ˈdiːnən/	to make money, to earn .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with an (+ dative) ‘on’]
+verdächtig	B1	/fɛɐ̯ˈdɛçtɪç/	suspicious, suspect
+vereinbaren	A2	/fɛʁˈaɪ̯nbaːʁən/	to agree upon
+vergeblich	B1	/fɛʁˈɡeːplɪç/	unavailing, in vain, futile, useless
+vergessen	A2	/fɛɐ̯ˈɡɛsən/	to forget (lose remembrance of)
+vergleichen	A2	/fɛʁˈɡlaɪ̯çən/	to compare
+vergnügt	B1	/fɛɐ̯ˈɡnyːkt/	past participle of vergnügen
+vergrößern	B1	/fɛɐ̯ˈɡʁøːsɐn/	to enlarge, to amplify, to increase
+verhaften	B1	/fɛɐ̯ˈhaftn̩/	to stop&nbsp;moving and instead stick, or make or become bound
+verheiratet	A1	/fɛɐ̯ˈhaɪ̯ʁaːtət/	past participle of verheiraten
+verhindern	B1	/fɛɐ̯ˈhɪndɐn/	to prevent, to inhibit, to keep (something) from happening.
+verkaufen	A1	/fɛɐ̯ˈkaʊ̯fən/	to sell (something in exchange for money)
+verlangen	B1	/fɛʁˈlaŋən/	to ask for, demand
+verlassen	B1	/fərˈlasən/	to leave, to abandon; to depart, to forsake
+verlieren	A2	[fɛɐ̯ˈliːʁən]	to lose (something, or a game)
+verlängern	B1	/fɛɐ̯ˈlɛŋɐn/	to lengthen
+vermeiden	B1	/fɛɐ̯ˈmaɪ̯dən/	to avoid
+vermieten	A1	/fɛɐ̯ˈmiːtn̩/	to rent (to someone), to rent out
+vermissen	B1	/fɛɐ̯ˈmɪsn̩/	to miss (to feel the absence of someone or something)
+vermuten	B1	/fɛɐ̯ˈmuːtən/	to assume, suppose, presume, suspect, (US) guess
+vernünftig	B1	/fɛɐ̯ˈnʏnftɪç/	reasonable, sensible
+verpacken	B1	/fɛʁˈpakən/	to pack
+verpassen	A2	/fəʁpassən/	to miss (be late for; be unable to use or attend)
+verpflegen	B1	/fərˈpfleːɡən/	to feed, nourish, especially a group away from home (e.g. travellers, workers, soldiers, prisoners)
+verpflichtet	B1	/fəʁpflɪçtət/	past participle of verpflichten
+verraten	B1	[fɛɐ̯ˈʁaːtn̩]	to betray, to be disloyal to
+verreisen	A2	/fɛʁˈʁaɪzn̩/	to take a trip, travel, go out of town
+verrückt	B1	/fɛɐˈʁʏkt/	past participle of verrücken
+verschieben	A2	/fɛrˈʃiːbən/	to move, to shift
+verschieden	A2	/fɛɐ̯ˈʃiːdn̩/	past participle of verscheiden
+verschreiben	B1	/fɛɐ̯ˈʃʁaɪ̯bn̩/	to prescribe (a substance)
+verschwinden	B1	/fɛɐ̯ˈʃvɪndn̩/	to disappear, to vanish, to move out of view
+versichern	B1	/ferˈzɪçərn/	to insure (to provide for compensation if some specified risk occurs)
+versprechen	B1	/fərˈʃprɛçən/	to promise
+verstehen	A1	/fərˈʃteːən/	to understand to hear and interpret
+verständlich	B1	/fəʁstɛndlɪç/	understandable, comprehensible
+versuchen	A2	/fɛɐ̯ˈzuːxən/	to try, to attempt  .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with zu (+ infinitive) ‘to do something’]
+versäumen	B1	[fɛʁˈzɔʏmən]	to miss, to omit, to fail to do something important
+verteilen	B1	/fɛʁˈtaɪ̯lən/	to distribute
+vertrauen	B1	/fɛɐ̯ˈtʁaʊ̯ən/	to trust, to place confidence in .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative or auf (+ accusative) ‘someone/something’]
+vertreten	B1	/ferˈtreːtən/	to step in, fill (a stead, gap)
+verursachen	B1	/fɛɐ̯ˈʔuːɐ̯ˌzaxn̩/	to cause, to induce
+verurteilen	B1	/fərˈu(ː)rˌtaɪ̯lən/	to convict, condemn, sentence
+verwandt	B1	/fɛɐ̯ˈvant/	past participle of verwenden (“to use, to utilize”)
+verwechseln	B1	[fɛɐ̯ˈvɛksl̩n]	to mix up; to confuse or mistake something for something else
+verwenden	B1	/fɛɐ̯ˈvɛndn̩/	to use, to employ, to apply
+verzeihen	B1	/fɛɐ̯ˈtsaɪ̯ən/	to forgive; to pardon; to excuse .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone’ and accusative ‘for something’ ]
+verzeihung	B1	/fɛɐ̯ˈtsaɪ̯ʊŋ/	forgiveness
+verzichten	B1	/ferˈtsɪçtən/	to give up, to go without, to live without, to make do without, to do without, to forgo, to dispense with .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with auf (+ accusative) ‘something’]
+veröffentlichen	B1	/fɛɐ̯ˈœfn̩tlɪçn/	to publish
+viel	A1	/fiːl/	much, a lot
+vielleicht	A1	/fiˈlaɪ̯çt/	perhaps, maybe
+virtuell	B1	/fɪʁtʊəll/	virtual (in effect; not fact)
+voll	A2	/fɔl/	full; filled
+volleyball	B1	/ˈvɔliˌbal/	volleyball (game)
+von	A1	/fɔn/	from
+voneinander	B1	/fonaɪnandəʁ/	from / of one another, from / of each other
+vor	A1	/foːr/	in front of, ahead of
+voraus	B1	/foˈʁaʊ̯s/	in front, ahead .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘of someone/something’]
+voraussichtlich	B1	/foʁaʊssɪçtlɪç/	expected, anticipated, prospected
+vorbei	A2	[foːɐ̯ˈbaɪ̯]	over, past, up (of time)
+vorbereiten	A2	/ˈfoːʁbəˌʁaɪ̯tən/	to prepare
+vorgestern	A2	/foʁgəstəʁn/	ereyesterday, the day before yesterday
+vorhaben	B1	/ˈfoːʁˌhaːbən/	to intend, to have (something) planned, to have (something) to do
+vorher	A2	[ˈfoːɐ̯.heːɐ̯]	beforehand, previously, before
+vorhin	B1	/ˈfoːɐ̯hɪn/	earlier (a short time ago, typically between minutes and a few hours ago)
+vorkommen	B1	[ˈfoːɐ̯ˌkɔmən]	to appear, to occur
+vorlesen	B1	/ˈfoːɐ̯ˌleːzn̩/	to read (aloud)
+vorläufig	B1	/ˈfoːɐ̯lɔɪ̯fɪç/	preliminary
+vorn	B1	/fɔʁn/	in front
+vorschlagen	B1	/ˈfoːɐ̯ˌʃlaːɡŋ/	to propose, to suggest
+vorsichtig	A2	/ˈfoːɐ̯ˌzɪçtɪç/	deliberate (not hasty or sudden); careful, cautious, wary, circumspect
+vorwärts	A2	/ˈfoːr.vɛrts/	forwards, forward; onwards, onward
+völlig	B1	/ˈfœlɪç/	complete, total, utter
+waagerecht	B1	/ˈvaːɡəʁɛçt/	horizontal (parallel to the plane of the horizon)
+wach	A2	/vax/	awake
+wachsen	B1	/ˈvaksn̩/	to grow
+wahnsinnig	B1	/ˈvaːnˌzɪnɪç/	mad, insane
+wahr	A2	/vaːr/	true, real
+wahrscheinlich	A2	/vaː(ɐ̯)ˈʃaɪ̯nlɪç/	likely, probable, plausible
+wandern	A1	/ˈvandɐn/	to hike, to go trekking
+wann	A1	/van/	when
+warm	A2	/varm/	warm; mildly hot
+warnen	B1	/ˈvaʁnən/	to warn, to caution, to admonish .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘someone’ and vor (+ dative) ‘about/against something’]
+warten	A1	/ˈvartən/	to wait (for) .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with auf (+ accusative)]
+warum	A1	/vaˈʁʊm/	why; for what reason
+was	A1	/vas/	what
+wechseln	A2	[ˈvɛksl̩n]	to change, to exchange
+wecken	A2	/ˈvɛkŋ̩/	to wake, to wake up
+wegen	A2	/ˈveːɡən/	for, because of
+wehtun	A2	[ˈveːtuːn]	.mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative] to hurt
+weiblich	A1	/ˈvaɪ̯plɪç/	female
+weich	A2	/vaɪ̯ç/	soft
+weil	A2	/vaɪ̯l/	because, given that
+weinen	A2	/ˈvaɪ̯nən/	to weep, cry
+weit	A1	/vaɪ̯t/	wide
+weiter	A1	[ˈvaɪ̯tɐ]	comparative degree of weit
+welcher	A2	/ˈvɛlçər/	which; what
+weltweit	B1	/ˈvɛltvaɪ̯t/	worldwide
+wenden	B1	/ˈvɛndən/	to turn something so as to cook or roast it from both sides
+wenig	A1	/ˈveːnɪç/	little, few (a small amount, a small number)
+wenigstens	A2	[ˈveːnɪçstn̩s]	at least
+wenn	A2	/vɛn/	when, whenever
+wer	A1	/veːr/	who (what person or people)
+werden	A1	/ˈveːʁdən/	will, to be going to, forms the future tense .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with bare infinitive ‘do something’]
+werfen	B1	/ˈvɛrfən/	to throw
+wert	B1	/veːrt/	worth, worthy of .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative or  genitive ‘something’]
+wertlos	B1	/ˈveːɐ̯tˌloːs/	worthless
+wertvoll	B1	[ˈvɛɐ̯tfɔl]	valuable
+weshalb	B1	/vɛsˈhalp/	why
+wetten	B1	/ˈvɛtən/	to bet
+wichtig	A1	/ˈvɪçtɪç/	important, relevant, significant, weighty .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘to someone’ or für (+ dative) ‘for something/to someone’]
+widersprechen	B1	/ˌviːdɐˈʃpʁɛçn̩/	to object; to disagree
+wie	A1	/viː/	how
+wieder	A2	/ˈviːdɐ/	again; indicates that the action taking place has happened before
+wiederholen	A1	/ˌviːdɐˈhoːlən/	to repeat (to do or say again)
+wiegen	B1	/ˈviːɡən/	to weigh; to be of a certain weight
+wieso	B1	/viˈzoː/	why
+wild	B1	/vɪlt/	wild
+willkommen	A1	/vɪlˈkɔmən/	welcome (received with gladness)
+windig	A2	/ˈvɪndɪç/	windy
+winken	B1	/ˈvɪŋkn̩/	to wave one's hand
+wir	A1	/viːɐ̯/	we
+wirken	B1	/ˈvɪrkən/	to function, to be effective, to work
+wirklich	A2	/ˈvɪʁklɪç/	real
+wissen	A1	/ˈvɪsn̩/	to know; to be aware of (a fact)
+witzig	A2	/ˈvɪtsɪç/	funny, humorous, witty
+wo	A1	/voː/	where (at what place)
+woher	A1	/voˈheːɐ̯/	where from, whence
+wohin	A1	/voˈhɪn/	where to, whither
+wohl	B1	/voːl/	possibly, probably; as I was told (modal particle expressing an assumption, often like English must + infinitive, or  guess + clause)
+wohnen	A1	/ˈvoːnən/	to live, reside, dwell (to remain or be settled permanently, or for a considerable time)
+wollen	A1	/ˈvɔlən/	wool; woolen, woollen
+worum	B1	/voˈʁʊm/	about what
+worüber	B1	/ˈvoːˌʁyːbɐ/	generally corresponding to über was; mainly: over what about what
+wunderbar	A1	/ˈvʊndəʁˌbaːʁ/	wonderful
+wunderschön	B1	[ˌvʊndɐˈʃøːn]	gorgeous, very beautiful
+wählen	A2	/ˈvɛːlən/	to choose, to select
+während	B1	/ˈvɛːʁənt/	while
+wünschen	A2	/ˈvʏnʃən/	to wish for; to make a wish for; to want; to desire
+wütend	B1	/ˈvyːtn̩t/	present participle of wüten
+zahlen	A1	/ˈtsaːln̩/	to pay .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘money, etc.’ and an (+ accusative) ‘to someone/something’]
+zahlreich	B1	[ˈtsaːlʁaɪ̯ç]	numerous
+zeichnen	A2	/ˈt͡saɪ̯çnən/	to draw, to sketch
+zeigen	A2	/ˈt͡saɪ̯ɡən/	to show, make see
+zelten	B1	/tsəltən/	to camp, tent (to stay in the outdoors in a tent)
+zentral	B1	/t͡sɛnˈtʁaːl/	central
+zerstören	B1	/t͡sɛɐ̯ˈʃtøːʁən/	to destroy, demolish, devastate, eliminate
+ziehen	B1	/ˈt͡siːən/	to pull; to drag [auxiliary haben]
+ziemlich	B1	/ˈtsiːmlɪç/	pretty, quite, rather, fairly, kind of
+zu	A1	/t͡suː/	to, towards (indicates directionality)
+zubereiten	B1	/ˈtsuːbəˌʁaɪ̯tn̩/	to prepare
+zuerst	A2	/tsuˈʔeːɐ̯st/	first, firstly
+zufrieden	A1	[t͡suˈfʁiːdn̩]	satisfied, content, happy (with something)
+zufällig	B1	/ˈt͡suːfɛlɪç/	random, by chance or stochastic
+zugehen	B1	/ˈtsuːɡeːən/	to shut
+zugänglich	B1	/ˈtsuːɡɛŋlɪç/	accessible, open, able to be factually or legally reached or accessed
+zuhören	A2	/ˈt͡suːˌhøːʁən/	to listen .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘to someone/something’]
+zukünftig	B1	/ˈt͡suːˌkʏnftɪç/	future
+zuletzt	A2	/t͡suˈlɛt͡st/	finally; lastly; in the end
+zumachen	A2	[ˈtsuːmaxn̩]	to close; to shut
+zumindest	B1	/t͡suˈmɪndəst/	at least
+zunehmen	B1	[ˈtsuːneːmən]	to increase
+zunächst	B1	/tsuˈnɛːçst/	first, first of all, in the first place, to begin with, initially
+zurechtkommen	B1	[t͡suˈʁɛçtˌkɔmən]	to cope, to deal .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with mit (+ dative) ‘with someone/something’]
+zurzeit	A1	/tsʊrˈtsaɪt/	currently
+zurück	A1	/t͡suˈʁʏk/	back, backward, backwards, to the rear.
+zusagen	B1	/ˈtsuːzaːɡn̩/	to accept, to promise to come
+zusammen	A1	/tsuˈzamən/	together, jointly
+zusammenfassen	B1	/tsuˈzamənˌfasn̩/	to summarize, to sum up
+zuschauen	B1	/tsʊʃaʊən/	to look on
+zustimmen	B1	/ˈt͡suːˌʃtɪmən/	to agree .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘to/on/with something’]
+zuständig	B1	/ˈt͡suːˌʃtɛndɪç/	competent, cognizant (having jurisdiction or authority over a particular issue or question)
+zusätzlich	B1	[ˈt͡suːˌzɛt͡slɪç]	additional, extra, supplementary
+zuverlässig	B1	/ˈt͡suːfɛɐ̯ˌlɛsɪç/	reliable, dependable, trustworthy
+zwar	B1	/tsvaːr/	Signals a following contrary clause, which is usually introduced with aber (“but”), stressing that the speaker is aware of the contradiction, but that it does not invalidate the statement.
+zweifeln	B1	/ˈtsvaɪ̯fəln/	to doubt, to be doubtful .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with an ‘of’]
+zwischen	A1	/ˈtsvɪʃən/	between
+zählen	B1	/ˈtsɛːlən/	to count (to determine the number of objects in a group)
+ähnlich	B1	/ˈɛːnlɪç/	similar, alike, resembling .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative or wie (+ case of preceding noun) ‘to someone/something’]
+ändern	A2	/ˈʔɛndɐn/	to change, to alter
+ängstlich	B1	/ˈɛŋstlɪç/	fearful, anxious
+äußerlich	B1	/ˈɔʏ̯səʁˌlɪç/	external, outward, extrinsic
+öffentlich	B1	/ˈœfəntlɪç/	public
+öffnen	A1	/ˈʔœfnən/	to open (to make something accessible or allow for passage by moving from a shut position)
+üben	A2	/ˈyːbən/	to practice, to drill, to train
+über	A1	/ˈyːbɐ/	.mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative or dative] above, over
+überall	A2	/ˌyːbɐˈʔal/	everywhere
+überfahren	B1	/yːbɐˈfaːʁən/	to run over, to run down
+überhaupt	B1	/ˌyːbɐˈhaʊ̯pt/	overall, in general
+überholen	B1	/yːbɐˈhoːlən/	to overtake; to pass (e.g. a vehicle, a runner)
+überlegen	B1	/ˌʔyːbɐˈleːɡŋ̩/	superior
+übermorgen	A2	/ˈyːbɐˌmɔʁɡn̩/	overmorrow, the day after tomorrow
+übernachten	A1	/yːbəʁˈnaxtən/	to stay overnight, to overnight, stay the night, sleep over
+übernehmen	B1	/ˌʔyːbɐˈneːmən/	to take over (a task, a position, responsibilities from someone else)
+überprüfen	B1	[yːbɐˈpʁyːfn̩]	to check, to verify
+überqueren	B1	/ˌʔyːbɐˈkveːʁən/	to cross, to traverse
+überraschen	B1	/ˌyːbɐˈʁaʃn̩/	to surprise
+überreden	B1	/yːbərˈreːdən/	to talk over, to talk into, to persuade
+übersetzen	A2	/ˌyːbərˈzɛtsən/	to translate, to interpret .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘something’, along with in (+ accusative) ‘into a language/etc.’ or aus (+ dative) ‘from a language/etc.’]
+übertreiben	B1	/ˌyːbəʁˈtʁaɪ̯bən/	to exaggerate
+überweisen	A1	/ˌyːbəʁˈvaɪ̯zən/	to transfer, to wire .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘money’ and auf (+ accusative) ‘to someone/something’]
+üblich	B1	[ˈyːplɪç]	usual
+übrig	B1	/ˈyːbʁɪç/	rest of, remaining
+übrigens	B1	/ˈyːbʁɪɡəns/	apart from that, else, for the rest, for everything else

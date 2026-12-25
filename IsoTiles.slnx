@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/IsoTiles.Cli/IsoTiles.Cli.csproj" />
+    <Project Path="src/IsoTiles.Core/IsoTiles.Core.csproj" />
+    <Project Path="src/IsoTiles.Gui/IsoTiles.Gui.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/IsoTiles.Core.Tests/IsoTiles.Core.Tests.csproj" />
+  </Folder>
+</Solution>

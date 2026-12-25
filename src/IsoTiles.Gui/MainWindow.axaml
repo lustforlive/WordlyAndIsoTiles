@@ -1,0 +1,352 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="IsoTiles.Gui.MainWindow"
+        Title="IsoTiles — конструктор изометрических тайлов"
+        Width="1240" Height="820"
+        WindowStartupLocation="CenterScreen">
+
+  <Grid RowDefinitions="Auto,Auto,*,Auto">
+
+    <!-- ===== Меню ===== -->
+    <Menu Grid.Row="0">
+      <MenuItem Header="Файл">
+        <MenuItem Header="Новый" Click="OnNewClick" InputGesture="Ctrl+N"/>
+        <MenuItem Header="Открыть…" Click="OnOpenClick" InputGesture="Ctrl+O"/>
+        <MenuItem Header="Сохранить" Click="OnSaveClick" InputGesture="Ctrl+S"/>
+        <Separator/>
+        <MenuItem Header="Экспорт PNG…" Click="OnExportClick" InputGesture="Ctrl+E"/>
+        <Separator/>
+        <MenuItem Header="Выход" Click="OnExitClick"/>
+      </MenuItem>
+      <MenuItem Header="Вид">
+        <MenuItem x:Name="MenuGrid" Header="Показывать сетку (G)" Click="OnToggleGridClick"/>
+        <MenuItem x:Name="MenuWireframe" Header="Каркасный режим" Click="OnToggleWireframeClick"/>
+        <Separator/>
+        <MenuItem Header="Приблизить (+)" Click="OnZoomInClick"/>
+        <MenuItem Header="Отдалить (−)" Click="OnZoomOutClick"/>
+        <MenuItem Header="Развернуть вид на 90° (T)" Click="OnRotateViewClick"/>
+        <MenuItem Header="Ракурс">
+          <MenuItem Header="0° (исходный)" Click="OnRotateView0Click"/>
+          <MenuItem Header="90°" Click="OnRotateView90Click"/>
+          <MenuItem Header="180°" Click="OnRotateView180Click"/>
+          <MenuItem Header="270°" Click="OnRotateView270Click"/>
+        </MenuItem>
+        <MenuItem Header="Сбросить вид" Click="OnResetViewClick"/>
+      </MenuItem>
+      <MenuItem Header="Тема">
+        <MenuItem Header="Системная" Click="OnThemeSystemClick"/>
+        <MenuItem Header="Светлая" Click="OnThemeLightClick"/>
+        <MenuItem Header="Тёмная" Click="OnThemeDarkClick"/>
+      </MenuItem>
+      <MenuItem x:Name="SamplesMenu" Header="Примеры"/>
+      <MenuItem x:Name="SceneMenu" Header="Сцена"/>
+      <MenuItem Header="Справка">
+        <MenuItem Header="Справка и горячие клавиши (F1)" Click="OnHelpClick"/>
+        <MenuItem Header="Работа из командной строки" Click="OnHelpCliClick"/>
+      </MenuItem>
+    </Menu>
+
+    <!-- ===== Панель сцены: несколько тайлов на одном холсте ===== -->
+    <Border Grid.Row="1" Padding="8,4" Background="#11777777" BorderBrush="#8884" BorderThickness="0,0,0,1">
+      <WrapPanel Orientation="Horizontal" VerticalAlignment="Center">
+        <TextBlock Text="Сцена:" FontWeight="Bold" VerticalAlignment="Center" Margin="0,0,6,0"/>
+        <ComboBox x:Name="PlacementBox" Width="235" Margin="0,0,8,0"
+                  SelectionChanged="OnPlacementSelected"/>
+        <Button Content="+ Копия тайла" Click="OnPlacementDuplicateClick" Margin="0,0,4,0"
+                ToolTip.Tip="Добавить копию выбранного тайла в соседнюю свободную клетку (D)"/>
+        <Button Content="+ Пустой тайл" Click="OnPlacementAddEmptyClick" Margin="0,0,4,0"/>
+        <Button Content="Удалить тайл" Click="OnPlacementDeleteClick" Margin="0,0,4,0"/>
+        <Button Content="↺ 90°" Click="OnPlacementRotateLeftClick" Margin="0,0,2,0"
+                ToolTip.Tip="Повернуть выбранный тайл в сцене на 90° против часовой"/>
+        <Button Content="↻ 90°" Click="OnPlacementRotateRightClick" Margin="0,0,8,0"
+                ToolTip.Tip="Повернуть выбранный тайл в сцене на 90° по часовой"/>
+        <TextBlock Text="Клетка X" VerticalAlignment="Center" FontSize="12" Opacity="0.75"/>
+        <TextBox x:Name="PlacementXBox" Width="42" Margin="4,0,6,0"/>
+        <TextBlock Text="Y" VerticalAlignment="Center" FontSize="12" Opacity="0.75"/>
+        <TextBox x:Name="PlacementYBox" Width="42" Margin="4,0,6,0"/>
+        <Button Content="Переместить" Click="OnPlacementMoveClick"/>
+        <ToggleButton x:Name="TileMoveModeToggle" Content="✥ Двигать тайл" Margin="8,0,0,0"
+                      Click="OnTileMoveModeToggleClick"
+                      ToolTip.Tip="Режим перемещения тайла целиком по клеткам сцены мышью (также работает Ctrl/⌘ + перетаскивание)"/>
+      </WrapPanel>
+    </Border>
+
+    <!-- ===== Рабочая область ===== -->
+    <Grid Grid.Row="2" ColumnDefinitions="252,*,292">
+
+      <!-- ===== Слои ===== -->
+      <Border Grid.Column="0" Margin="8" BorderBrush="#8888" BorderThickness="1" CornerRadius="6" Padding="8">
+        <Grid RowDefinitions="Auto,*,Auto,Auto,Auto,Auto">
+          <TextBlock Grid.Row="0" Text="Слои (снизу → верх)" FontWeight="Bold" Margin="0,0,0,6"/>
+          <ListBox x:Name="LayersList" Grid.Row="1" SelectionChanged="OnLayerSelected" MinHeight="80"/>
+
+          <UniformGrid Grid.Row="2" Rows="1" Columns="3" Margin="0,8,0,0">
+            <Button Content="+ слой" Click="OnLayerAddClick" Margin="0,0,2,0"/>
+            <Button Content="▲ выше" Click="OnLayerUpClick" Margin="0,0,2,0"/>
+            <Button Content="▼ ниже" Click="OnLayerDownClick"/>
+          </UniformGrid>
+          <StackPanel Grid.Row="3" Margin="0,4,0,0" Spacing="4">
+            <Button Content="Скрыть / показать слой" Click="OnLayerToggleVisibleClick"
+                    HorizontalAlignment="Stretch"/>
+            <Button Content="Удалить слой" Click="OnLayerDeleteClick"
+                    HorizontalAlignment="Stretch"/>
+          </StackPanel>
+
+          <StackPanel Grid.Row="4" Margin="0,10,0,0">
+            <TextBlock Text="Имя слоя" FontSize="12" Opacity="0.75"/>
+            <TextBox x:Name="LayerNameBox"/>
+            <TextBlock Text="Высота над основанием (0…)" FontSize="12" Opacity="0.75" Margin="0,6,0,0"/>
+            <TextBox x:Name="LayerElevationBox"/>
+            <Button Content="Применить свойства слоя" Click="OnLayerApplyClick" Margin="0,6,0,0"
+                    HorizontalAlignment="Stretch"/>
+          </StackPanel>
+
+          <StackPanel Grid.Row="5" Margin="0,8,0,0">
+            <CheckBox x:Name="LayerVisibleBox" Content="Слой виден на холсте"
+                      IsCheckedChanged="OnLayerVisibleChanged"/>
+            <TextBlock Text="Слои рисуются по возрастанию высоты: выше высота — слой поверх остальных. ▲/▼ меняют высоту на 0,1; точное значение — поле «Высота» + «Применить»."
+                       FontSize="11" TextWrapping="Wrap" Opacity="0.65" Margin="0,8,0,0"/>
+          </StackPanel>
+        </Grid>
+      </Border>
+
+      <!-- ===== Холст ===== -->
+      <Border x:Name="CanvasHost" Grid.Column="1" Margin="4" Background="#22777777"
+              BorderBrush="#8888" BorderThickness="1" CornerRadius="6"
+              ClipToBounds="True" Focusable="True"
+              PointerWheelChanged="OnCanvasWheel"
+              PointerPressed="OnCanvasPressed"
+              PointerMoved="OnCanvasMoved"
+              PointerReleased="OnCanvasReleased"
+              PointerExited="OnCanvasExited"
+              SizeChanged="OnCanvasSizeChanged">
+        <Canvas x:Name="TileCanvas"/>
+      </Border>
+
+      <!-- ===== Примитивы и свойства (всё в прокручиваемом стеке — ничего не перекрывается) ===== -->
+      <Border Grid.Column="2" Margin="8" BorderBrush="#8888" BorderThickness="1" CornerRadius="6" Padding="8">
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+          <StackPanel>
+
+            <TextBlock Text="Примитивы слоя" FontWeight="Bold"/>
+            <UniformGrid Rows="4" Columns="2" Margin="0,6,0,0">
+              <Button Content="+ Полигон" Click="OnAddPolygonClick" Margin="0,0,2,2"/>
+              <Button Content="+ Линия" Click="OnAddLineClick" Margin="0,0,0,2"/>
+              <Button Content="+ Эллипс" Click="OnAddEllipseClick" Margin="2,0,2,0"/>
+              <Button Content="+ Куб" Click="OnAddBoxClick" Margin="0,0,0,0"/>
+              <Button Content="+ Пирамида" Click="OnAddPyramidClick" Margin="2,0,2,0"/>
+              <Button Content="+ На стене" Click="OnAddWallClick" Margin="0,0,0,0"/>
+              <Button Content="+ Дуга" Click="OnAddArcClick" Margin="2,0,2,0"/>
+            </UniformGrid>
+
+            <ListBox x:Name="ShapesList" SelectionChanged="OnShapeSelected"
+                     MinHeight="60" MaxHeight="180" Margin="0,8,0,0"/>
+
+            <UniformGrid Rows="1" Columns="3" Margin="0,6,0,0">
+              <Button Content="Удалить" Click="OnShapeDeleteClick" Margin="0,0,2,0"/>
+              <Button Content="▲ выше" Click="OnShapeUpClick" Margin="0,0,2,0"/>
+              <Button Content="▼ ниже" Click="OnShapeDownClick"/>
+            </UniformGrid>
+            <Button Content="↻ Повернуть на 90° (R)" Click="OnShapeRotateClick" Margin="0,4,0,0"
+                    HorizontalAlignment="Stretch"/>
+
+            <!-- Свойства выделенного примитива -->
+            <StackPanel x:Name="ShapePropsPanel" IsVisible="False" Margin="0,8,0,0">
+              <TextBlock Text="Имя" FontSize="12" Opacity="0.75"/>
+              <TextBox x:Name="ShapeNameBox"/>
+
+              <TextBlock Text="Заливка" FontSize="12" Opacity="0.75" Margin="0,6,0,0"/>
+              <TextBox x:Name="ShapeFillBox"/>
+              <WrapPanel x:Name="FillPalette" Margin="0,3,0,0"/>
+
+              <TextBlock Text="Контур" FontSize="12" Opacity="0.75" Margin="0,8,0,0"/>
+              <TextBox x:Name="ShapeStrokeBox"/>
+              <WrapPanel x:Name="StrokePalette" Margin="0,3,0,0"/>
+
+              <TextBlock Text="Толщина контура (px)" FontSize="12" Opacity="0.75" Margin="0,8,0,0"/>
+              <TextBox x:Name="ShapeThicknessBox"/>
+
+              <!-- Геометрия куба -->
+              <TextBlock x:Name="BoxPropsHeader" Text="Куб: основание и высота" FontSize="12" FontWeight="Bold" Opacity="0.8" Margin="0,10,0,0"/>
+              <Grid x:Name="BoxPropsGrid" ColumnDefinitions="*,*" RowDefinitions="Auto,Auto,Auto">
+                <StackPanel Grid.Row="0" Grid.Column="0" Margin="0,3,4,0">
+                  <TextBlock Text="X (лево)" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="BoxXBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="0" Grid.Column="1" Margin="0,3,0,0">
+                  <TextBlock Text="Y (верх)" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="BoxYBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="1" Grid.Column="0" Margin="0,3,4,0">
+                  <TextBlock Text="Ширина" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="BoxWBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="1" Grid.Column="1" Margin="0,3,0,0">
+                  <TextBlock Text="Глубина" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="BoxDBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="2" Grid.Column="0" Margin="0,3,4,0">
+                  <TextBlock Text="Высота" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="BoxHBox"/>
+                </StackPanel>
+              </Grid>
+
+              <!-- Геометрия пирамиды -->
+              <TextBlock x:Name="PyramidPropsHeader" Text="Пирамида: основание и высота" FontSize="12" FontWeight="Bold" Opacity="0.8" Margin="0,10,0,0"/>
+              <Grid x:Name="PyramidPropsGrid" IsVisible="False" ColumnDefinitions="*,*" RowDefinitions="Auto,Auto,Auto">
+                <StackPanel Grid.Row="0" Grid.Column="0" Margin="0,3,4,0">
+                  <TextBlock Text="X (лево)" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="PyrXBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="0" Grid.Column="1" Margin="0,3,0,0">
+                  <TextBlock Text="Y (верх)" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="PyrYBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="1" Grid.Column="0" Margin="0,3,4,0">
+                  <TextBlock Text="Ширина" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="PyrWBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="1" Grid.Column="1" Margin="0,3,0,0">
+                  <TextBlock Text="Глубина" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="PyrDBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="2" Grid.Column="0" Margin="0,3,4,0">
+                  <TextBlock Text="Высота" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="PyrHBox"/>
+                </StackPanel>
+              </Grid>
+
+              <!-- Линия (отрезок A–B) -->
+              <TextBlock x:Name="LinePropsHeader" Text="Линия: тяните точки A и B на холсте" FontSize="12" FontWeight="Bold" Opacity="0.8" Margin="0,10,0,0"/>
+              <Grid x:Name="LinePropsGrid" IsVisible="False" ColumnDefinitions="*,*" RowDefinitions="Auto,Auto">
+                <StackPanel Grid.Row="0" Grid.Column="0" Margin="0,3,4,0">
+                  <TextBlock Text="A: X" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="LineAxBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="0" Grid.Column="1" Margin="0,3,0,0">
+                  <TextBlock Text="A: Y" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="LineAyBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="1" Grid.Column="0" Margin="0,3,4,0">
+                  <TextBlock Text="B: X" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="LineBxBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="1" Grid.Column="1" Margin="0,3,0,0">
+                  <TextBlock Text="B: Y" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="LineByBox"/>
+                </StackPanel>
+              </Grid>
+              <TextBlock Text="Оранжевые кружки на концах линии можно перетаскивать мышью: угол и длина — любые. Координаты выше — для точной правки."
+                         FontSize="11" TextWrapping="Wrap" Opacity="0.65" Margin="0,4,0,0"/>
+
+              <!-- Вертикальный прямоугольник на стене -->
+              <TextBlock x:Name="WallPropsHeader" Text="На стене: линия A–B, низ и высота" FontSize="12" FontWeight="Bold" Opacity="0.8" Margin="0,10,0,0"/>              <Grid x:Name="WallPropsGrid" IsVisible="False" ColumnDefinitions="*,*" RowDefinitions="Auto,Auto,Auto">
+                <StackPanel Grid.Row="0" Grid.Column="0" Margin="0,3,4,0">
+                  <TextBlock Text="A: X" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="WallAxBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="0" Grid.Column="1" Margin="0,3,0,0">
+                  <TextBlock Text="A: Y" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="WallAyBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="1" Grid.Column="0" Margin="0,3,4,0">
+                  <TextBlock Text="B: X" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="WallBxBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="1" Grid.Column="1" Margin="0,3,0,0">
+                  <TextBlock Text="B: Y" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="WallByBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="2" Grid.Column="0" Margin="0,3,4,0">
+                  <TextBlock Text="Низ (z)" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="WallBaseBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="2" Grid.Column="1" Margin="0,3,0,0">
+                  <TextBlock Text="Высота" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="WallHBox"/>
+                </StackPanel>
+              </Grid>
+
+              <!-- Дуга (кольцевой сектор) -->
+              <TextBlock x:Name="ArcPropsHeader" Text="Дуга: тяните кружки A/B и радиусов на холсте" FontSize="12" FontWeight="Bold" Opacity="0.8" Margin="0,10,0,0"/>
+              <Grid x:Name="ArcPropsGrid" IsVisible="False" ColumnDefinitions="*,*" RowDefinitions="Auto,Auto,Auto">
+                <StackPanel Grid.Row="0" Grid.Column="0" Margin="0,3,4,0">
+                  <TextBlock Text="Центр X" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="ArcCxBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="0" Grid.Column="1" Margin="0,3,0,0">
+                  <TextBlock Text="Центр Y" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="ArcCyBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="1" Grid.Column="0" Margin="0,3,4,0">
+                  <TextBlock Text="Внешний R" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="ArcOuterBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="1" Grid.Column="1" Margin="0,3,0,0">
+                  <TextBlock Text="Внутренний R" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="ArcInnerBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="2" Grid.Column="0" Margin="0,3,4,0">
+                  <TextBlock Text="Нач. угол" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="ArcStartBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="2" Grid.Column="1" Margin="0,3,0,0">
+                  <TextBlock Text="Дуга (°)" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="ArcSweepBox"/>
+                </StackPanel>
+              </Grid>
+              <TextBlock Text="Оранжевые кружки на концах дуги — начальный и конечный угол; кружки на середине кольца — внешний и внутренний радиус. Саму дугу можно тащить целиком. Числа выше — для точной правки."
+                         FontSize="11" TextWrapping="Wrap" Opacity="0.65" Margin="0,4,0,0"/>
+              <!-- Геометрия эллипса -->
+              <TextBlock x:Name="EllipsePropsHeader" Text="Эллипс: центр и радиусы" FontSize="12" FontWeight="Bold" Opacity="0.8" Margin="0,10,0,0"/>
+              <Grid x:Name="EllipsePropsGrid" IsVisible="False" ColumnDefinitions="*,*" RowDefinitions="Auto,Auto">
+                <StackPanel Grid.Row="0" Grid.Column="0" Margin="0,3,4,0">
+                  <TextBlock Text="Центр X" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="EllCxBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="0" Grid.Column="1" Margin="0,3,0,0">
+                  <TextBlock Text="Центр Y" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="EllCyBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="1" Grid.Column="0" Margin="0,3,4,0">
+                  <TextBlock Text="Радиус X" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="EllRxBox"/>
+                </StackPanel>
+                <StackPanel Grid.Row="1" Grid.Column="1" Margin="0,3,0,0">
+                  <TextBlock Text="Радиус Y" FontSize="11" Opacity="0.7"/>
+                  <TextBox x:Name="EllRyBox"/>
+                </StackPanel>
+              </Grid>
+
+              <Button Content="Применить свойства примитива" Click="OnShapeApplyClick" Margin="0,10,0,0"
+                      HorizontalAlignment="Stretch"/>
+            </StackPanel>
+
+            <!-- Режимы просмотра -->
+            <StackPanel Margin="0,10,0,0">
+              <Separator Margin="0,0,0,6"/>
+              <CheckBox x:Name="GridCheck" Content="Показывать сетку" IsCheckedChanged="OnGridCheckChanged"/>
+              <CheckBox x:Name="WireframeCheck" Content="Каркасный режим" IsCheckedChanged="OnWireframeCheckChanged"/>
+              <TextBlock Text="Разнести слои" FontSize="12" Opacity="0.75" Margin="0,6,0,0"/>
+              <Slider x:Name="ExplodeSlider" Minimum="0" Maximum="1" Value="0"
+                      ValueChanged="OnExplodeSliderChanged"/>
+              <TextBlock Text="Масштаб" FontSize="12" Opacity="0.75" Margin="0,6,0,0"/>
+              <Slider x:Name="ZoomSlider" Minimum="0.1" Maximum="16" Value="1"
+                      ValueChanged="OnZoomSliderChanged"/>
+              <Button x:Name="RotateViewButton" Content="↻ Развернуть вид: 0° (T)"
+                      Click="OnRotateViewClick" Margin="0,8,0,0"
+                      HorizontalAlignment="Stretch"/>
+              <TextBlock Text="Разворот вида на 90° меняет ракурс всего тайла; экспорт PNG использует тот же ракурс."
+                         FontSize="11" TextWrapping="Wrap" Opacity="0.65" Margin="0,6,0,0"/>
+            </StackPanel>
+          </StackPanel>
+        </ScrollViewer>
+      </Border>
+    </Grid>
+
+    <!-- ===== Статусбар ===== -->
+    <Border Grid.Row="3" Padding="10,4" Background="#22777777">
+      <TextBlock x:Name="StatusBar" Text="Готово"/>
+    </Border>
+  </Grid>
+</Window>

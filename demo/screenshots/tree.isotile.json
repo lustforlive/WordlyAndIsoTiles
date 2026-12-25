@@ -1,0 +1,103 @@
+{
+  "Name": "\u0414\u0435\u0440\u0435\u0432\u043E",
+  "Background": "#F2EFE9",
+  "Layers": [
+    {
+      "Name": "\u0422\u0440\u0430\u0432\u0430",
+      "Elevation": 0,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "polygon",
+          "Points": [
+            {
+              "X": 0,
+              "Y": 0
+            },
+            {
+              "X": 1,
+              "Y": 0
+            },
+            {
+              "X": 1,
+              "Y": 1
+            },
+            {
+              "X": 0,
+              "Y": 1
+            }
+          ],
+          "Kind": "Polygon",
+          "Name": "\u0422\u0440\u0430\u0432\u0430",
+          "Fill": "#8BC34A",
+          "Stroke": "#689F38",
+          "StrokeThickness": 1
+        }
+      ]
+    },
+    {
+      "Name": "\u0421\u0442\u0432\u043E\u043B",
+      "Elevation": 0,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0.42,
+            "Y": 0.42
+          },
+          "Width": 0.16,
+          "Depth": 0.16,
+          "Height": 0.35,
+          "Kind": "Box",
+          "Name": "\u0421\u0442\u0432\u043E\u043B",
+          "Fill": "#8D6E63",
+          "Stroke": "#5D4037",
+          "StrokeThickness": 1
+        }
+      ]
+    },
+    {
+      "Name": "\u041A\u0440\u043E\u043D\u0430",
+      "Elevation": 0.35,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "ellipse",
+          "Center": {
+            "X": 0.5,
+            "Y": 0.5
+          },
+          "RadiusX": 0.3,
+          "RadiusY": 0.3,
+          "Kind": "Ellipse",
+          "Name": "\u041A\u0440\u043E\u043D\u0430 \u043D\u0438\u0436\u043D\u044F\u044F",
+          "Fill": "#66BB6A",
+          "Stroke": "#2E7D32",
+          "StrokeThickness": 1
+        }
+      ]
+    },
+    {
+      "Name": "\u041A\u0440\u043E\u043D\u0430 \u0432\u0435\u0440\u0445\u043D\u044F\u044F",
+      "Elevation": 0.55,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "ellipse",
+          "Center": {
+            "X": 0.45,
+            "Y": 0.45
+          },
+          "RadiusX": 0.22,
+          "RadiusY": 0.22,
+          "Kind": "Ellipse",
+          "Name": "\u041A\u0440\u043E\u043D\u0430 \u0432\u0435\u0440\u0445\u043D\u044F\u044F",
+          "Fill": "#81C784",
+          "Stroke": "#2E7D32",
+          "StrokeThickness": 1
+        }
+      ]
+    }
+  ]
+}

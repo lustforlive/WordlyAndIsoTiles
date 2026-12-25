@@ -1,0 +1,102 @@
+{
+  "Name": "\u0410\u0440\u043A\u0430",
+  "Background": "#F2EFE9",
+  "Layers": [
+    {
+      "Name": "\u041F\u043B\u0438\u0442\u0430",
+      "Elevation": 0,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0,
+            "Y": 0
+          },
+          "Width": 1,
+          "Depth": 1,
+          "Height": 0.12,
+          "Kind": "Box",
+          "Name": "\u041F\u043B\u0438\u0442\u0430",
+          "Fill": "#E8E0CE",
+          "Stroke": "#B09B6E",
+          "StrokeThickness": 1
+        }
+      ]
+    },
+    {
+      "Name": "\u041E\u043F\u043E\u0440\u0430",
+      "Elevation": 0.12,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0.14,
+            "Y": 0.44
+          },
+          "Width": 0.1,
+          "Depth": 0.1,
+          "Height": 0.3,
+          "Kind": "Box",
+          "Name": "\u041B\u0435\u0432\u0430\u044F \u043E\u043F\u043E\u0440\u0430",
+          "Fill": "#E8E0CE",
+          "Stroke": "#B09B6E",
+          "StrokeThickness": 1
+        },
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0.76,
+            "Y": 0.44
+          },
+          "Width": 0.1,
+          "Depth": 0.1,
+          "Height": 0.3,
+          "Kind": "Box",
+          "Name": "\u041F\u0440\u0430\u0432\u0430\u044F \u043E\u043F\u043E\u0440\u0430",
+          "Fill": "#E8E0CE",
+          "Stroke": "#B09B6E",
+          "StrokeThickness": 1
+        },
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0.14,
+            "Y": 0.44
+          },
+          "Width": 0.72,
+          "Depth": 0.1,
+          "Height": 0.08,
+          "Kind": "Box",
+          "Name": "\u041F\u0435\u0440\u0435\u043A\u0440\u044B\u0442\u0438\u0435",
+          "Fill": "#E8E0CE",
+          "Stroke": "#B09B6E",
+          "StrokeThickness": 1
+        }
+      ]
+    },
+    {
+      "Name": "\u0417\u0435\u043B\u0451\u043D\u0430\u044F \u043A\u0440\u044B\u0448\u0430",
+      "Elevation": 0.5,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0.12,
+            "Y": 0.43
+          },
+          "Width": 0.76,
+          "Depth": 0.12,
+          "Height": 0.05,
+          "Kind": "Box",
+          "Name": "\u041A\u0440\u044B\u0448\u0430",
+          "Fill": "#6FA043",
+          "Stroke": "#4C7A2B",
+          "StrokeThickness": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "Name": "\u0414\u043E\u043C\u0438\u043A",
+  "Background": "#F2EFE9",
+  "Layers": [
+    {
+      "Name": "\u0413\u0430\u0437\u043E\u043D",
+      "Elevation": 0,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "polygon",
+          "Points": [
+            {
+              "X": 0,
+              "Y": 0
+            },
+            {
+              "X": 1,
+              "Y": 0
+            },
+            {
+              "X": 1,
+              "Y": 1
+            },
+            {
+              "X": 0,
+              "Y": 1
+            }
+          ],
+          "Kind": "Polygon",
+          "Name": "\u0413\u0430\u0437\u043E\u043D",
+          "Fill": "#8BC34A",
+          "Stroke": "#689F38",
+          "StrokeThickness": 1
+        }
+      ]
+    },
+    {
+      "Name": "\u0421\u0442\u0435\u043D\u044B",
+      "Elevation": 0,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0.2,
+            "Y": 0.2
+          },
+          "Width": 0.6,
+          "Depth": 0.6,
+          "Height": 0.45,
+          "Kind": "Box",
+          "Name": "\u0421\u0442\u0435\u043D\u044B",
+          "Fill": "#E0B089",
+          "Stroke": "#8D6E63",
+          "StrokeThickness": 1
+        }
+      ]
+    },
+    {
+      "Name": "\u041A\u0440\u044B\u043B\u044C\u0446\u043E",
+      "Elevation": 0.01,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "polygon",
+          "Points": [
+            {
+              "X": 0.32,
+              "Y": 0.8
+            },
+            {
+              "X": 0.68,
+              "Y": 0.8
+            },
+            {
+              "X": 0.68,
+              "Y": 0.95
+            },
+            {
+              "X": 0.32,
+              "Y": 0.95
+            }
+          ],
+          "Kind": "Polygon",
+          "Name": "\u041A\u043E\u0432\u0440\u0438\u043A",
+          "Fill": "#795548",
+          "Stroke": "#5D4037",
+          "StrokeThickness": 1
+        }
+      ]
+    },
+    {
+      "Name": "\u041A\u0440\u044B\u0448\u0430",
+      "Elevation": 0.45,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0.15,
+            "Y": 0.15
+          },
+          "Width": 0.7,
+          "Depth": 0.7,
+          "Height": 0.2,
+          "Kind": "Box",
+          "Name": "\u041A\u0440\u044B\u0448\u0430",
+          "Fill": "#C62828",
+          "Stroke": "#8E0000",
+          "StrokeThickness": 1
+        }
+      ]
+    }
+  ]
+}

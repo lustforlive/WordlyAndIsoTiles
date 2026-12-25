@@ -1,0 +1,45 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="IsoTiles.Gui.ExportOptionsWindow"
+        Title="Экспорт PNG"
+        Width="400" Height="390"
+        CanResize="False"
+        WindowStartupLocation="CenterOwner">
+
+  <StackPanel Margin="16" Spacing="10">
+    <TextBlock Text="Размер изображения" FontWeight="Bold"/>
+
+    <ComboBox x:Name="PresetBox" HorizontalAlignment="Stretch"
+              SelectionChanged="OnPresetChanged"/>
+
+    <Grid ColumnDefinitions="*,10,*">
+      <StackPanel Grid.Column="0">
+        <TextBlock Text="Ширина, px" FontSize="12" Opacity="0.75"/>
+        <TextBox x:Name="WidthBox"/>
+      </StackPanel>
+      <StackPanel Grid.Column="2">
+        <TextBlock Text="Высота, px" FontSize="12" Opacity="0.75"/>
+        <TextBox x:Name="HeightBox"/>
+      </StackPanel>
+    </Grid>
+
+    <CheckBox x:Name="FitBox" Content="Вписать тайл/сцену в кадр (авто-масштаб)"
+              IsChecked="True"/>
+
+    <CheckBox x:Name="TransparentBox" Content="Прозрачный фон (PNG с альфа-каналом)"
+              IsChecked="True" IsCheckedChanged="OnTransparentChanged"/>
+
+    <StackPanel>
+      <TextBlock Text="Цвет фона (если не прозрачный)" FontSize="12" Opacity="0.75"/>
+      <TextBox x:Name="BackgroundBox" IsEnabled="False"/>
+    </StackPanel>
+
+    <TextBlock TextWrapping="Wrap" FontSize="11" Opacity="0.65"
+               Text="Без авто-масштаба используется текущий масштаб холста. Допустимый размер — от 16 до 8192 px. Разворот вида и все тайлы сцены берутся с холста."/>
+
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8" Margin="0,6,0,0">
+      <Button Content="Отмена" Click="OnCancelClick" IsCancel="True"/>
+      <Button Content="Экспорт" Click="OnExportClick" IsDefault="True"/>
+    </StackPanel>
+  </StackPanel>
+</Window>

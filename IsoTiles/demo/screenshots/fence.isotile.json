@@ -1,0 +1,241 @@
+{
+  "Name": "\u0417\u0430\u0431\u043E\u0440",
+  "Background": "#F2EFE9",
+  "Layers": [
+    {
+      "Name": "\u041F\u043B\u0438\u0442\u0430",
+      "Elevation": 0,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0,
+            "Y": 0
+          },
+          "Width": 1,
+          "Depth": 1,
+          "Height": 0.12,
+          "Kind": "Box",
+          "Name": "\u041F\u043B\u0438\u0442\u0430",
+          "Fill": "#E8E0CE",
+          "Stroke": "#B09B6E",
+          "StrokeThickness": 1
+        }
+      ]
+    },
+    {
+      "Name": "\u0421\u0442\u043E\u043B\u0431\u044B",
+      "Elevation": 0.12,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0.1,
+            "Y": 0.1
+          },
+          "Width": 0.05,
+          "Depth": 0.05,
+          "Height": 0.2,
+          "Kind": "Box",
+          "Name": "\u0421\u0442\u043E\u043B\u0431 X 1",
+          "Fill": "#A97B50",
+          "Stroke": "#6D4C33",
+          "StrokeThickness": 1
+        },
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0.30000000000000004,
+            "Y": 0.1
+          },
+          "Width": 0.05,
+          "Depth": 0.05,
+          "Height": 0.2,
+          "Kind": "Box",
+          "Name": "\u0421\u0442\u043E\u043B\u0431 X 2",
+          "Fill": "#A97B50",
+          "Stroke": "#6D4C33",
+          "StrokeThickness": 1
+        },
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0.5,
+            "Y": 0.1
+          },
+          "Width": 0.05,
+          "Depth": 0.05,
+          "Height": 0.2,
+          "Kind": "Box",
+          "Name": "\u0421\u0442\u043E\u043B\u0431 X 3",
+          "Fill": "#A97B50",
+          "Stroke": "#6D4C33",
+          "StrokeThickness": 1
+        },
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0.7000000000000001,
+            "Y": 0.1
+          },
+          "Width": 0.05,
+          "Depth": 0.05,
+          "Height": 0.2,
+          "Kind": "Box",
+          "Name": "\u0421\u0442\u043E\u043B\u0431 X 4",
+          "Fill": "#A97B50",
+          "Stroke": "#6D4C33",
+          "StrokeThickness": 1
+        },
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0.9,
+            "Y": 0.1
+          },
+          "Width": 0.05,
+          "Depth": 0.05,
+          "Height": 0.2,
+          "Kind": "Box",
+          "Name": "\u0421\u0442\u043E\u043B\u0431 X 5",
+          "Fill": "#A97B50",
+          "Stroke": "#6D4C33",
+          "StrokeThickness": 1
+        },
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0.1,
+            "Y": 0.35
+          },
+          "Width": 0.05,
+          "Depth": 0.05,
+          "Height": 0.2,
+          "Kind": "Box",
+          "Name": "\u0421\u0442\u043E\u043B\u0431 Y 1",
+          "Fill": "#A97B50",
+          "Stroke": "#6D4C33",
+          "StrokeThickness": 1
+        },
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0.1,
+            "Y": 0.55
+          },
+          "Width": 0.05,
+          "Depth": 0.05,
+          "Height": 0.2,
+          "Kind": "Box",
+          "Name": "\u0421\u0442\u043E\u043B\u0431 Y 2",
+          "Fill": "#A97B50",
+          "Stroke": "#6D4C33",
+          "StrokeThickness": 1
+        },
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0.1,
+            "Y": 0.75
+          },
+          "Width": 0.05,
+          "Depth": 0.05,
+          "Height": 0.2,
+          "Kind": "Box",
+          "Name": "\u0421\u0442\u043E\u043B\u0431 Y 3",
+          "Fill": "#A97B50",
+          "Stroke": "#6D4C33",
+          "StrokeThickness": 1
+        }
+      ]
+    },
+    {
+      "Name": "\u041D\u0438\u0436\u043D\u0438\u0435 \u043F\u0435\u0440\u0435\u043A\u043B\u0430\u0434\u0438\u043D\u044B",
+      "Elevation": 0.2,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "line",
+          "Points": [
+            {
+              "X": 0.1,
+              "Y": 0.125
+            },
+            {
+              "X": 0.9,
+              "Y": 0.125
+            }
+          ],
+          "Kind": "Line",
+          "Name": "\u041F\u0435\u0440\u0435\u043A\u043B\u0430\u0434\u0438\u043D\u0430 X",
+          "Fill": "none",
+          "Stroke": "#6D4C33",
+          "StrokeThickness": 2
+        },
+        {
+          "kind": "line",
+          "Points": [
+            {
+              "X": 0.125,
+              "Y": 0.1
+            },
+            {
+              "X": 0.125,
+              "Y": 0.9
+            }
+          ],
+          "Kind": "Line",
+          "Name": "\u041F\u0435\u0440\u0435\u043A\u043B\u0430\u0434\u0438\u043D\u0430 Y",
+          "Fill": "none",
+          "Stroke": "#6D4C33",
+          "StrokeThickness": 2
+        }
+      ]
+    },
+    {
+      "Name": "\u0412\u0435\u0440\u0445\u043D\u0438\u0435 \u043F\u0435\u0440\u0435\u043A\u043B\u0430\u0434\u0438\u043D\u044B",
+      "Elevation": 0.27,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "line",
+          "Points": [
+            {
+              "X": 0.1,
+              "Y": 0.125
+            },
+            {
+              "X": 0.9,
+              "Y": 0.125
+            }
+          ],
+          "Kind": "Line",
+          "Name": "\u041F\u0435\u0440\u0435\u043A\u043B\u0430\u0434\u0438\u043D\u0430 X",
+          "Fill": "none",
+          "Stroke": "#6D4C33",
+          "StrokeThickness": 2
+        },
+        {
+          "kind": "line",
+          "Points": [
+            {
+              "X": 0.125,
+              "Y": 0.1
+            },
+            {
+              "X": 0.125,
+              "Y": 0.9
+            }
+          ],
+          "Kind": "Line",
+          "Name": "\u041F\u0435\u0440\u0435\u043A\u043B\u0430\u0434\u0438\u043D\u0430 Y",
+          "Fill": "none",
+          "Stroke": "#6D4C33",
+          "StrokeThickness": 2
+        }
+      ]
+    }
+  ]
+}

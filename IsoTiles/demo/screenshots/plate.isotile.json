@@ -1,0 +1,28 @@
+{
+  "Name": "\u041F\u043B\u0438\u0442\u0430",
+  "Background": "#F2EFE9",
+  "Layers": [
+    {
+      "Name": "\u041F\u043B\u0438\u0442\u0430",
+      "Elevation": 0,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0,
+            "Y": 0
+          },
+          "Width": 1,
+          "Depth": 1,
+          "Height": 0.12,
+          "Kind": "Box",
+          "Name": "\u041F\u043B\u0438\u0442\u0430",
+          "Fill": "#E8E0CE",
+          "Stroke": "#B09B6E",
+          "StrokeThickness": 1
+        }
+      ]
+    }
+  ]
+}

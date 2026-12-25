@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>IsoTiles.Core</RootNamespace>
+    <Description>IsoTiles core library: tile model, isometric projection, Skia renderer, JSON serialization, undo/redo, settings. Reusable from Console, WPF, WinForms, MAUI, Avalonia or Web apps.</Description>
+    <!-- Копировать NuGet-зависимости (включая нативную libSkiaSharp) рядом с DLL:
+         это нужно для "#r IsoTiles.Core.dll" в Jupyter-ноутбуке -->
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="SkiaSharp" Version="4.159.0" />
+  </ItemGroup>
+
+  <!-- Нативная libSkiaSharp из runtimes/ копируется плоско рядом с DLL,
+       чтобы Jupyter (#r IsoTiles.Core.dll) мог её загрузить -->
+  <Target Name="CopyNativeSkiaFlat" AfterTargets="Build">
+    <ItemGroup>
+      <SkiaNativeDylibs Include="$(OutputPath)runtimes/osx/native/*.dylib" />
+    </ItemGroup>
+    <Copy SourceFiles="@(SkiaNativeDylibs)" DestinationFolder="$(OutputPath)" SkipUnchangedFiles="true" />
+  </Target>
+
+</Project>

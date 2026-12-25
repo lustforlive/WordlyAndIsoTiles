@@ -1,0 +1,204 @@
+{
+  "Name": "\u0421\u043E\u043B\u043D\u0435\u0447\u043D\u044B\u0435 \u043F\u0430\u043D\u0435\u043B\u0438",
+  "Background": "#F2EFE9",
+  "Layers": [
+    {
+      "Name": "\u041F\u043B\u0438\u0442\u0430",
+      "Elevation": 0,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0,
+            "Y": 0
+          },
+          "Width": 1,
+          "Depth": 1,
+          "Height": 0.12,
+          "Kind": "Box",
+          "Name": "\u041F\u043B\u0438\u0442\u0430",
+          "Fill": "#E8E0CE",
+          "Stroke": "#B09B6E",
+          "StrokeThickness": 1
+        }
+      ]
+    },
+    {
+      "Name": "\u041F\u0430\u043D\u0435\u043B\u0438",
+      "Elevation": 0.12,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0.1,
+            "Y": 0.16
+          },
+          "Width": 0.34,
+          "Depth": 0.34,
+          "Height": 0.05,
+          "Kind": "Box",
+          "Name": "\u041F\u0430\u043D\u0435\u043B\u044C \u043B\u0435\u0432\u0430\u044F",
+          "Fill": "#39424C",
+          "Stroke": "#20262D",
+          "StrokeThickness": 1
+        },
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0.56,
+            "Y": 0.46
+          },
+          "Width": 0.34,
+          "Depth": 0.34,
+          "Height": 0.05,
+          "Kind": "Box",
+          "Name": "\u041F\u0430\u043D\u0435\u043B\u044C \u043F\u0440\u0430\u0432\u0430\u044F",
+          "Fill": "#39424C",
+          "Stroke": "#20262D",
+          "StrokeThickness": 1
+        }
+      ]
+    },
+    {
+      "Name": "\u0420\u0430\u043C\u044B",
+      "Elevation": 0.18,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "line",
+          "Points": [
+            {
+              "X": 0.1,
+              "Y": 0.16
+            },
+            {
+              "X": 0.44,
+              "Y": 0.16
+            },
+            {
+              "X": 0.44,
+              "Y": 0.5
+            },
+            {
+              "X": 0.1,
+              "Y": 0.5
+            },
+            {
+              "X": 0.1,
+              "Y": 0.16
+            }
+          ],
+          "Kind": "Line",
+          "Name": "\u0420\u0430\u043C\u0430 \u043B\u0435\u0432\u0430\u044F",
+          "Fill": "none",
+          "Stroke": "#6D4C33",
+          "StrokeThickness": 2
+        },
+        {
+          "kind": "line",
+          "Points": [
+            {
+              "X": 0.56,
+              "Y": 0.46
+            },
+            {
+              "X": 0.9,
+              "Y": 0.46
+            },
+            {
+              "X": 0.9,
+              "Y": 0.8
+            },
+            {
+              "X": 0.56,
+              "Y": 0.8
+            },
+            {
+              "X": 0.56,
+              "Y": 0.46
+            }
+          ],
+          "Kind": "Line",
+          "Name": "\u0420\u0430\u043C\u0430 \u043F\u0440\u0430\u0432\u0430\u044F",
+          "Fill": "none",
+          "Stroke": "#6D4C33",
+          "StrokeThickness": 2
+        },
+        {
+          "kind": "line",
+          "Points": [
+            {
+              "X": 0.27,
+              "Y": 0.16
+            },
+            {
+              "X": 0.27,
+              "Y": 0.5
+            }
+          ],
+          "Kind": "Line",
+          "Name": "\u0421\u043E\u0442\u044B \u043B\u0435\u0432\u0430\u044F 1",
+          "Fill": "none",
+          "Stroke": "#6D4C33",
+          "StrokeThickness": 1.5
+        },
+        {
+          "kind": "line",
+          "Points": [
+            {
+              "X": 0.1,
+              "Y": 0.33
+            },
+            {
+              "X": 0.44,
+              "Y": 0.33
+            }
+          ],
+          "Kind": "Line",
+          "Name": "\u0421\u043E\u0442\u044B \u043B\u0435\u0432\u0430\u044F 2",
+          "Fill": "none",
+          "Stroke": "#6D4C33",
+          "StrokeThickness": 1.5
+        },
+        {
+          "kind": "line",
+          "Points": [
+            {
+              "X": 0.73,
+              "Y": 0.46
+            },
+            {
+              "X": 0.73,
+              "Y": 0.8
+            }
+          ],
+          "Kind": "Line",
+          "Name": "\u0421\u043E\u0442\u044B \u043F\u0440\u0430\u0432\u0430\u044F 1",
+          "Fill": "none",
+          "Stroke": "#6D4C33",
+          "StrokeThickness": 1.5
+        },
+        {
+          "kind": "line",
+          "Points": [
+            {
+              "X": 0.56,
+              "Y": 0.63
+            },
+            {
+              "X": 0.9,
+              "Y": 0.63
+            }
+          ],
+          "Kind": "Line",
+          "Name": "\u0421\u043E\u0442\u044B \u043F\u0440\u0430\u0432\u0430\u044F 2",
+          "Fill": "none",
+          "Stroke": "#6D4C33",
+          "StrokeThickness": 1.5
+        }
+      ]
+    }
+  ]
+}

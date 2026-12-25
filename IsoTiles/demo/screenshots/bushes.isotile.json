@@ -1,0 +1,159 @@
+{
+  "Name": "\u041A\u0443\u0441\u0442\u0430\u0440\u043D\u0438\u043A",
+  "Background": "#F2EFE9",
+  "Layers": [
+    {
+      "Name": "\u041F\u043B\u0438\u0442\u0430",
+      "Elevation": 0,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "box",
+          "Origin": {
+            "X": 0,
+            "Y": 0
+          },
+          "Width": 1,
+          "Depth": 1,
+          "Height": 0.12,
+          "Kind": "Box",
+          "Name": "\u041F\u043B\u0438\u0442\u0430",
+          "Fill": "#E8E0CE",
+          "Stroke": "#B09B6E",
+          "StrokeThickness": 1
+        }
+      ]
+    },
+    {
+      "Name": "\u0413\u0430\u0437\u043E\u043D",
+      "Elevation": 0.12,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "polygon",
+          "Points": [
+            {
+              "X": 0.06,
+              "Y": 0.06
+            },
+            {
+              "X": 0.94,
+              "Y": 0.06
+            },
+            {
+              "X": 0.94,
+              "Y": 0.94
+            },
+            {
+              "X": 0.06,
+              "Y": 0.94
+            }
+          ],
+          "Kind": "Polygon",
+          "Name": "\u0413\u0430\u0437\u043E\u043D",
+          "Fill": "#8BC34A",
+          "Stroke": "#689F38",
+          "StrokeThickness": 1
+        }
+      ]
+    },
+    {
+      "Name": "\u041A\u0443\u0441\u0442\u044B",
+      "Elevation": 0.12,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "ellipse",
+          "Center": {
+            "X": 0.28,
+            "Y": 0.34
+          },
+          "RadiusX": 0.15,
+          "RadiusY": 0.15,
+          "Kind": "Ellipse",
+          "Name": "\u041A\u0443\u0441\u0442 \u043B\u0435\u0432\u044B\u0439",
+          "Fill": "#5E9B3A",
+          "Stroke": "#3F7326",
+          "StrokeThickness": 1
+        },
+        {
+          "kind": "ellipse",
+          "Center": {
+            "X": 0.64,
+            "Y": 0.3
+          },
+          "RadiusX": 0.14,
+          "RadiusY": 0.14,
+          "Kind": "Ellipse",
+          "Name": "\u041A\u0443\u0441\u0442 \u043F\u0440\u0430\u0432\u044B\u0439",
+          "Fill": "#5E9B3A",
+          "Stroke": "#3F7326",
+          "StrokeThickness": 1
+        },
+        {
+          "kind": "ellipse",
+          "Center": {
+            "X": 0.5,
+            "Y": 0.64
+          },
+          "RadiusX": 0.16,
+          "RadiusY": 0.16,
+          "Kind": "Ellipse",
+          "Name": "\u041A\u0443\u0441\u0442 \u043F\u0435\u0440\u0435\u0434\u043D\u0438\u0439",
+          "Fill": "#5E9B3A",
+          "Stroke": "#3F7326",
+          "StrokeThickness": 1
+        }
+      ]
+    },
+    {
+      "Name": "\u0412\u0435\u0440\u0445\u0443\u0448\u043A\u0438 \u043A\u0443\u0441\u0442\u043E\u0432",
+      "Elevation": 0.22,
+      "IsVisible": true,
+      "Shapes": [
+        {
+          "kind": "ellipse",
+          "Center": {
+            "X": 0.27,
+            "Y": 0.33
+          },
+          "RadiusX": 0.1,
+          "RadiusY": 0.1,
+          "Kind": "Ellipse",
+          "Name": "\u0412\u0435\u0440\u0445\u0443\u0448\u043A\u0430 \u043B\u0435\u0432\u0430\u044F",
+          "Fill": "#79B84A",
+          "Stroke": "#4C8A2F",
+          "StrokeThickness": 1
+        },
+        {
+          "kind": "ellipse",
+          "Center": {
+            "X": 0.63,
+            "Y": 0.29
+          },
+          "RadiusX": 0.09,
+          "RadiusY": 0.09,
+          "Kind": "Ellipse",
+          "Name": "\u0412\u0435\u0440\u0445\u0443\u0448\u043A\u0430 \u043F\u0440\u0430\u0432\u0430\u044F",
+          "Fill": "#79B84A",
+          "Stroke": "#4C8A2F",
+          "StrokeThickness": 1
+        },
+        {
+          "kind": "ellipse",
+          "Center": {
+            "X": 0.49,
+            "Y": 0.63
+          },
+          "RadiusX": 0.11,
+          "RadiusY": 0.11,
+          "Kind": "Ellipse",
+          "Name": "\u0412\u0435\u0440\u0445\u0443\u0448\u043A\u0430 \u043F\u0435\u0440\u0435\u0434\u043D\u044F\u044F",
+          "Fill": "#79B84A",
+          "Stroke": "#4C8A2F",
+          "StrokeThickness": 1
+        }
+      ]
+    }
+  ]
+}

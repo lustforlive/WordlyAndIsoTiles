@@ -1,0 +1,44 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:Wordly.Gui.ViewModels"
+             x:Class="Wordly.Gui.Views.SettingsView">
+
+  <ScrollViewer HorizontalScrollBarVisibility="Disabled">
+    <StackPanel Margin="12" Spacing="12" MaxWidth="620" HorizontalAlignment="Left">
+
+      <TextBlock Text="Тема оформления" FontWeight="SemiBold" Margin="0,8,0,0" />
+      <ComboBox x:Name="ThemeCombo" Width="240"
+                ItemsSource="{x:Static vm:SettingsViewModel.ThemeNames}"
+                SelectedIndex="{Binding SelectedThemeIndex}" />
+
+      <TextBlock Text="Карточек за одну сессию (1–50)" FontWeight="SemiBold" Margin="0,12,0,0" />
+      <NumericUpDown Width="180" Minimum="1" Maximum="50" Increment="1"
+                     FormatString="0" Value="{Binding CardsPerSession}" />
+
+      <CheckBox Content="Показывать слово первым (режим карточек слово → определение)"
+                IsChecked="{Binding WordToFront}" Margin="0,12,0,0" />
+
+      <CheckBox Content="Проверять перевод вводом: печатаете русский перевод — приложение проверяет (иначе карточки-самопроверка «знаю / не знаю»)"
+                IsChecked="{Binding TypeAnswerMode}" Margin="0,10,0,0" />
+
+            <StackPanel Orientation="Horizontal" Spacing="8" Margin="0,10,0,0">
+              <TextBlock Text="Уровень новых слов (CEFR):" VerticalAlignment="Center" />
+              <ComboBox ItemsSource="{x:Static vm:FlashcardsViewModel.LevelNames}"
+                        SelectedItem="{Binding WordLevel}" Width="86" />
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Spacing="8" Margin="0,10,0,0">
+              <TextBlock Text="Язык карточек (ответ — по-русски):" VerticalAlignment="Center" />
+              <ComboBox SelectedIndex="{Binding LearningLanguageIndex}"
+                        ItemsSource="{x:Static vm:FlashcardsViewModel.LanguageNames}" Width="140"
+                        ToolTip.Tip="Какой язык учить. При смене сессия перезапустится со словами выбранного языка" />
+            </StackPanel>
+
+      <StackPanel Orientation="Horizontal" Spacing="8" Margin="0,16,0,0">
+        <Button Content="Сохранить" Command="{Binding SaveCommand}" Padding="22,8" />
+        <TextBlock Text="Тема применяется и сохраняется сразу; остальные параметры — после «Сохранить»."
+                   VerticalAlignment="Center" Opacity="0.7" FontSize="12" />
+      </StackPanel>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

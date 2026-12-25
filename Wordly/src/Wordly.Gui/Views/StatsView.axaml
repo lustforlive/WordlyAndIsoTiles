@@ -1,0 +1,28 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="Wordly.Gui.Views.StatsView">
+
+  <ScrollViewer HorizontalScrollBarVisibility="Disabled">
+    <StackPanel Margin="12" Spacing="16" MaxWidth="640" HorizontalAlignment="Left">
+
+      <Grid ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto,Auto,Auto,Auto" Margin="0,8,0,0">
+        <TextBlock Grid.Row="0" Grid.Column="0" Text="Всего слов в словарике" FontSize="16" Margin="0,10" />
+        <TextBlock Grid.Row="0" Grid.Column="1" Text="{Binding TotalWordsText}" FontSize="18" FontWeight="Bold" Margin="0,10" />
+
+        <TextBlock Grid.Row="1" Grid.Column="0" Text="Выучено (коробка Лейтнера 4+)" FontSize="16" Margin="0,10" />
+        <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding LearnedWordsText}" FontSize="18" FontWeight="Bold" Margin="0,10" />
+
+        <TextBlock Grid.Row="2" Grid.Column="0" Text="На повторение сегодня" FontSize="16" Margin="0,10" />
+        <TextBlock Grid.Row="2" Grid.Column="1" Text="{Binding DueTodayText}" FontSize="18" FontWeight="Bold" Margin="0,10" />
+
+        <TextBlock Grid.Row="3" Grid.Column="0" Text="Серия дней с добавлениями слов" FontSize="16" Margin="0,10" />
+        <TextBlock Grid.Row="3" Grid.Column="1" Text="{Binding StreakDaysText}" FontSize="18" FontWeight="Bold" Margin="0,10" />
+
+        <TextBlock Grid.Row="4" Grid.Column="0" Text="Точность ответов во флешкартах" FontSize="16" Margin="0,10" />
+        <TextBlock Grid.Row="4" Grid.Column="1" Text="{Binding AccuracyText}" FontSize="18" FontWeight="Bold" Margin="0,10" />
+      </Grid>
+
+      <Button Content="Обновить" Command="{Binding LoadCommand}" HorizontalAlignment="Left" />
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

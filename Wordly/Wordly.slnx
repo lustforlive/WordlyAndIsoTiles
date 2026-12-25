@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Wordly.Cli/Wordly.Cli.csproj" />
+    <Project Path="src/Wordly.Core/Wordly.Core.csproj" />
+    <Project Path="src/Wordly.Gui/Wordly.Gui.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Wordly.Core.Tests/Wordly.Core.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,67 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:views="clr-namespace:Wordly.Gui.Views"
+        xmlns:gui="clr-namespace:Wordly.Gui"
+        x:Class="Wordly.Gui.Views.MainWindow"
+        Title="Wordly — изучение английских слов"
+        Width="1240" Height="820"
+        MinWidth="980" MinHeight="640"
+        WindowStartupLocation="CenterScreen">
+
+  <DockPanel>
+    <!-- Верхнее меню -->
+    <Menu DockPanel.Dock="Top">
+      <MenuItem Header="Файл">
+        <MenuItem Header="Новый словарик" Command="{Binding Dictionary.NewCommand}" InputGesture="Ctrl+N" />
+        <MenuItem Header="Открыть словарик (импорт JSON)…" Command="{Binding Dictionary.ImportCommand}" InputGesture="Ctrl+O" />
+        <MenuItem Header="Сохранить словарик (экспорт JSON)…" Command="{Binding Dictionary.ExportCommand}" InputGesture="Ctrl+S" />
+        <Separator />
+        <MenuItem Header="Выход" Command="{Binding ExitCommand}" InputGesture="Alt+F4" />
+      </MenuItem>
+      <MenuItem Header="Словарь">
+        <MenuItem Header="Найти слово…" Command="{Binding Dictionary.FocusSearchCommand}" />
+        <MenuItem Header="Обновить список" Command="{Binding Dictionary.RefreshCommand}" InputGesture="L" />
+        <MenuItem Header="Удалить выбранное слово" Command="{Binding Dictionary.DeleteWordCommand}" InputGesture="Delete" />
+      </MenuItem>
+      <MenuItem Header="Правка">
+        <MenuItem Header="Отменить" Command="{Binding Dictionary.UndoCommand}" InputGesture="Ctrl+Z" />
+        <MenuItem Header="Повторить" Command="{Binding Dictionary.RedoCommand}" InputGesture="Ctrl+Y" />
+      </MenuItem>
+      <MenuItem Header="Вид">
+        <MenuItem Header="Словарь" Command="{Binding ShowTabCommand}" CommandParameter="{x:Static gui:TabKind.Dictionary}" />
+        <MenuItem Header="Карточки" Command="{Binding ShowTabCommand}" CommandParameter="{x:Static gui:TabKind.Flashcards}" />
+        <MenuItem Header="Статистика" Command="{Binding ShowTabCommand}" CommandParameter="{x:Static gui:TabKind.Stats}" />
+        <MenuItem Header="Настройки" Command="{Binding ShowTabCommand}" CommandParameter="{x:Static gui:TabKind.Settings}" />
+        <MenuItem Header="Справка" Command="{Binding ShowTabCommand}" CommandParameter="{x:Static gui:TabKind.Help}" />
+      </MenuItem>
+      <MenuItem Header="Справка">
+        <MenuItem Header="Справка (F1)" Command="{Binding ShowHelpCommand}" InputGesture="F1" />
+        <MenuItem Header="О программе" Command="{Binding AboutCommand}" />
+      </MenuItem>
+    </Menu>
+
+    <!-- Статусбар -->
+    <Border DockPanel.Dock="Bottom" Padding="12,6">
+      <TextBlock Text="{Binding Status.Status}" />
+    </Border>
+
+    <!-- Основная область: разделы приложения (карточки — главный экран) -->
+    <TabControl x:Name="Tabs" Margin="8">
+      <TabItem Header="Карточки" Tag="Flashcards">
+        <views:FlashcardsView DataContext="{Binding Flashcards}" />
+      </TabItem>
+      <TabItem Header="Мой словарь" Tag="Dictionary">
+        <views:DictionaryView DataContext="{Binding Dictionary}" />
+      </TabItem>
+      <TabItem Header="Статистика" Tag="Stats">
+        <views:StatsView DataContext="{Binding Stats}" />
+      </TabItem>
+      <TabItem Header="Настройки" Tag="Settings">
+        <views:SettingsView DataContext="{Binding Settings}" />
+      </TabItem>
+      <TabItem Header="Справка" Tag="Help">
+        <views:HelpView />
+      </TabItem>
+    </TabControl>
+  </DockPanel>
+</Window>

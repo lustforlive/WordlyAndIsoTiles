@@ -1,0 +1,107 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="Wordly.Gui.Views.HelpView">
+
+  <ScrollViewer HorizontalScrollBarVisibility="Disabled">
+    <StackPanel Margin="16" Spacing="14" MaxWidth="860" HorizontalAlignment="Left">
+
+      <TextBlock Text="Wordly — справка" FontSize="26" FontWeight="Bold" />
+      <TextBlock TextWrapping="Wrap" Opacity="0.85">
+        Wordly помогает учить английские слова: найдите слово через открытый словарный API,
+        сохраните его в словарик и повторяйте по алгоритму интервального повторения Лейтнера
+        в режиме флешкарт. Правильный ответ переводит слово в следующую коробку (интервал до
+        повторения растёт: 10 минут → 1 час → 1 день → 3 дня → 7 дней), неправильный возвращает
+        слово в первую коробку. Слова из коробок 4 и 5 считаются выученными.
+      </TextBlock>
+
+      <TextBlock TextWrapping="Wrap" Opacity="0.85">
+        Перевод для автопроверки берётся из встроенного офлайн-словаря (37 790 слов,
+        MUSE, CC-BY-SA), затем из открытых API — MyMemory и Google Translate (без ключей).
+        Если перевода нет — приложение попросит ввести его вручную, и он сохранится
+        как эталон. Записи с транслитерацией в базе чистятся при запуске.&#10;
+      </TextBlock>
+      <TextBlock TextWrapping="Wrap" Opacity="0.85">
+        Уровень языка (CEFR) новых слов выбирается на вкладке «Карточки» (A1–C2):
+        встроен открытый список CEFR-J (8 600+ слов, TUFS, свободное использование
+        с указанием авторства). Уровень накопительный: для B1 подходят слова A1, A2 и B1.&#10;
+      </TextBlock>
+
+      <TextBlock Text="Управление" FontSize="18" FontWeight="SemiBold" Margin="0,10,0,0" />
+      <TextBlock TextWrapping="Wrap" Opacity="0.85">
+        • Словарь — поиск слова («Найти» или Enter), клик по слову в списке открывает карточку
+        с определением, транскрипцией, примером, синонимами, аудио-ссылкой и прогрессом Лейтнера.
+        Кнопки «Экспорт JSON…» и «Импорт JSON…» сохраняют и загружают словарик (импорт
+        пропускает дубликаты).&#10;
+        • Флешкарты — два режима (переключаются галочкой на вкладке):&#10;
+        &#160;&#160;• Проверка вводом (по умолчанию): показано английское слово, вы печатаете&#10;
+        &#160;&#160;русский перевод, приложение проверяет автоматически. Опечатки в 1 букву&#10;
+        &#160;&#160;засчитываются. «Не знаю» — показать ответ и вернуться в первую коробку.&#10;
+        &#160;&#160;• Самопроверка: «Перевернуть» открывает ответ, затем «Знаю» повышает&#10;
+        &#160;&#160;коробку, «Не знаю» возвращает слово в первую коробку.&#10;
+        Правильные ответы двигают слово по коробкам Лейтнера (интервалы 10 мин →&#10;
+        1 час → 1 день → 3 дня → 7 дней), неправильные — возвращают в первую.&#10;
+        • Статистика — всего слов, выучено, на повторение сегодня, серия дней и точность ответов.&#10;
+        • Настройки — тема (Системная / Светлая / Тёмная, применяется сразу), размер сессии
+        и направление карточек.
+      </TextBlock>
+
+      <TextBlock Text="Горячие клавиши" FontSize="18" FontWeight="SemiBold" Margin="0,10,0,0" />
+      <Grid ColumnDefinitions="260,*" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto" Margin="0,4,0,0">
+        <TextBlock Grid.Row="0" Grid.Column="0" Text="F1" FontWeight="SemiBold" />
+        <TextBlock Grid.Row="0" Grid.Column="1" Text="Справка (этот раздел)" Opacity="0.85" />
+        <TextBlock Grid.Row="1" Grid.Column="0" Text="Ctrl+N / ⌘N" FontWeight="SemiBold" />
+        <TextBlock Grid.Row="1" Grid.Column="1" Text="Новый словарик (очистить текущий)" Opacity="0.85" />
+        <TextBlock Grid.Row="2" Grid.Column="0" Text="Ctrl+O / ⌘O" FontWeight="SemiBold" />
+        <TextBlock Grid.Row="2" Grid.Column="1" Text="Открыть словарик из JSON (импорт)" Opacity="0.85" />
+        <TextBlock Grid.Row="3" Grid.Column="0" Text="Ctrl+S / ⌘S" FontWeight="SemiBold" />
+        <TextBlock Grid.Row="3" Grid.Column="1" Text="Сохранить словарик в JSON (экспорт)" Opacity="0.85" />
+        <TextBlock Grid.Row="4" Grid.Column="0" Text="Ctrl+Z / ⌘Z" FontWeight="SemiBold" />
+        <TextBlock Grid.Row="4" Grid.Column="1" Text="Отменить последнее действие" Opacity="0.85" />
+        <TextBlock Grid.Row="5" Grid.Column="0" Text="Ctrl+Y / ⌘Y" FontWeight="SemiBold" />
+        <TextBlock Grid.Row="5" Grid.Column="1" Text="Повторить отменённое действие" Opacity="0.85" />
+        <TextBlock Grid.Row="6" Grid.Column="0" Text="L" FontWeight="SemiBold" />
+        <TextBlock Grid.Row="6" Grid.Column="1" Text="Обновить список слов" Opacity="0.85" />
+        <TextBlock Grid.Row="7" Grid.Column="0" Text="Delete" FontWeight="SemiBold" />
+        <TextBlock Grid.Row="7" Grid.Column="1" Text="Удалить выделенное слово" Opacity="0.85" />
+        <TextBlock Grid.Row="8" Grid.Column="0" Text="Пробел / Enter" FontWeight="SemiBold" />
+        <TextBlock Grid.Row="8" Grid.Column="1" Text="Флешкарты (самопроверка): перевернуть карточку" Opacity="0.85" />
+        <TextBlock Grid.Row="9" Grid.Column="0" Text="1 / 2" FontWeight="SemiBold" />
+        <TextBlock Grid.Row="9" Grid.Column="1" Text="Флешкарты: знал / не знал (после переворота)" Opacity="0.85" />
+        <TextBlock Grid.Row="10" Grid.Column="0" Text="Enter" FontWeight="SemiBold" />
+        <TextBlock Grid.Row="10" Grid.Column="1" Text="Флешкарты (ввод перевода): проверить ответ / следующая карточка" Opacity="0.85" />
+      </Grid>
+      <TextBlock TextWrapping="Wrap" Opacity="0.7" FontSize="12">
+        Сочетания работают и с Ctrl, и с ⌘ (Meta) на macOS. Одиночные клавиши (L, Delete, 1, 2)
+        не срабатывают, пока фокус находится в поле ввода.
+      </TextBlock>
+
+      <TextBlock Text="Параметры командной строки (консольная версия)" FontSize="18" FontWeight="SemiBold" Margin="0,10,0,0" />
+      <TextBlock TextWrapping="Wrap" Opacity="0.85" FontFamily="Monospace" FontSize="13">
+        wordly search &lt;word&gt;      — найти слово через API и сохранить&#10;
+        wordly random              — случайное частотное слово через API&#10;
+        wordly list [--due]         — все слова / только те, что пора повторить&#10;
+        wordly show &lt;word&gt;          — полная карточка слова&#10;
+        wordly delete &lt;word&gt;        — удалить слово&#10;
+        wordly review [--cards N] [--type] [--flip] — сессия флешкарт&#10;
+        wordly export &lt;file.json&gt;   — сохранить словарик в JSON&#10;
+        wordly import &lt;file.json&gt;   — загрузить словарик из JSON&#10;
+        wordly stats                — статистика&#10;
+        wordly settings set theme dark | cards 10 | mode word | typing on&#10;
+        wordly settings set level a2              — уровень новых слов (CEFR)&#10;
+        wordly settings set language de           — язык перевода эталонов&#10;
+        wordly help | version
+      </TextBlock>
+
+      <TextBlock Text="Файлы состояния" FontSize="18" FontWeight="SemiBold" Margin="0,10,0,0" />
+      <TextBlock TextWrapping="Wrap" Opacity="0.85" FontFamily="Monospace" FontSize="13">
+        ~/.wordly/wordly.db3    — база SQLite: слова, коробки Лейтнера, статистика&#10;
+        ~/.wordly/settings.json — настройки (тема, размер сессии, режим карточек)&#10;
+        словарик.json           — экспорт/импорт (создаётся пользователем)
+      </TextBlock>
+      <TextBlock TextWrapping="Wrap" Opacity="0.7" FontSize="12">
+        GUI и консольная версия используют одни и те же файлы: слово, добавленное в GUI,
+        видно в консоли и наоборот.
+      </TextBlock>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

@@ -1,0 +1,4482 @@
+# CEFR-словарь (tr): Talhakasikci/cefr-vocabulary-dataset (свободно для учебных проектов)
+# Формат: слово<TAB>уровень<TAB>ipa<TAB>определение
+aa	B2	/aa/	
+aah	B2	/aah/	
+aaron	B2	/aaɾon/	
+abby	B1	/abbj/	
+abd	B1	/abd/	
+aber	B1	/abeɾ/	
+abi	A2	/aːbi/	colloquial form of ağabey: elder brother
+abla	B2	[ɑbɫɑ]	older sister
+acaba	A2	/ˈɑ.d͡ʒɑ.bɑː/	Used to add a meaning of curiosity, indecision or doubt, and sometimes courtesy. Roughly equivalent to “I wonder (if/whether)”, “Would you please...”, “May I...”, "by any chance".
+acayip	B1	/adʒajip/	interesting
+acele	A2	/adʒele/	rush, haste
+acil	A2	/adʒil/	urgent (requiring immediate attention)
+acilen	B2	/ˈaːd͡ʒi.len/	In an urgent manner; urgently, promptly, without delay.
+ada	B2	[ada]	island, isle, a contiguous area of land totally surrounded by water
+adada	B2	/adada/	locative singular of ada
+adalet	B1	/a.daː.let/	justice
+adam	A1	/adam/	human
+adama	A2	/adama/	singular dative of adam
+adamdan	B2	/adamdan/	singular ablative of adam
+adamla	A2	/adamla/	
+adamlar	A2	/adamlaɾ/	nominative plural of adam
+adamlara	B2	/adamlaɾa/	dative plural of adam
+adamlardan	B2	/adamlaɾdan/	ablative plural of adam
+adamlarla	B2	/adamlaɾla/	
+aday	B2	/adaj/	candidate
+adet	B2	/ˈɑ.det/	amount
+adi	B1	/ɑːˈdiː/	inferior
+adil	B1	/adil/	fair, just,
+adli	B1	/adli/	judicial
+adres	B2	/ɑd(ɯ)ɾes/	address (direction for letters)
+adresi	B1	/adɾesi/	
+adresini	B2	/adɾesini/	
+adrian	B2	/adɾian/	
+af	B2	/ɑf/	pardon
+afedersin	B1	/afedeɾsin/	alternative form of affedersin
+afedersiniz	B1	/afedeɾsiniz/	
+aferin	A2	[ˈɑːfeɾ̞in]	bravo, well done
+affedersin	A2	/affedeɾsin/	I'm sorry, pardon me
+affedersiniz	A2	/affedeɾsiniz/	I'm sorry, pardon me
+affedin	B2	/affedin/	
+affet	B1	/affet/	second-person singular imperative of affetmek
+afganistan	B2	/afɡanistan/	
+afiyet	B2	[äːfiˈjet]	health
+afrika	B1	/afɾika/	
+ah	A1	/ah/	
+ahbap	A2	/ɑh.bɑp/	friend
+ahh	B2	/ahh/	
+ahmak	B2	/ahmak/	fool, stupid, silly
+aile	A2	/aile/	family
+aileden	B2	/aileden/	
+aileler	B2	/aileleɾ/	
+ailem	B1	/ailem/	
+aileme	B2	/aileme/	
+ailemi	B2	/ailemi/	
+ailemin	B2	/ailemin/	
+ailen	B1	/ailen/	
+aileni	B2	/aileni/	
+ailenin	B1	/ailenin/	
+ailesi	A2	/ailesi/	
+ailesine	B2	/ailesine/	
+ailesini	B2	/ailesini/	
+ailesinin	B2	/ailesinin/	
+aileye	B2	/aileje/	singular dative of aile
+ait	A2	/ait/	
+ajan	A2	/ɑ.ʒɑn/	
+aksi	B1	/akˈsi/	contrary, opposite
+aksine	B1	/aksine/	second/third-person singular single-possession possessive dative of akis
+aktif	B2	/aktif/	active
+al	A1	/ɑɫ/	blood red
+alabilir	A2	/alabiliɾ/	
+alabilirim	B2	/alabiliɾim/	
+alabiliriz	B2	/alabiliɾiz/	
+alabilirsin	B1	/alabiliɾsin/	
+alacak	A2	/aladʒak/	
+alamam	B2	/alamam/	
+alan	A2	/ɑˈɫɑn/	area, square as for place.
+alana	B2	/alana/	dative singular of alan
+alanda	B2	/alanda/	locative singular of alan
+alarak	B2	/alaɾak/	
+alarm	B1	/alaɾm/	
+alay	B1	/alaj/	
+albay	A2	/albaj/	
+albert	B2	/albeɾt/	
+alet	B2	/alet/	tool
+aleti	B2	/aleti/	
+alev	B2	/alev/	
+alex	A2	/alex/	
+alfa	B2	/alfa/	
+ali	B1	/ali/	
+alice	B1	/alidʒe/	
+alicia	B2	/alidʒia/	
+alison	B2	/alison/	
+alkol	B1	/al.kol/	alcohol
+allah	A2	/allah/	
+allen	B2	/allen/	
+allison	B2	/allison/	
+alma	B1	/alma/	second-person singular negative imperative of almak
+almadan	B2	/almadan/	
+almak	A1	/almak/	to take
+almam	B1	/almam/	
+alman	B1	/alman/	
+almanlar	B2	/almanlaɾ/	
+almanya	B1	/almanja/	
+almaya	A2	/almaja/	
+almaz	B2	/almaz/	third-person singular indicative negative aorist of almak
+alo	A1	/ˈɑlʲo/	hello (only when picking up the phone)
+alt	A2	/ɑɫt/	bottom
+alçak	B2	/altʃak/	Not having much distance from the ground, not high; low.
+ama	A1	/ama/	but; however
+aman	A1	/aman/	mercy
+amanda	B1	/amanda/	
+amaç	B2	[ɑ.ˈmɑt͡ʃ]	purpose, aim, goal
+amber	B2	/ambeɾ/	Ambergris, the waxy product of the sperm whale.
+ambulans	B2	/ɑm.bʊ.lɑns/	ambulance
+amca	A2	/amdʒa/	paternal uncle, one's father's brother
+amcam	B2	/amdʒam/	
+ameliyat	B1	/amelijat/	operation, surgery
+amerika	A2	/ameɾika/	
+amerikan	A2	/ameɾikan/	
+amin	B2	/amin/	alternative spelling of âmin
+amiral	B2	/a.mi.ɾal/	admiral
+amirim	B2	/amiɾim/	
+amma	B2	/amma/	yet
+amy	B1	/amj/	
+an	A1	/ɑn/	moment
+ana	A2	/aːna/	dative singular of an
+anahtar	B1	/anahtaɾ/	key
+analiz	B2	/anaˈliz/	analysis
+ancak	A1	[ˈɑn.d͡ʒɑk]	only
+and	B1	/and/	archaic form of ant (“oath”)
+anda	A1	/anda/	dative singular of ant
+andan	B1	/andan/	ablative singular of an
+anderson	B2	/andeɾson/	
+andrew	B1	/andɾew/	
+andy	B1	/andj/	
+angel	B2	/anɡel/	
+angela	B1	/anɡela/	
+angeles	B1	/anɡeles/	
+ani	B2	/ani/	sudden (happening quickly and with little or no warning)
+aniden	B1	/aniden/	suddenly
+anki	B2	/anki/	
+anlam	B2	/anlam/	meaning
+anlama	B1	/anlama/	verbal noun of anlamak
+anlamak	B1	/anlamak/	To understand, to comprehend, to get.
+anlamaya	B1	/anlamaja/	
+anlamda	B1	/anlamda/	
+anlar	B2	/anlaɾ/	
+anlat	A2	/anlat/	
+anlatacak	B2	/anlatadʒak/	third-person singular indicative future of anlatmak
+anlatamam	B2	/anlatamam/	
+anlatmak	B1	/ɑn.ɫɑt.ˈmɑk/	to tell
+anlatmaya	B2	/anlatmaja/	
+anlayabiliyorum	B2	/anlajabilijoɾum/	
+ann	B2	/ann/	
+anna	B1	/anna/	
+anne	A1	/ɑnːe/	
+annem	A1	/annem/	first-person singular possessive of anne
+anneme	B1	/anneme/	
+annemi	B1	/annemi/	
+annemin	A2	/annemin/	
+annemle	B1	/annemle/	
+annen	A2	/annen/	
+annene	B1	/annene/	
+anneni	B1	/anneni/	
+annenin	B1	/annenin/	
+anneniz	B2	/anneniz/	
+annenle	B1	/annenle/	
+annesi	A2	/annesi/	
+annesine	B2	/annesine/	
+annesini	B2	/annesini/	
+annesinin	B1	/annesinin/	
+annesiyle	B2	/annesijle/	
+annie	B1	/annie/	
+anthony	B2	/anthonj/	
+antik	B2	/antik/	
+antonio	B2	/antonio/	
+april	B2	/apɾil/	
+aptal	A1	/aptal/	
+aptalca	A2	/aptaldʒa/	
+aptallar	B2	/aptallaɾ/	
+ara	A1	/aɾa/	
+araba	A1	/aɾaba/	
+arabada	B1	/aɾabada/	
+arabadan	B1	/aɾabadan/	
+arabam	B2	/aɾabam/	
+araban	B2	/aɾaban/	
+arabaya	A2	/aɾabaja/	
+arabayla	B1	/aɾabajla/	
+arada	A1	/aɾada/	
+aralar	B2	/aɾalaɾ/	plural of ara
+arama	A2	/a.ɾaˈma/	verbal noun of aramak
+aramak	B1	/ɑɾɑmɑk/	to seek, to look for, to search
+aramaya	B1	/aɾamaja/	
+arar	B2	/aɾaɾ/	
+araya	A2	/aɾaja/	
+arayan	B1	/aɾajan/	
+arazi	B2	/a.raːˈzi/	land, ground
+araç	B1	/aɾatʃ/	tool, means, implement
+ari	B2	/aɾi/	
+arka	A2	/aɾka/	back
+arkada	B1	/aɾkada/	
+arkadan	B2	/aɾkadan/	
+arkamda	B2	/aɾkamda/	
+arkamdan	B2	/aɾkamdan/	
+arkanda	B2	/aɾkanda/	
+arkaya	B2	/aɾkaja/	
+arthur	B1	/aɾthuɾ/	
+artie	B2	/aɾtie/	
+arzu	B2	/ˈɑɾzu/	wish, desire
+as	B2	/as/	ermine
+ashley	B2	/ashlej/	
+asil	B2	/asil/	noble, aristocratic
+asker	A2	/askeɾ/	soldier (any member of a military, regardless of specialty or rank)
+askeri	B1	/ɑs.ceˈɾi/	inflection of asker: definite accusative singular third-person singular single-possession possessive
+askerler	B2	/askeɾleɾ/	nominative plural of asker
+askerleri	B2	/askeɾleɾi/	inflection of asker: definite accusative plural third-person singular multiple-possession possessive third-person plural single-possession/multiple-possession possessive
+asla	A1	/ˈas.ɫaː/	never (as a matter of principle or intent; compare hiç)
+aslan	B2	/aslan/	lion, any large felid of the species Panthera leo
+at	A2	/at/	horse
+ata	B2	/aˈta/	ancestor, forefather
+atan	B2	/aˈtan/	second-person singular possessive of ata
+atar	B2	/ataɾ/	third-person singular indicative aorist of atmak
+atla	B1	/atla/	
+atma	B2	/atma/	verbal noun of atmak
+atmak	B1	/atmak/	to throw, cast, fire
+atmaya	B2	/atmaja/	
+audrey	B2	/audɾej/	
+av	B2	/av/	hunting
+ava	B2	/ava/	
+avrupa	B1	/avɾupa/	
+avukat	A2	/avukat/	
+avustralya	B2	/avustɾalja/	
+avuç	B2	/avutʃ/	
+ay	A1	/ɑj/	
+aya	B2	/aja/	palm (of hand)
+ayak	A2	/ajak/	foot
+ayakta	B1	/ajakta/	
+ayda	B1	/ajda/	
+aylar	B2	/ajlaɾ/	
+aynen	A2	/ajnen/	exactly
+az	A1	/az/	
+aziz	B1	/aziz/	dear
+aç	A1	[ɑt͡ʃ]	hunger
+açabilir	B2	/atʃabiliɾ/	
+açar	B2	/atʃaɾ/	third-person singular indicative aorist of açmak
+açma	B2	/atʃma/	
+açmak	B1	/ɑt͡ʃˈmɑk/	to open
+baba	A1	/baba/	
+babam	A1	/babam/	
+babama	B1	/babama/	
+babamla	B1	/babamla/	
+baban	A2	/baban/	
+babana	B1	/babana/	
+babanla	B2	/babanla/	
+bacak	B2	/badʒak/	
+bahane	B2	/ba.haːˈne/	An excuse, a made-up reason to hide the real one.
+bahar	B2	/bɑ.hɑɾ/	spring, springtime
+bahis	B2	/ba.his/	subject, topic
+bahse	B1	/bahse/	
+bahsediyor	B2	/bahsedijoɾ/	
+bahsediyorsun	A2	/bahsedijoɾsun/	
+bahsediyorsunuz	B2	/bahsedijoɾsunuz/	
+bahsediyorum	B1	/bahsedijoɾum/	
+bahsediyoruz	B2	/bahsedijoɾuz/	
+bahset	B2	/bahset/	
+bahsetmiyorum	B2	/bahsetmijoɾum/	
+bahsetti	B1	/bahsetti/	
+bahçe	B2	[bɑhˈtʃe]	garden
+bahçede	B2	/bahtʃede/	singular locative of bahçe
+bailey	B2	/bailej/	
+bak	A1	/bak/	second-person singular imperative of bakmak
+bakabilir	B2	/bakabiliɾ/	
+bakacak	B2	/bakadʒak/	third-person singular indicative future of bakmak
+bakan	B1	/bakan/	minister
+bakar	B1	/bakaɾ/	third-person singular indicative aorist of bakmak
+bakarak	B2	/bakaɾak/	
+bakarsak	B2	/bakaɾsak/	
+bakarsan	B1	/bakaɾsan/	
+bakire	B2	/bakiɾe/	virgin ; female equivalent of bakir (“virgin”)
+bakma	A2	/bakma/	verbal noun of bakmak The act of looking The act of looking after  maintaining
+bakmak	B1	/bakmak/	to look (at), gaze
+bakmam	B2	/bakmam/	
+bakmaya	B1	/bakmaja/	
+baksana	A2	/baksana/	
+bal	B2	/bal/	honey
+balo	B2	/balo/	ball, a formal dance
+bana	A1	/bana/	me, to me, for me (dative of ben)
+banka	B1	/banka/	bank
+banyo	B1	/bɑɲ.jo/	bathroom
+bar	B1	/baɾ/	dance, round dance
+bara	B2	/baɾa/	dative singular of bar
+barbara	B2	/baɾbaɾa/	
+barda	B2	/baɾda/	locative singular of bar
+bardak	B1	[bɑɾˈdɑk]	glass (drinking vessel)
+bari	B1	/baɾi/	at least
+barney	B2	/baɾnej/	
+barry	B1	/baɾɾj/	
+bart	B2	/baɾt/	
+bas	B1	/ˈbas/	bass
+basit	A2	[bɑˈsit]	easy
+basketbol	B2	/basketbol/	basketball (sports)
+batman	B2	/bɑtmɑn/	A unit of weight formerly used in the Ottoman period.
+bauer	B2	/baueɾ/	
+bay	A1	/ˈbaj/	gentleman
+baya	B2	/baja/	pronunciation spelling of bayağı (“really, quite, actually”)
+bayan	A1	/bajan/	Ms., Mrs., miss
+bayanlar	A2	/bajanlaɾ/	nominative plural of bayan (“woman”)
+baylar	A2	/bajlaɾ/	
+bazen	A1	/bazen/	
+be	A1	/be/	The name of the Latin script letter B/b.
+bebek	A2	/bebek/	baby
+bebekler	B2	/bebekleɾ/	nominative plural of bebek
+becky	B2	/bedʒkj/	
+bedava	B1	/bedava/	
+bedeli	B2	/bedeli/	
+bedelini	B2	/bedelini/	
+beden	B2	/beden/	
+bekar	B2	/bekaɾ/	
+bekle	A1	/bekle/	
+bekledim	B2	/bekledim/	
+bekleme	B2	/bekleme/	verbal noun of beklemek (“to await, expect”)
+beklemek	B1	/beklemek/	To wait for, to await.
+beklemiyordum	B2	/beklemijoɾdum/	
+beklenmedik	B2	/beklenmedik/	unexpected
+bekler	B2	/bekleɾ/	
+beklerim	B2	/bekleɾim/	
+beklerken	B2	/bekleɾken/	
+bekleyebilir	B2	/beklejebiliɾ/	
+bekleyen	B1	/beklejen/	
+bekleyin	A2	/beklejin/	
+bekliyor	A2	/beklijoɾ/	
+bekliyordum	B1	/beklijoɾdum/	
+bekliyordun	B2	/beklijoɾdun/	
+bekliyorlar	B2	/beklijoɾlaɾ/	
+bekliyorsun	B1	/beklijoɾsun/	
+bekliyorum	A2	/beklijoɾum/	
+bekliyoruz	B1	/beklijoɾuz/	
+bel	B2	/bel/	waist
+bela	B1	/be.laː/	affliction, trouble
+belada	B1	/belada/	
+belaya	B1	/belaja/	
+belediye	B1	/beledije/	municipality
+belgeleri	B2	/belɡeleɾi/	
+belirli	B2	/beliɾli/	specific, particular, determined, certain
+belirsiz	B2	/beliɾsiz/	ambiguous (open to multiple interpretations)
+belki	A1	/bɛlˈci/	maybe, possibly, probably
+belkide	B2	/belkide/	
+bell	B2	/bell/	
+belli	A2	/belˈli/	known
+ben	A1	/bɛn/	I, me
+bence	A1	/bendʒe/	I think, in my opinion
+bencil	B2	/benˈd͡ʒil/	selfish
+bende	A1	/bende/	servant, slave
+benden	A1	/benden/	ablative of ben
+bendim	B1	/bendim/	
+beni	A1	/beni/	me
+benim	A1	/be.nim/	genitive of ben (“I”): my, of mine
+benimki	B1	/benimki/	
+benimkini	B2	/benimkini/	
+benimle	A1	/benimle/	
+benjamin	B2	/benʒamin/	
+benle	B2	/benle/	
+benny	B2	/bennj/	
+bense	B2	/bense/	
+bensiz	B2	/bensiz/	
+benzemiyor	B2	/benzemijoɾ/	
+benzer	B1	/ben.ˈzæɾ/	similar, alike, semblable, having traits or characteristics in common
+benzeri	B2	/benzeɾi/	accusative singular of benzer
+benzeyen	B2	/benzejen/	
+benzin	B1	/benzin/	gasoline
+benziyor	A2	/benzijoɾ/	
+benziyordu	B2	/benzijoɾdu/	
+benziyorsun	B2	/benzijoɾsun/	
+beraber	A1	/bɛ.ɾɑː.bæɾ̝̊/	together
+berbat	A2	/bɛɾˈbat/	bad, awful, ugly, poor
+beri	A1	/beˈɾi/	onwards
+berlin	B2	/beɾlin/	
+beth	B2	/beth/	
+betty	B2	/bettj/	
+bey	A2	/bej/	gentleman, mister
+beyaz	A2	/beˈjɑz/	white
+beyefendi	B1	/bejefendi/	sir
+beyin	B1	/be.jin/	brain (organ)
+beyler	A2	/bejleɾ/	plural of bey
+beyni	B2	[bɛjˈni]	obsolete form of beyin
+beynin	B2	/bejnin/	
+beynini	B2	/bejnini/	
+beyzbol	B2	/bejzbol/	baseball
+bi	A2	/bi/	alternative spelling of bi'
+biftek	B2	/bifˈtec/	beefsteak
+big	B2	/biɡ/	
+bil	B1	/bil/	second-person singular imperative of bilmek
+bildin	B2	/bildin/	
+bile	A1	/biˈle/	together, with
+bilemedim	B2	/bilemedim/	
+bilemem	B2	/bilemem/	
+bilemezsin	B1	/bilemezsin/	
+bilemiyorum	A2	/bilemijoɾum/	
+bilen	B1	/bilen/	
+bilerek	B2	/bileɾek/	
+bilet	B1	/biˈlet/	ticket
+bileti	B2	/bileti/	
+bileyim	B1	/bilejim/	
+bilgi	A2	/bilɡi/	information
+bilgiler	B2	/bilɡileɾ/	nominative plural of bilgi
+bilgileri	B2	/bilɡileɾi/	
+bilgisayar	B1	/bilɡisajaɾ/	computer
+bilgisi	B2	/bilɡisi/	third-person singular possessive of bilgi
+bilgiye	B2	/bilɡije/	
+bilgiyi	B2	/bilɡiji/	accusative singular of bilgi
+bilim	A2	/bilim/	science
+bilimsel	B2	/bilimsel/	scientific
+bilinen	B1	/bilinen/	
+bilinmeyen	B2	/bilinmejen/	
+bilir	A2	/biliɾ/	third-person singular indicative aorist of bilmek
+bilirim	B1	/biliɾim/	first-person singular indicative aorist of bilmek
+bilirsin	A2	/biliɾsin/	
+bilirsiniz	B1	/biliɾsiniz/	
+biliyor	A1	/bilijoɾ/	
+biliyordu	B1	/bilijoɾdu/	
+biliyordum	A2	/bilijoɾdum/	
+biliyordun	B1	/bilijoɾdun/	
+biliyorlar	B1	/bilijoɾlaɾ/	
+biliyormusun	B2	/bilijoɾmusun/	
+biliyorsun	A1	/bilijoɾsun/	
+biliyorsundur	B2	/bilijoɾsunduɾ/	
+biliyorsunuz	A2	/bilijoɾsunuz/	
+biliyorum	A1	/bilijoɾum/	first-person singular present continuous of bilmek
+biliyoruz	A2	/bilijoɾuz/	
+bill	A2	/bill/	
+billy	A2	/billj/	
+bilmeden	B2	/bilmeden/	
+bilmek	A2	/bilmek/	to know, be informed of, be aware of; to understand
+bilmelisin	B2	/bilmelisin/	
+bilmem	A2	/bilmem/	
+bilmen	B1	/bilmen/	
+bilmeni	B1	/bilmeni/	
+bilmesini	B2	/bilmesini/	
+bilmez	B2	/bilmez/	
+bilmiyor	A2	/bilmijoɾ/	
+bilmiyordu	B2	/bilmijoɾdu/	
+bilmiyordum	A2	/bilmijoɾdum/	
+bilmiyorlar	B2	/bilmijoɾlaɾ/	
+bilmiyorsun	A2	/bilmijoɾsun/	
+bilmiyorsunuz	B2	/bilmijoɾsunuz/	
+bilmiyorum	A1	/bilmijoɾum/	I don't know
+bilmiyoruz	B1	/bilmijoɾuz/	
+bilseydim	B2	/bilsejdim/	
+bin	A2	/ˈbin/	thousand
+bina	B2	/bi.naː/	building
+binada	B2	/binada/	
+binlerce	B1	/binleɾdʒe/	thousands of
+bir	A1	/bir/	one
+bira	A2	[ˈbi.ɾɑ]	beer
+birader	B2	/biɾaːdɛɾ/	brother
+biraz	A1	/biɾaz/	a bit, a little
+birazdan	A2	/biɾazdan/	
+birbirimize	B1	/biɾbiɾimize/	
+birbirimizi	B1	/biɾbiɾimizi/	
+birbirine	B1	/biɾbiɾine/	dative singular of birbiri
+birbirini	B2	/biɾbiɾini/	accusative singular of birbiri
+birbirinize	B2	/biɾbiɾinize/	
+birbirinizi	B2	/biɾbiɾinizi/	
+birbirlerine	B2	/biɾbiɾleɾine/	
+birbirlerini	B2	/biɾbiɾleɾini/	
+birden	A2	/biɾden/	all of a sudden
+birdenbire	B2	/biɾˈden.bi.ɾe/	all of a sudden, suddenly, abruptly, instantly
+bire	B2	/biɾe/	dative singular of bir
+birer	B1	/biˈrer/	distributive of bir (one each)
+biri	A1	/biɾi/	accusative singular of bir
+biridir	B1	/biɾidiɾ/	
+birileri	A2	/biɾileɾi/	
+birilerini	B1	/biɾileɾini/	
+birilerinin	B2	/biɾileɾinin/	
+birim	B2	[biˈɾim]	unit
+birimi	B2	/biɾimi/	accusative singular of birim
+birimiz	B2	/biɾimiz/	
+birinci	A2	/bi.ɾinˈd͡ʒi/	first
+birincisi	B2	/biɾindʒisi/	
+birinde	B1	/biɾinde/	
+birinden	B1	/biɾinden/	
+birine	A2	/biɾine/	
+birini	A1	/biɾini/	
+birinin	A2	/biɾinin/	
+biriniz	B2	/biɾiniz/	
+birisi	A1	/biɾisi/	
+birisin	B1	/biɾisin/	
+birisine	B2	/biɾisine/	
+birisini	B1	/biɾisini/	
+birisinin	B1	/biɾisinin/	
+birisiyle	B2	/biɾisijle/	
+biriydi	B1	/biɾijdi/	
+biriyim	B1	/biɾijim/	
+biriyle	A2	/biɾijle/	
+birkaç	A1	/biɾkatʃ/	
+birlik	B2	/biɾlik/	
+birlikte	A1	/biɾlikte/	
+birçok	A2	/ˈbiɾ.tʃok/	quite a few
+bishop	B2	/bishop/	
+bisiklet	B2	/bisiklet/	bicycle
+bitecek	B2	/bitedʒek/	
+bitene	B2	/bitene/	
+biter	B1	/biteɾ/	
+bitince	B2	/bitindʒe/	
+bitir	B2	/bitiɾ/	
+bitirdim	B2	/bitiɾdim/	
+bitirelim	B2	/bitiɾelim/	
+bitirmek	B2	/bitiɾmek/	
+bitiyor	B2	/bitijoɾ/	
+bitki	B2	/bitki/	
+bitmedi	B1	/bitmedi/	
+bitmek	B2	/bitmek/	to end, to finish
+bitti	A1	/bitti/	
+biyolojik	B2	/bijoloʒik/	
+biz	A1	/biz/	
+bizde	B1	/bizde/	
+bizden	A2	/bizden/	
+bize	A1	/bize/	
+bizi	A1	/bizi/	
+bizim	A1	/biˈzim/	
+bizimle	A2	/bizimle/	
+biziz	B2	/biziz/	
+bizler	B1	/bizleɾ/	
+bizzat	B1	/ˈbiz.zat/	personally, in person, on one's own
+biçim	B2	/bitʃim/	form, shape
+biçimde	B2	/bitʃimde/	
+black	B2	/bladʒk/	
+blair	B2	/blaiɾ/	
+blake	B2	/blake/	
+blok	B2	/ˈb(ɯ)lok/	bloc
+bo	B2	/bo/	
+bob	A2	/bob/	
+bobby	B1	/bobbj/	
+bok	A2	/bok/	shit (solid excretory product evacuated from the bowel)
+boktan	B1	/boktan/	ablative singular of bok
+boku	B2	/boku/	inflection of bok: definite accusative singular third-person singular single-possession possessive
+bol	B1	/bol/	loose
+bomba	B1	/bomba/	bomb (explosive device used or intended as a weapon)
+bonnie	B2	/bonnie/	
+booth	B2	/booth/	
+borcu	B2	/boɾdʒu/	accusative singular of borç
+borcum	B2	/boɾdʒum/	first-person singular possessive of borç
+borç	B1	/ˈbɔɾtʃ/	debt
+borçlu	B2	/boɾtʃlu/	indebted
+borçlusun	B2	/boɾtʃlusun/	
+borçluyum	B2	/boɾtʃlujum/	
+boston	B2	/boston/	
+boy	B2	[boj]	stature, height
+boya	B2	/boja/	color
+boyd	B2	/bojd/	
+boyu	B1	/boju/	accusative singular of boy
+boyun	B2	/boˈ.jun/	neck
+boyunca	A1	/bojundʒa/	along
+bozucu	B2	/bozudʒu/	disruptive
+bozuk	B1	/boˈzuk/	Broken, damaged, faulty, out of order.
+bozuldu	B2	/bozuldu/	
+brad	B2	/bɾad/	
+bravo	B1	/b(ɯ)ɾɑ.vo/	well done!, good show!
+brian	B1	/bɾian/	
+brooke	B2	/bɾooke/	
+brooklyn	B2	/bɾookljn/	
+brown	B2	/bɾown/	
+bruce	B2	/bɾudʒe/	
+bu	A1	/bu/	this
+bud	B2	/bud/	
+buda	B2	/ˈbu da/	misspelling of bu da (“and this; this one too”)
+budala	B2	/budala/	fool
+budur	B1	/buduɾ/	
+buffy	B2	/buffj/	
+bugün	A1	/buɡyn/	today
+bugüne	B2	/buɡyne/	
+bugünkü	B1	/buɡynky/	current
+bugünlerde	B2	/buɡynleɾde/	these days, nowadays
+bugünlük	B2	/buɡynlyk/	
+bugünün	B2	/buɡynyn/	
+bul	A2	/bul/	
+bulabilir	B2	/bulabiliɾ/	
+bulabilirim	B2	/bulabiliɾim/	
+bulabiliriz	B2	/bulabiliɾiz/	
+bulacak	B2	/buladʒak/	
+bulana	B2	/bulana/	
+buldu	A2	/buldu/	third-person singular indicative simple past of bulmak
+bulduk	A2	/bulduk/	
+buldular	B2	/buldulaɾ/	
+buldum	A1	/buldum/	
+buldun	A2	/buldun/	
+buldunuz	B1	/buldunuz/	
+bulma	B2	/bulma/	
+bulmak	A2	/buɫ.mɑk/	to find
+bulmam	B2	/bulmam/	
+bulmaya	B1	/bulmaja/	
+bulun	B1	/bulun/	
+bulunan	B1	/bulunan/	
+bulundu	B1	/bulundu/	
+bulunmak	B2	/bulunmak/	to be found
+bulunur	B2	/bulunuɾ/	third-person singular indicative aorist of bulunmak
+bulunuyor	B2	/bulunujoɾ/	
+bulup	B1	/bulup/	
+bulur	B1	/buluɾ/	
+bulursun	B2	/buluɾsun/	
+bulurum	B1	/buluɾum/	
+buluruz	B2	/buluɾuz/	
+buluyor	B2	/bulujoɾ/	
+buluyorsun	B2	/bulujoɾsun/	
+buluyorum	B2	/bulujoɾum/	
+buna	A1	/buna/	dative singular of bu
+bunca	B1	/bundʒa/	
+bunda	B1	/bunda/	locative singular of bu
+bundan	A1	/bundan/	ablative singular of bu
+bunlar	A1	[bʋnɫɑɾ]	nominative plural of bu
+bunlara	B1	/bunlaɾa/	dative plural of bu
+bunlardan	B1	/bunlaɾdan/	ablative plural of bu
+bunlarla	B2	/bunlaɾla/	
+bunu	A1	/bunu/	accusative singular of bu
+bunun	A1	/bunun/	genitive singular of bu
+bununla	A2	/bununla/	
+burada	A1	/buɾada/	here
+buradaki	A2	/buɾadaki/	
+buradalar	B2	/buɾadalaɾ/	
+buradan	A1	/buɾadan/	from here
+buradayken	B2	/buɾadajken/	
+buralarda	A2	/buɾalaɾda/	
+buraya	A1	/buɾaja/	
+burda	A2	/ˈbuɾ.da/	
+burdan	B1	/buɾdan/	
+burke	B2	/buɾke/	
+burnunu	B2	/buɾnunu/	
+burun	B2	/buɾun/	nose
+buydu	A2	/bujdu/	
+buyrun	B1	/bujɾun/	alternative form of buyurun
+buysa	B2	/bujsa/	
+buyur	B1	/bujuɾ/	second-person singular imperative of buyurmak
+buyurun	A2	/bujuɾun/	
+buz	B1	/buz/	
+buzlu	B2	/buzlu/	
+buçuk	B1	/bu.t͡ʃuk/	and a half
+böcek	B2	/bødʒek/	bug, insect
+bölge	B1	/bøl.ɟe/	region
+bölgede	B2	/bølɡede/	
+bölgesi	B2	/bølɡesi/	
+bölgesinde	B2	/bølɡesinde/	
+bölgeye	B2	/bølɡeje/	
+bölgeyi	B2	/bølɡeji/	
+bölüm	A2	/bølym/	verbal noun of bölmek
+bölümü	B1	/bølymy/	definite accusative singular of bölüm
+bölümünde	B2	/bølymynde/	
+böyle	A1	/ˈbœj.le/	such; like this (that, these, those)
+böylece	A2	/bøjledʒe/	in this way, thus, thence, so, like this, in this manner
+böyledir	B2	/bøjlediɾ/	
+böylesi	B1	/bøjlesi/	
+böylesine	B2	/bøjlesine/	
+bürosu	B2	/byɾosu/	
+bütün	A1	/byˈtyn/	entire, complete
+büyü	B1	[byˈjy]	charm, spell, magic
+büyücü	B2	[byjyˈdʒy]	magician, sorcerer, wizard
+büyüdüm	B2	/byjydym/	
+büyük	A1	[byˈjyc]	big, grand, large
+büyükanne	B1	/byjykanne/	grandmother
+büyükannem	B2	/byjykannem/	
+büyükbaba	B2	/byjykbaba/	grandfather
+büyüleyici	B2	/by.jy.le.jiˈd͡ʒi/	charming, enchanting, fascinating
+büyülü	B2	/byjyly/	magical
+cadde	B2	[d͡ʒäd̪.d̪e̞]	avenue
+caddesi	B2	/dʒaddesi/	third-person singular single-possession possessive of cadde
+cal	B2	/dʒal/	
+california	B2	/dʒalifoɾnia/	
+cam	B1	/dʒam/	glass
+cameron	B2	/dʒameɾon/	
+can	A2	/dʒan/	soul, life, being
+canavar	B1	/d͡ʒɑ.nɑ.vɑɾ/	monster
+carl	B1	/dʒaɾl/	
+carla	B2	/dʒaɾla/	
+carlos	B2	/dʒaɾlos/	
+carol	B2	/dʒaɾol/	
+caroline	B2	/dʒaɾoline/	
+carrie	B2	/dʒaɾɾie/	
+carter	B1	/dʒaɾteɾ/	
+casey	B2	/dʒasej/	
+castle	B2	/dʒastle/	
+casus	B2	/dʒasus/	spy
+catherine	B2	/dʒatheɾine/	
+cd	B2	/dʒd/	
+cehennem	B1	/dʒehennem/	hell, inferno
+cehennemde	B2	/dʒehennemde/	
+cehenneme	A2	/dʒehenneme/	
+ceket	B2	/dʒe.cet/	jacket
+cenaze	B1	/dʒenaze/	funeral
+cennet	B2	/dʒennet/	heaven, paradise
+cennete	B2	/dʒennete/	
+cep	B1	/d͡ʒep/	pocket
+cesaret	B1	/dʒesaɾet/	courage
+cesedi	B1	/dʒesedi/	definite accusative singular of ceset
+cesedin	B2	/dʒesedin/	definite genitive singular of ceset
+cesedini	B2	/dʒesedini/	
+ceset	B1	/dʒe.set/	corpse
+cesur	B1	/dʒesuɾ/	bold, brave
+cevap	A1	/dʒeˈvap/	response, reply, answer
+ceza	B1	/dʒeza/	punishment, penalty, sentence
+charles	B1	/dʒhaɾles/	
+charlie	A2	/dʒhaɾlie/	
+charlotte	B1	/dʒhaɾlotte/	
+chase	B2	/dʒhase/	
+chen	B2	/dʒhen/	
+chicago	B1	/dʒhidʒaɡo/	
+chloe	B1	/dʒhloe/	
+choi	B2	/dʒhoi/	
+chris	B1	/dʒhɾis/	
+christian	B2	/dʒhɾistian/	
+christine	B2	/dʒhɾistine/	
+christopher	B2	/dʒhɾistopheɾ/	
+chuck	B1	/dʒhudʒk/	
+cia	B1	/dʒia/	
+cidden	A2	/ˈdʒid.dɛn/	really, seriously, truly; greatly
+ciddi	A1	[d͡ʒid.ˈdiː]	serious (without humor or expression of happiness)
+ciddiye	B1	/dʒiddije/	
+ciddiyim	A2	/dʒiddijim/	
+cin	B2	[d͡ʒin]	genie
+cinayet	A2	/dʒi.naː.jet/	murder, homicide
+cinayete	B2	/dʒinajete/	
+cinayeti	B2	/dʒinajeti/	inflection of cinayet: definite accusative singular third-person singular single-possession possessive
+cinayetten	B2	/dʒinajetten/	
+cindy	B2	/dʒindj/	
+cinsel	B1	/dʒinsel/	sexual, carnal
+city	B2	/dʒitj/	
+claire	B1	/dʒlaiɾe/	
+clara	B2	/dʒlaɾa/	
+clark	B1	/dʒlaɾk/	
+clay	B2	/dʒlaj/	
+clyde	B2	/dʒljde/	
+cok	B2	/dʒok/	
+cole	B2	/dʒole/	
+colin	B2	/dʒolin/	
+connie	B2	/dʒonnie/	
+connor	B2	/dʒonnoɾ/	
+cooper	B1	/dʒoopeɾ/	
+craig	B2	/dʒɾaiɡ/	
+crane	B2	/dʒɾane/	
+cuma	B1	/d͡ʒu.mɑː/	Friday
+cumartesi	B1	/dʒumaɾtesi/	Saturday
+curtis	B2	/dʒuɾtis/	
+cömert	B2	/dʒœˈmæɾt/	a generous person
+cüret	B2	/dʒyɾet/	courage
+da	A1	/da/	as well, too, also
+daha	A1	/daha/	forms the comparative of the following adjective
+dahaki	B1	/dahaki/	
+dahi	B1	/da.hi/	even
+dahil	A2	/dahil/	involvement
+daima	A2	/daː.i.maː/	always
+dair	A2	/daiɾ/	
+daire	B2	/daiɾe/	the inner part of a full circle
+dairesi	B2	/daiɾesi/	
+daisy	B2	/daisj/	
+daki	A2	/daki/	
+dakika	A1	/dakika/	minute (unit of time)
+dakikada	B1	/dakikada/	
+dakikan	B2	/dakikan/	
+dakikaya	B2	/dakikaja/	
+dale	B2	/dale/	
+dalga	A2	/dɑɫˈɡɑ/	wave, a moving disturbance in the level of a body of liquid
+damon	B2	/damon/	
+dan	A1	/dan/	
+dana	B2	/dana/	calf (young of cattle)
+daniel	B1	/daniel/	
+danny	A2	/dannj/	
+dans	A2	/dɑns/	dance (movements to music)
+dansa	B2	/dansa/	
+daphne	B2	/daphne/	
+dar	B2	/daɾ/	narrow
+darbe	B2	/ˈdaɾ.be/	blow, strike
+dava	A2	/daːvaː/	suit, action
+davada	B2	/davada/	
+dave	B1	/dave/	
+davet	A2	/daː.vet/	invitation
+david	A2	/david/	
+davis	B2	/davis/	
+davran	B2	/davɾan/	
+davranma	B2	/davɾanma/	
+davranmaya	B2	/davɾanmaja/	
+dawson	B2	/dawson/	
+dayak	B2	/daˈjak/	Beating an animal or a human being; battering, whacking.
+dayan	B1	/dajan/	second-person singular imperative of dayanmak
+dayanarak	B2	/dajanaɾak/	
+de	A1	/dɛ/	as well, too, also
+dean	B1	/dean/	
+debbie	B2	/debbie/	
+dede	B2	[dede]	grandfather
+dedektif	A2	/dedektif/	detective
+dedi	A1	/dedi/	third-person singular indicative simple past of demek
+dedik	B2	/dedik/	
+dedikleri	B2	/dedikleɾi/	
+dediklerini	B2	/dedikleɾini/	
+dedikodu	B2	/dedikodu/	gossip
+dediler	B2	/dedileɾ/	third-person plural indicative simple past of demek
+dedim	A1	/dedim/	
+dedin	A2	/dedin/	
+dediniz	B2	/dediniz/	
+defa	A2	/de.faː/	time
+defalarca	B2	/de.faːˈɫaɾ.d͡ʒa/	many times, again and again, time and again
+defol	A2	/ˈdef.oɫ/	second-person singular imperative of defolmak
+defolun	B2	/defolun/	
+defteri	B2	/defteɾi/	accusative singular of defter
+degil	B1	/deɡil/	
+dek	A2	/dec/	
+deki	A2	/deki/	
+deli	A2	/deli/	crazy, mad, insane
+delice	B2	/deˈli.d͡ʒe/	Behaving excessively, a little crazy.
+delik	B1	/deˈlic/	punctured, pierced
+delil	B2	/de.lil/	evidence, proof
+delilik	B1	/delilik/	madness, craziness, insanity
+delirdin	B2	/deliɾdin/	
+delisin	B2	/delisin/	
+deme	B1	/deme/	verbal noun of demek
+demedim	B1	/demedim/	
+demek	A1	/demek/	to say .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative]
+demektir	A2	/demektiɾ/	
+demeye	B1	/demeje/	
+demin	B2	/demin/	just now; immediately
+demir	B1	/demiɾ/	iron
+demiyorum	B2	/demijoɾum/	
+den	A1	/den/	
+dene	A2	/dene/	
+denedim	B1	/denedim/	
+deneme	B1	/deneme/	
+denemek	B1	/denemek/	to try
+denemeye	B2	/denemeje/	
+denen	B1	/denen/	
+deney	B2	/denej/	
+deneyelim	B2	/denejelim/	
+deneyin	B2	/denejin/	
+denilen	B2	/denilen/	
+denir	B1	/deniɾ/	
+deniyor	B2	/denijoɾ/	
+deniyorum	B2	/denijoɾum/	
+deniz	A2	/deniz/	
+denizci	B2	/denizdʒi/	
+denize	B2	/denize/	
+denk	B2	/denk/	
+dennis	B2	/dennis/	
+depo	B2	/depo/	
+der	B1	/deɾ/	
+derde	B2	/deɾde/	
+derdi	B1	/deɾdi/	
+derdim	B2	/dæɾˈdim/	
+derdin	B1	/deɾdin/	
+derece	A2	/de.ɾe.dʒe/	degree
+derecede	B1	/deɾedʒede/	
+derek	B1	/deɾek/	
+derhal	B1	/deɾhal/	
+deri	B2	/deɾi/	skin
+derim	B1	/deɾim/	first-person singular possessive of deri
+derin	A2	/deɾin/	
+derken	B1	/deɾken/	
+derler	B1	/deɾleɾ/	
+ders	A2	/deɾs/	
+derse	B2	/deɾse/	
+dersen	B2	/deɾsen/	
+dersi	B1	/deɾsi/	
+dersin	A2	/deɾsin/	
+dersiniz	B1	/deɾsiniz/	
+dert	B1	/deɾt/	
+dertte	B2	/deɾtte/	
+desem	B2	/desem/	first-person singular conditional of demek
+destek	A2	/destek/	support
+detektif	B2	/detektif/	
+dev	B1	/dev/	
+devam	A1	/devam/	
+devasa	B2	/devasa/	
+devlet	B1	/dev.let/	state (any sovereign polity)
+devletler	B2	/devletleɾ/	nominative plural of devlet
+devre	B2	/devɾe/	
+devreye	B2	/devɾeje/	
+devrim	B2	/devɾim/	
+devriye	B2	/devɾije/	
+deyin	B2	/dejin/	
+di	B1	/di/	
+diana	B2	/diana/	
+diane	B2	/diane/	
+dibine	B2	/dibine/	
+dick	B2	/didʒk/	
+diego	B2	/dieɡo/	
+dik	B1	/dik/	
+dikkat	A1	/dikkat/	
+dikkate	B2	/dikkate/	
+dikkatini	B1	/dikkatini/	
+dikkatli	A2	/dikkatli/	
+dikkatlice	B2	/dikkatlidʒe/	
+dil	B2	/dil/	
+dile	B2	/dile/	dative singular of dil
+dilek	B2	/diˈlec/	A desire, wish, request.
+dilemek	B2	/di.leˈmec/	To wish, to request.
+dilerim	A1	/dileɾim/	
+dileriz	B2	/dileɾiz/	
+dili	B2	/diˈli/	definite accusative singular of dil
+dilim	B2	[diˈlim]	first-person singular possessive nominative singular of dil
+dilini	B2	[diˈlini]	second-person singular simple present possessive accusative of dil
+diliyorum	B2	/dilijoɾum/	
+din	B2	/din/	System of beliefs dealing with soul, deity or life after death.
+dini	B2	[diːni]	misspelling of dinî (“religious”)
+dinle	A1	/dinle/	second-person singular imperative of dinlemek
+dinleme	B2	/dinleme/	verbal noun of dinlemek
+dinlemek	B1	[dinleˈméc]	to listen, hear
+dinlen	B2	/dinlen/	
+dinleyin	A2	/dinlejin/	
+dinliyor	B2	/dinlijoɾ/	
+dinliyorum	B2	/dinlijoɾum/	
+direk	B2	/diˈɾec/	pillar, column
+direkt	B2	/di.ɾɛct/	directly, straight
+diye	A1	[dijɛ]	someone who is named ..., something which is called ...
+diyebilirim	B1	/dijebiliɾim/	
+diyebiliriz	B2	/dijebiliɾiz/	
+diyebilirsin	B2	/dijebiliɾsin/	
+diyecek	B2	/dijedʒek/	
+diyeceksin	B2	/dijedʒeksin/	
+diyecektim	B2	/dijedʒektim/	
+diyelim	B1	/dijelim/	
+diyen	B2	/dijen/	
+diyeyim	B2	/dijejim/	
+diyor	A2	/dijoɾ/	third-person singular present continuous definite indicative of demek
+diyordu	B2	/dijoɾdu/	
+diyordum	B2	/dijoɾdum/	
+diyorlar	B1	/dijoɾlaɾ/	
+diyorsun	A2	/dijoɾsun/	
+diyorsunuz	B1	/dijoɾsunuz/	
+diyorum	A2	/dijoɾum/	
+diyoruz	B2	/dijoɾuz/	
+diz	B2	/diz/	knee
+dizi	B2	/dizi/	A row
+dna	B1	/dna/	
+do	B2	/do/	C (musical note)
+doktor	A1	/doktoɾ/	doctor, physician
+doktora	B1	/dokˈto.ɾa/	doctorate
+doktorlar	B2	/doktoɾlaɾ/	nominative plural of doktor
+doktoru	B2	/doktoɾu/	inflection of doktor: definite accusative singular third-person singular single-possession possessive
+doktorum	B2	/doktoɾum/	
+doktorun	B2	/doktoɾun/	inflection of doktor: genitive singular second-person singular single-possession possessive
+dokunma	B1	/dokunma/	
+dokuz	B1	/doˈkuz/	nine
+dolar	A1	/do.lɑɾ/	third-person singular indicative aorist of dolmak
+dolara	B2	/dolaɾa/	
+doldu	B2	/doldu/	
+doldur	B2	/dolduɾ/	
+dolu	A2	/dolu/	full
+dolusu	B2	/dolusu/	
+domuz	B1	/domuz/	pig, swine
+don	B1	/don/	underpants
+donanma	B2	/donanma/	verbal noun of donanmak
+dondurma	B1	/don.duɾ.mɑ/	verbal noun of dondurmak
+donna	B1	/donna/	
+dost	B1	/dost/	friend
+dostlar	B2	/dostlaɾ/	nominative plural of dost
+dostu	B2	/dostu/	inflection of dost: definite accusative singular third-person singular single-possession possessive
+dostum	A1	/dostum/	first-person singular possessive of dost
+dostun	B2	/dostun/	genitive singular of dost
+dosya	B2	/ˈdos.jɑ/	file (collection of papers)
+doug	B1	/douɡ/	
+doyle	B2	/dojle/	
+dr	B2	/dɾ/	
+drew	B2	/dɾew/	
+du	B2	/du/	
+dua	A2	/duˈɑː/	prayer (practice of communicating with one's God)
+duke	B2	/duke/	
+dul	B2	/ˈduɫ/	widow, widower
+duman	B2	/duman/	smoke, roke
+duncan	B2	/dundʒan/	
+dur	A1	/duɾ/	second-person singular imperative of durmak
+duran	B2	/duɾan/	
+durdu	B1	/duɾdu/	
+durdum	B2	/duɾdum/	first-person singular indicative simple past of durmak
+durdur	B1	/duɾduɾ/	
+durdurmak	B2	/duɾduɾmak/	to stop (cause (something) to cease moving)
+durdurmaya	B2	/duɾduɾmaja/	
+durdurun	B2	/duɾduɾun/	
+durma	B1	/duɾma/	verbal noun of durmak
+durmadan	B2	/duɾmadan/	
+durmak	B2	/duɾˈmɑk/	to stop
+durum	A1	/duɾum/	situation; status, condition
+duruma	B1	/duɾuma/	
+durumda	A2	/duɾumda/	
+durumdan	B2	/duɾumdan/	
+durumlar	B2	/duɾumlaɾ/	plural of durum
+durumlarda	B2	/duɾumlaɾda/	
+durumu	A2	/duɾumu/	definite accusative singular of durum
+durumun	B2	/duɾumun/	
+durumuna	B2	/duɾumuna/	
+durumunda	B2	/duɾumunda/	
+durumunu	B2	/duɾumunu/	
+durun	A2	/duɾun/	
+durup	B1	/duɾup/	
+durur	B2	/duɾuɾ/	third-person singular simple present of durmak
+duruyor	A2	/duɾujoɾ/	
+duruyordu	B2	/duɾujoɾdu/	
+duruyorsun	B2	/duɾujoɾsun/	
+duruyorum	B2	/duɾujoɾum/	
+duvar	B2	/duvaɾ/	wall
+duvara	B2	/duvaɾa/	
+duyabiliyor	B2	/dujabilijoɾ/	
+duyan	B2	/dujan/	
+duyar	B2	/dujaɾ/	third-person singular indicative aorist of duymak
+duyduk	B2	/dujduk/	
+duydum	A1	/dujdum/	
+duydun	A2	/dujdun/	
+duydunuz	B1	/dujdunuz/	
+duygu	B2	/dujɡu/	feeling
+duygusal	B1	/dujɡusal/	emotional
+duymak	A2	/dujmak/	to hear
+duyunca	B2	/dujundʒa/	
+duyuyor	A2	/dujujoɾ/	
+duyuyorum	A2	/dujujoɾum/	
+dwight	B2	/dwiɡht/	
+dylan	B2	/djlan/	
+dön	A2	/døn/	second-person singular imperative of dönmek
+döndü	A2	/døndy/	
+döndük	B2	/døndyk/	
+döndüm	B1	/døndym/	
+döndün	B2	/døndyn/	
+dönecek	B1	/dønedʒek/	
+döneceksin	B2	/dønedʒeksin/	
+dönelim	B1	/dønelim/	
+dönem	B2	/dønem/	period, era
+dönen	B2	/dønen/	
+döner	B1	/dœˈnæɾ/	third-person singular indicative aorist of dönmek
+dönerim	B1	/døneɾim/	
+dönme	B2	/dønme/	verbal noun of dönmek
+dönmek	B1	/dønˈmek/	to turn
+dönmeliyim	B2	/dønmelijim/	
+dönmem	B2	/dønmem/	
+dönmeye	B2	/dønmeje/	
+dönün	B1	/dønyn/	
+dönüp	B1	/dønyp/	
+dönüyor	B1	/dønyjoɾ/	
+dönüyorum	B2	/dønyjoɾum/	
+dönüyoruz	B2	/dønyjoɾuz/	
+dördüncü	B1	/døɾdyndʒy/	fourth
+dört	A1	/døɾt/	four
+dövme	B2	/døvme/	verbal noun of dövmek
+dün	A1	/dyn/	yesterday
+dünya	A1	/dyn.jaː/	world
+dünyada	A2	/dyn.jaˈda/	never, no way, in no way, shape, or form
+dünyadaki	B1	/dynjadaki/	
+dünyadan	B2	/dynjadan/	singular ablative of dünya
+dünyaya	A2	/dynjaja/	singular dative of dünya
+dürüst	A2	/dyɾyst/	honest
+düz	B1	/dyz/	flat, smooth, even
+düzelecek	B2	/dyzeledʒek/	
+düzeltmek	B2	/dyzeltmek/	causative of düzelmek
+düzen	B2	/dyzen/	order, system, arrangement
+düzenli	B2	/dyzenli/	regular
+düzgün	A2	/dyzɡyn/	smooth
+düzine	B2	/dyzine/	dozen (twelve)
+earl	B2	/eaɾl/	
+ed	B1	/ed/	
+eddie	B1	/eddie/	
+edebilecek	B2	/edebiledʒek/	
+edebilir	A2	/edebiliɾ/	
+edebilirim	A2	/edebiliɾim/	
+edebiliriz	B1	/edebiliɾiz/	
+edebilirsin	B1	/edebiliɾsin/	
+edebilirsiniz	B2	/edebiliɾsiniz/	
+edecek	A2	/ededʒek/	third-person singular indicative future of etmek
+edecekler	B2	/ededʒekleɾ/	third-person plural indicative future of etmek
+edeceksin	B1	/ededʒeksin/	second-person singular indicative future of etmek
+edeceksiniz	B2	/ededʒeksiniz/	second-person plural indicative future of etmek
+edecektir	B2	/ededʒektiɾ/	
+edelim	A2	/edelim/	
+edemedim	B2	/edemedim/	
+edemem	B1	/edemem/	
+edemeyiz	B2	/edemejiz/	
+edemez	B1	/edemez/	
+edemezsin	B1	/edemezsin/	
+edemiyorum	B1	/edemijoɾum/	
+eden	A2	/eden/	imperfect participle of etmek
+eder	A1	/edæɾ/	third-person singular indicative aorist of etmek
+ederdi	B2	/edeɾdi/	
+ederdim	B2	/edeɾdim/	
+ederek	B1	/edeɾek/	
+ederim	A1	/edeɾim/	first-person singular indicative aorist of etmek
+ederiz	A2	/edeɾiz/	first-person plural indicative aorist of etmek
+ederken	B1	/edeɾken/	
+ederler	B2	/edeɾleɾ/	third-person plural indicative aorist of etmek
+ederse	B2	/edeɾse/	
+edersek	B2	/edeɾsek/	
+edersen	B1	/edeɾsen/	
+ederseniz	B2	/edeɾseniz/	
+edersin	A2	/edeɾsin/	second-person singular indicative aorist of etmek
+edersiniz	B2	/edeɾsiniz/	second-person plural indicative aorist of etmek
+edeyim	A2	/edejim/	
+edici	B1	/edidʒi/	
+edildi	A2	/edildi/	
+edilebilir	B2	/edilebiliɾ/	
+edilecek	B2	/ediledʒek/	
+edilemez	B2	/edilemez/	
+edilen	B2	/edilen/	
+edilir	B2	/ediliɾ/	third-person singular indicative aorist of edilmek
+ediliyor	B2	/edilijoɾ/	
+edilmesi	B2	/edilmesi/	
+edin	A1	/ˈe.din/	second-person plural imperative of etmek
+edip	A2	/edip/	gerund of etmek
+ediyor	A1	/edijoɾ/	
+ediyordu	B1	/edijoɾdu/	
+ediyordum	B1	/edijoɾdum/	
+ediyorlar	B1	/edijoɾlaɾ/	
+ediyorsun	A2	/edijoɾsun/	
+ediyorsunuz	B1	/edijoɾsunuz/	
+ediyorum	A1	/edijoɾum/	first-person singular present imperfect of etmek
+ediyoruz	A2	/edijoɾuz/	
+edward	B2	/edwaɾd/	
+ee	A2	/ee/	
+eee	B1	/eee/	
+efendi	B1	/efendi/	master, sir
+efendim	A1	/efendim/	first-person singular possessive of efendi
+efsane	B2	/efsane/	tale, story, fable, legend, myth
+eger	B2	/eɡeɾ/	
+eh	B1	/eh/	
+ejderha	B2	/eʒ.dæɾ.hɑː/	dragon
+ek	B2	/ek/	annex
+ekibi	B1	/ekibi/	
+ekim	B2	/ekim/	
+ekip	B1	/eˈcip/	crew
+ekmek	B1	/ekmek/	bread
+eksik	B1	/eksik/	poorly, incompletely, defectively
+ekstra	B2	/ɛcs.tɾɐ/	additional, extra
+el	A2	/el/	hand
+elaine	B2	/elaine/	
+elbette	A1	/elbette/	of course, certainly, naturally, surely
+elbise	B1	/el.bi.ˈse/	piece of clothing, clothes
+elde	A2	/elde/	locative singular of el
+elden	B2	/elden/	ablative singular of el
+ele	A2	/ele/	dative singular of el
+elektrik	B1	/elektɾik/	electricity
+elektronik	B2	/e.lec.tɾɔ.nic/	electronic
+eleman	B2	/eleˈmɑn/	element
+elena	B2	/elena/	
+eli	B1	/eli/	inflection of el: definite accusative singular third-person singular single-possession possessive
+elim	B2	/elim/	first-person singular possessive singular of el
+elimde	A2	/elimde/	first-person singular single-possession possessive locative of el
+elimden	A2	/elimden/	
+elime	B2	/elime/	
+elimi	B1	/elimi/	
+elimizde	A2	/elimizde/	
+elimizdeki	B2	/elimizdeki/	
+elimizden	B1	/elimizden/	
+elin	B2	/elin/	inflection of el: genitive singular second-person singular possessive singular
+elinde	A2	/elinde/	
+elindeki	B2	/elindeki/	
+elinden	B1	/elinden/	third-person singular possessive ablative of el
+eline	B1	/eline/	second-person singular simple present possessive dative of el
+elini	A2	/elini/	
+elinizde	B2	/elinizde/	
+elizabeth	B1	/elizabeth/	
+elle	B2	/elle/	by hand, manually
+ellen	B2	/ellen/	
+eller	B2	/elleɾ/	inflection of el: nominative plural third-person singular predicative of the plural third-person plural predicative of the singular
+elleri	B2	/elleɾi/	inflection of el: definite accusative plural third-person singular multiple-possession possessive third-person plural single-possession/multiple-possession possessive
+ellerinde	B2	/elleɾinde/	
+ellerine	B2	/elleɾine/	
+ellerini	A2	/elleɾini/	
+ellerinizi	B2	/elleɾinizi/	
+elli	B2	/elˈli/	fifty
+ellie	B2	/ellie/	
+elliot	B2	/elliot/	
+elma	B2	/elma/	apple tree
+elmas	B2	/elmas/	diamond
+elveda	B1	/elveda/	farewell, adieu, goodbye
+em	B2	/em/	
+emanet	B2	/emanet/	trust, something trusted to another for safekeeping
+emekli	B1	/emekli/	retiree, retired person
+emily	B1	/emilj/	
+emin	A1	/e.min/	secure
+eminim	A1	/eminim/	
+emir	B1	/e.miɾ/	command
+emirleri	B2	/emiɾleɾi/	
+emma	B1	/emma/	
+emniyet	B2	[emnijet]	security, safety
+emre	B2	/emɾe/	
+emredersiniz	B1	/emɾedeɾsiniz/	
+emri	B1	[emɾi]	accusative singular of emir
+en	A1	/en/	width
+enerji	B1	/æ.næɾ.ʒi/	energy
+engel	B1	/enɡel/	obstacle
+eninde	B2	/eninde/	
+epey	A2	/ˈe.pej/	pretty, quite, fairly
+er	B1	/ɛɾ/	early
+erdi	B2	/eɾdi/	third-person singular indicative simple past of ermek
+eric	B1	/eɾidʒ/	
+erkek	A1	/eɾkek/	male
+erkekle	B2	/eɾkekle/	
+erkekler	A2	/eɾkekleɾ/	nominative plural of erkek
+erkekleri	B2	/eɾkekleɾi/	
+erkeklerin	B1	/eɾkekleɾin/	
+erkeklerle	B2	/eɾkekleɾle/	
+erken	A2	/eɾken/	early
+erkenden	B2	/eɾkenden/	early on
+eroin	B2	/eɾoin/	heroin
+ertesi	B1	/eɾtesi/	following
+esas	B2	[eˈsas]	foundation, basis
+eseri	B2	/eseɾi/	inflection of eser: definite accusative singular third-person singular single-possession possessive
+esir	B2	/e.siɾ/	prisoner of war; captive
+eski	A1	[esˈki]	old (for objects)
+eskiden	A2	/es.ciˈden/	in the past, once
+eskisi	B1	/eskisi/	
+espri	B2	/espˈ(i)ɾi/	humour, joke, fun
+esrar	B2	[ɛsˈɾɑɾ]	marijuana, weed, pot
+et	A1	/et/	The muscle and fat tissue in humans and animals; meat, flesh.
+ethan	B2	/ethan/	
+eti	B2	/eti/	accusative singular of et
+etki	B2	/etki/	effect, impact
+etkilendim	B2	/etkilendim/	
+etkileyici	B1	/etkilejidʒi/	impressive
+etkili	B2	/etkili/	effective
+etkisi	B1	/etkisi/	third-person singular simple present possessive accusative of etki
+etkisiz	B2	/etkisiz/	ineffective
+etme	A1	/etme/	verbal noun of etmek doing making
+etmeden	B1	/etmeden/	
+etmedi	B1	/etmedi/	
+etmedim	B1	/etmedim/	
+etmedin	B2	/etmedin/	
+etmek	A1	/etmek/	to do; to make
+etmekten	B2	/etmekten/	
+etmeli	B2	/etmeli/	
+etmelisin	B1	/etmelisin/	
+etmeliyim	B1	/etmelijim/	
+etmeliyiz	B1	/etmelijiz/	
+etmem	B1	/etmem/	
+etmeme	B2	/etmeme/	
+etmemi	B1	/etmemi/	
+etmemiz	B2	/etmemiz/	
+etmen	B1	/etmen/	factor
+etmene	B2	/etmene/	
+etmeni	B2	/etmeni/	inflection of etmen: definite accusative singular third-person singular single-possession possessive
+etmenin	B2	/etmenin/	inflection of etmen: genitive singular second-person singular single-possession possessive
+etmesi	B1	/etmesi/	
+etmesine	B2	/etmesine/	
+etmesini	B2	/etmesini/	
+etmeye	A2	/etmeje/	
+etmeyecek	B2	/etmejedʒek/	
+etmeyi	A2	/etmeji/	accusative singular of etme
+etmeyin	A2	/etmejin/	second-person plural negative imperative of etmek
+etmez	A2	/etmez/	third-person singular indicative negative aorist of etmek
+etmiyor	B1	/etmijoɾ/	
+etmiyorsun	B2	/etmijoɾsun/	
+etmiyorum	B1	/etmijoɾum/	
+etrafa	B2	/etɾafa/	
+etrafta	B1	/etɾafta/	
+etsem	B2	/etsem/	
+etsen	B2	/etsen/	second-person singular conditional simple of etmek
+etsin	B1	/etsin/	third-person singular imperative of etmek
+etti	A1	/etti/	third-person singular indicative simple past of etmek
+ettik	A2	/ettik/	first-person plural indicative simple past of etmek
+ettiler	B1	/ettileɾ/	third-person plural indicative simple past of etmek
+ettim	A1	/ettim/	first-person singular indicative simple past of etmek
+ettin	A2	/ettin/	second-person singular indicative simple past of etmek
+ettiniz	B1	/ettiniz/	second-person plural indicative simple past of etmek
+ev	A1	/ˈev/	A building for a family to reside in; house, home, abode.
+eva	B2	/eva/	
+evan	B2	/evan/	
+evde	A1	/evde/	locative singular of ev (at home, which is created as an adverb in English)
+evdeki	B2	/evdeki/	
+evden	A2	/evden/	ablative singular of ev
+eve	A1	/eve/	dative singular of ev
+evet	A1	/evet/	yes
+evi	A2	/evi/	inflection of ev: definite accusative singular third-person singular single-possession possessive
+evim	B1	[eˈvim]	first-person singular possessive of ev
+evimde	B1	/evimde/	first-person singular single-possession possessive locative of ev
+evimden	B2	/evimden/	
+evime	B1	/evime/	first-person singular simple present possessive dative of ev
+evimi	B2	/evimi/	first-person singular simple present possessive accusative of ev
+evimiz	B2	/evimiz/	first-person plural single-possession possessive of ev
+evimize	B2	/evimize/	
+evin	A2	/evin/	inflection of ev: genitive singular second-person singular single-possession possessive
+evinde	A2	/evinde/	
+evinden	B2	/evinden/	
+evine	A2	[ɛviˈnɛ]	second-person singular simple present possessive dative of ev
+evini	B1	/evini/	second-person singular simple present possessive accusative of ev
+evinin	B2	/evinin/	
+evinize	B2	/evinize/	
+evlat	A2	/ev.lat/	offspring
+evlenme	B2	/evlenme/	verbal noun of evlenmek: marriage
+evlenmek	B1	/ev.lænˈmec/	(with -le) to get married (to someone).
+evli	A2	/evˈli/	married (in a state of marriage; having a wife or a husband)
+evlilik	B1	/ev.li.lic/	marriage
+evrak	B2	/evɾak/	documents, papers
+evren	B2	[evˈɾæn]	the sum of everything that exists in the Cosmos, Universe .mw-parser-output .defdate{font-size:smaller}
+evrenin	B2	/evɾenin/	genitive singular of evren
+evsiz	B2	/evˈsiz/	a homeless person
+evvel	B2	/evːæl/	beginning
+ey	B2	/ej/	vocative particle
+eyalet	B1	/ejalet/	eyalet (a former administrative division or province of the Ottoman Empire)
+eylül	B2	/ejlyl/	September
+ezik	B2	/ezik/	loser
+fakat	A1	/fakat/	but, however, yet
+fakir	B2	/fɑcir/	fakir (an ascetic mendicant)
+falan	A1	/faˈɫan/	the "you-know-" part in you-know-who or you-know-what
+fare	B1	/fɑːɾe/	mouse
+fark	A1	/faɾk/	difference
+farkettim	B2	/faɾkettim/	
+farz	B2	/faɾz/	supposition, assumption
+favori	B2	/fa.vɔ.ɾi/	favourite  / favorite
+fazla	A1	/fɑzɫɑ/	much, many
+fazladan	B1	/fazladan/	
+fbi	A2	/fbi/	
+feci	B2	[fed͡ʒiː]	disastrous; tragic; terrifying
+feda	B2	/feda/	
+federal	B1	/fedeɾal/	
+felaket	B2	/felaket/	horrendous, terrible, horrible
+felix	B2	/felix/	
+felç	B2	/feltʃ/	paralysis, palsy
+fena	A2	/fena/	bad, evil
+fikir	A2	/fiˈciɾ/	thought, idea
+fikirde	B2	/fikiɾde/	
+fikri	B1	/fikɾi/	accusative singular of fikir
+fikrim	A2	/fikɾim/	first-person singular possessive of fikir
+fikrimi	B2	/fikɾimi/	
+fikrin	B1	/fikɾin/	genitive singular of fikir
+fikrini	B1	/fikɾini/	
+fikriniz	B2	/fikɾiniz/	
+filan	B1	/filan/	alternative form of falan
+film	A2	/fil(i)m/	a medium used to capture images in a camera
+filmde	B2	/filmde/	
+filme	B2	/filme/	
+filmi	B1	/filmi/	
+filmin	B2	/filmin/	
+filmleri	B2	/filmleɾi/	
+fincan	B2	/findʒan/	cup
+finn	B2	/finn/	
+fiyat	B2	/fiˈjat/	price
+fiziksel	B1	/fiziksel/	physical
+florida	B2	/floɾida/	
+flört	B2	/fløɾt/	flirt
+for	B2	/foɾ/	
+ford	B2	/foɾd/	
+francis	B2	/fɾandʒis/	
+francisco	B2	/fɾandʒisdʒo/	
+frank	A2	/fɾank/	
+frankie	B2	/fɾankie/	
+franklin	B2	/fɾanklin/	
+fransa	B1	/fɾansa/	
+fred	B1	/fɾed/	
+freddie	B2	/fɾeddie/	
+freddy	B2	/fɾeddj/	
+futbol	B1	/ˈfut̚.bɔɫ/	football (soccer)
+gabriel	B2	/ɡabɾiel/	
+galiba	A1	/ɡaliba/	probably
+garanti	B1	/ɡa.ɾan.ti/	guarantee
+garip	A1	/ɡaˈɾip/	desolate, miserable, dejected
+garson	B2	/ɡɑɾˈson/	waiter (a server in a restaurant or similar)
+gary	B1	/ɡaɾj/	
+gay	B2	/ɡaj/	
+gayet	A2	/ɡajet/	really, very, quite
+gaz	B1	/ɡaz/	gas, matter in an intermediate state between liquid and plasma
+gazete	B2	/ɡɑˈzete/	newspaper
+gazeteci	B2	/ɡɑˈzetedʒi/	journalist
+gece	A1	[ɟe̞ˈd͡ʒɛ]	night
+gecede	B2	/ɡedʒede/	locative singular of gece
+geceden	B2	/ɡedʒeden/	ablative singular of gece
+geceki	B2	/ɡedʒeki/	
+geceler	A2	/ɡedʒeleɾ/	nominative plural of gece
+geceleri	B1	/ɟe.d͡ʒe.leˈɾi/	at night
+gecelik	B2	[ɟɛdʒɛˈlik]	nightgown, nightdress, nightie
+gecenin	B1	/ɡedʒenin/	inflection of gece: genitive singular second-person singular single-possession possessive genitive
+gecesi	B1	/ɡedʒesi/	
+geceyi	B1	/ɡedʒeji/	singular definite accusative of gece
+geciktim	B2	/ɡedʒiktim/	
+gel	A1	/ɟɛl/	second-person singular imperative of gelmek
+geldi	A1	/ɡeldi/	third-person singular indicative simple past of gelmek
+geldik	A2	/ɡeldik/	
+geldiler	B1	/ɡeldileɾ/	
+geldim	A1	/ɡeldim/	first-person singular indicative simple past of gelmek
+geldin	A2	/ɡelˈdin/	second-person singular indicative simple past of gelmek
+geldiniz	A2	/ɡeldinˈiz/	second-person plural indicative simple past of gelmek
+gelebilir	B1	/ɡelebiliɾ/	
+gelebilirsin	B2	/ɡelebiliɾsin/	
+gelecek	A1	/ɟe.le.dʒec/	third-person singular indicative future of gelmek
+gelecekler	B2	/ɡeledʒekleɾ/	third-person plural indicative future of gelmek
+geleceksin	B2	/ɡeledʒeksin/	second-person singular indicative future of gelmek
+gelecekte	B2	/ɡeledʒekte/	
+gelecektir	B2	/ɡeledʒektiɾ/	
+gelemem	B2	/ɡelemem/	
+gelen	A1	/ɡelen/	(present participle of gelmek) coming, incoming
+gelene	B1	/ɡelene/	
+geleneksel	B2	/ɡeleneksel/	traditional
+geleni	A2	/ɡeleni/	suslik, ground squirrel, spermophile, any of various large squirrels of the genus Spermophilus
+gelenin	B2	/ɡelenin/	
+gelenler	B2	/ɡelenleɾ/	
+geleyim	B2	/ɡelejim/	
+gelin	A2	[ɟeˈlin]	A woman dressed up and prepared for her own wedding or who has just married; a bride.
+gelince	B1	/ɡelindʒe/	simultaneous adverbial form of gelmek
+gelip	A2	/ɡelip/	
+gelir	A2	/ɡeliɾ/	income, revenue
+gelirdi	B2	/ɡeliɾdi/	
+gelirim	B1	/ɡeliɾim/	first-person singular simple present possessive of gelir
+gelirken	B2	/ɡeliɾken/	
+gelirler	B2	/ɡelirˈleɾ/	nominative plural of gelir
+gelirse	B1	/ɡeliɾse/	
+geliyor	A1	/ɡelijoɾ/	third-person singular present continuous of gelmek
+geliyordu	B2	/ɡelijoɾdu/	
+geliyorlar	B1	/ɡelijoɾlaɾ/	third-person plural present continuous of gelmek
+geliyorsun	B1	/ɡelijoɾsun/	second-person singular present continuous of gelmek
+geliyorum	A2	/ɡelijoɾum/	first-person singular present continuous of gelmek
+geliyoruz	B1	/ɡelijoɾuz/	first-person plural present continuous of gelmek
+gelme	B1	/ɡelme/	verbal noun of gelmek: come, coming
+gelmeden	B1	/ɡelmeden/	
+gelmedi	A2	/ɡelmedi/	
+gelmedim	B2	/ɡelmedim/	
+gelmedin	B2	/ˈɡelmedin/	second-person singular indicative negative simple past of gelmek
+gelmek	A2	/ɡelmek/	to come, move closer
+gelmelisin	B2	/ɡelmelisin/	
+gelmemi	B2	/ɡelmemi/	
+gelmen	B2	/ɡelmen/	
+gelmeni	B2	/ɡelmeni/	
+gelmesi	B2	/ɡelmesi/	
+gelmesini	B1	/ɡelmesini/	
+gelmeye	B1	/ɡelmeje/	
+gelmeyecek	B2	/ɡelmejedʒek/	
+gelmeyi	B2	/ɡelmeji/	accusative singular of gelme
+gelmez	B1	/ɡelmez/	third-person singular indicative negative aorist of gelmek
+gelmiyor	A2	/ɡelmijoɾ/	
+gelmiyorsun	B2	/ɡelmijoɾsun/	
+gelsene	B2	/ɡelsene/	
+gelsin	B1	/ɡelsin/	third-person singular imperative of gelmek
+gemi	B1	[ɟeˈmi]	ship
+gemide	B2	/ɡemide/	locative singular of gemi
+geminin	B2	/ɡeminin/	inflection of gemi: genitive singular second-person singular single-possession possessive genitive
+gemisi	B1	/ɡemisi/	third-person single-possession of gemi
+gemiye	B2	/ɡemije/	dative singular of gemi
+gemiyi	B2	/ɡemiji/	definite accusative singular of gemi
+gene	B1	/ɡene/	again
+genel	B1	/ɡenel/	general, broad, universal
+genelde	A2	/ɡenelde/	generally, in general
+genellikle	B1	/ɡenellikle/	generally, usually
+general	A2	/ɡeneɾal/	general
+genetik	B2	/ɡenetik/	
+genç	A1	/ɡentʃ/	young
+gençler	B2	/ɡentʃleɾ/	
+gençlik	B2	[ɟɛntʃ.lic]	youth
+george	A2	/ɡeoɾɡe/	
+gerek	A1	/ɟeˈɾec/	necessary, required
+gerekebilir	B2	/ɡeɾekebiliɾ/	
+gerekecek	A2	/ɡeɾekedʒek/	
+gereken	A1	/ɡeɾeken/	necessary
+gerekeni	B1	/ɡeɾekeni/	
+gerekir	A2	/ɡeɾekiɾ/	
+gerekirdi	B1	/ɡeɾekiɾdi/	
+gerekirse	A2	/ɡeɾekiɾse/	
+gerekiyor	A1	/ɡeɾekijoɾ/	
+gerekiyordu	A2	/ɡeɾekijoɾdu/	
+gerekiyorsa	B1	/ɡeɾekijoɾsa/	
+gerekli	A2	/ɡeɾekli/	necessary
+gerekmez	B1	/ɡeɾekmez/	
+gerekmiyor	B1	/ɡeɾekmijoɾ/	
+gereksiz	B2	/ɡeɾeksiz/	unnecessary
+gerekti	B2	/ɡeɾekti/	
+gergin	B1	/ɡeɾɡin/	nervous
+geri	A1	[ɟeɾi]	back
+geride	B1	/ɡeɾide/	
+gerisini	B2	/ɡeɾisini/	
+geriye	A2	/ɡeɾije/	
+gerçek	A1	/ɟeɾˈt͡ʃec/	true, real
+gerçekler	B2	/ɡeɾtʃekleɾ/	
+gerçekleri	B2	/ɡeɾtʃekleɾi/	
+gerçekte	B1	/ɡeɾtʃekte/	
+gerçekten	A1	/ɟæɾ.tʃecˈtæn/	really, for real
+gerçekçi	B2	/ɡeɾtʃektʃi/	realistic
+gerçi	B1	/ɡeɾtʃi/	although, albeit
+getir	A2	/ɡetiɾ/	
+getirdi	B1	/ɡetiɾdi/	
+getirdik	B2	/ɡetiɾdik/	
+getirdim	A2	/ɡetiɾdim/	
+getirdin	B1	/ɡetiɾdin/	
+getirebilir	B2	/ɡetiɾebiliɾ/	
+getirecek	B2	/ɡetiɾedʒek/	
+getiren	B1	/ɡetiɾen/	
+getireyim	B1	/ɡetiɾejim/	
+getirin	B1	/ɡetiɾin/	
+getirir	B1	/ɡetiɾiɾ/	
+getiririm	B2	/ɡetiɾiɾim/	
+getiriyor	B2	/ɡetiɾijoɾ/	
+getirmek	B1	/ɡetiɾmek/	to bring
+getirmeye	B2	/ɡetiɾmeje/	
+gey	B2	/ɟej/	A gay, a homosexual male.
+geyik	B2	/ɡejik/	deer
+gezegen	B2	/ɡezeɡen/	planet
+gezegeni	B2	/ɡezeɡeˈni/	inflection of gezegen: definite accusative singular third-person singular single-possession possessive
+gezegenin	B2	/ɡezeɡenin/	inflection of gezegen: genitive singular second-person singular single-possession possessive
+geç	A1	/ɟetʃ/	late, delayed
+geçecek	B1	/ɡetʃedʒek/	
+geçelim	B2	/ɡetʃelim/	
+geçen	A1	/ɡetʃen/	present participle of geçmek
+geçer	B1	/ɡetʃeɾ/	third-person singular indicative aorist of geçmek
+geçerken	B2	/ɡetʃeɾken/	
+geçerli	B1	/ɡetʃeɾli/	valid, legit
+geçici	B1	/ɟe.t͡ʃi.ˈd͡ʒi/	temporary
+geçin	B2	/ɡetʃin/	
+geçip	B1	/ɡetʃip/	
+geçirdi	B1	/ɡetʃiɾdi/	
+geçirdik	B2	/ɡetʃiɾdik/	
+geçirdim	B1	/ɡetʃiɾdim/	
+geçirdin	B2	/ɡetʃiɾdin/	
+geçiriyor	B2	/ɡetʃiɾijoɾ/	
+geçiriyorum	B2	/ɡetʃiɾijoɾum/	
+geçirmek	B1	/ɟe.t͡ʃiɾˈmec/	causative of geçmek
+geçit	B2	/ɟeˈt͡ʃit/	crossover
+geçiyor	A2	/ɡetʃijoɾ/	
+geçiyorsun	B1	/ɡetʃijoɾsun/	
+geçiyorum	B2	/ɡetʃijoɾum/	
+geçme	B2	/ɡetʃme/	This term needs a translation to English. Please help out and add a translation, then remove the text {{rfdef}}.
+geçmeden	B2	/ɡetʃmeden/	
+geçmek	B1	/ɡetʃmek/	to pass, pass through, pass over, cross
+geçti	A2	/ɡetʃti/	third-person singular indicative simple past of geçmek
+geçtik	B2	/ɡetʃtik/	
+geçtim	B2	/ɡetʃtim/	
+gibbs	B2	/ɡibbs/	
+gibi	A1	/ɡiˈbi/	something like; anything similar to something previously mentioned
+gibidir	B1	/ɡibidiɾ/	
+gibiler	B2	/ɡibileɾ/	
+gibisin	B1	/ɡibisin/	
+gibiydi	A2	/ɡibijdi/	
+gibiyim	B1	/ɡibijim/	
+gidebilir	B1	/ɡidebiliɾ/	
+gidebilirim	B2	/ɡidebiliɾim/	
+gidebiliriz	B2	/ɡidebiliɾiz/	
+gidebilirsin	B1	/ɡidebiliɾsin/	
+gidebilirsiniz	B2	/ɡidebiliɾsiniz/	
+gidecek	A2	/ɡidedʒek/	third-person singular indicative future of gitmek
+gideceksin	B1	/ɡidedʒeksin/	second-person singular indicative future of gitmek
+gidelim	A1	/ɡidelim/	
+gidemem	B2	/ɡidemem/	
+gidemezsin	B2	/ɡidemezsin/	
+giden	A2	/ɡiden/	present participle of gitmek (“going, outgoing”)
+gider	A2	[ɡiˈdæɾ̞̊]	expense
+giderdi	B2	/ɡideɾdi/	third-person singular indicative simple past of gidermek
+giderek	B2	/ɟiˈde.ɾec/	gradually, progressively, by degrees as time goes by
+giderim	B1	/ɟid̪eɾim/	first-person singular possessive of gider
+gideriz	B1	/ɡideɾiz/	first-person plural indicative aorist of gitmek
+giderken	B1	/ɡideɾken/	
+giderse	B2	/ɡideɾse/	
+gidersen	B2	/ɡideɾsen/	
+gidersin	B2	/ɡideɾsin/	second-person singular indicative aorist of gitmek
+gideyim	B1	/ɡidejim/	
+gidin	A2	/ɡidin/	second-person plural imperative of gitmek
+gidince	B2	/ɡidindʒe/	
+gidip	A1	/ɡidip/	
+gidiyor	A1	/ɡidijoɾ/	
+gidiyordu	B2	/ɡidijoɾdu/	
+gidiyordum	B2	/ɡidijoɾdum/	
+gidiyorlar	B2	/ɡidijoɾlaɾ/	
+gidiyorsun	A2	/ɡidijoɾsun/	
+gidiyorsunuz	B1	/ɡidijoɾsunuz/	
+gidiyorum	A1	/ɡidijoɾum/	
+gidiyoruz	A2	/ɡidijoɾuz/	
+gina	B2	/ɡina/	
+gir	A2	/ɟir/	second-person singular imperative of girmek
+girdi	A2	/ɡiɾdi/	input (something fed into a process)
+girdim	B1	/ɡiɾdim/	
+girdin	B2	/ɡiɾdin/	
+girebilir	B2	/ɡiɾebiliɾ/	
+girecek	B1	/ɡiɾedʒek/	
+girelim	B2	/ɡiɾelim/	
+giren	B2	/ɡiɾen/	present participle of girmek
+girer	B1	/ɡiɾeɾ/	
+girerim	B1	/ɡiɾeɾim/	
+girin	B1	/ɡiɾin/	second-person plural imperative of girmek
+girip	B1	/ɡiɾip/	
+giriyor	B1	/ɡiɾijoɾ/	
+giriyorum	B2	/ɡiɾijoɾum/	
+girme	B2	/ɡiɾme/	verbal noun of girmek
+girmek	B1	/ɡiɾmek/	to enter, to go in
+girmeye	B2	/ɡiɾmeje/	
+git	A1	/ˈɡit/	second-person singular imperative of gitmek
+gitme	A2	/ɡitˈme/	go, going
+gitmeden	B1	/ɡitmeden/	
+gitmedi	B1	/ɡitmedi/	third-person singular indicative negative simple past of gitmek
+gitmedim	B2	/ɡitmedim/	first-person singular indicative negative simple past of gitmek
+gitmek	A1	/ɟitˈmek/	to go
+gitmelisin	B1	/ɡitmelisin/	
+gitmeliyim	A2	/ɡitmelijim/	
+gitmeliyiz	B1	/ɡitmelijiz/	
+gitmem	A2	/ɡitmem/	first-person singular indicative negative aorist of gitmek
+gitmeme	B2	/ɡitmeme/	
+gitmemi	B2	/ɡitmemi/	
+gitmemiz	B1	/ɡitmemiz/	
+gitmen	B1	/ɡitmen/	
+gitmene	B2	/ɡitmene/	
+gitmeni	B2	/ɡitmeni/	
+gitmesi	B2	/ɡitmesi/	
+gitmesine	B1	/ɡitmesine/	
+gitmesini	B2	/ɡitmesini/	
+gitmeye	B1	/ɡitmeje/	
+gitmeyecek	B2	/ɡitmejedʒek/	third-person singular indicative negative future of gitmek
+gitmeyi	B1	/ɡitmeji/	accusative singular of gitme
+gitmez	B2	/ɡitmez/	third-person singular indicative negative aorist of gitmek
+gitmiyor	B1	/ɡitmijoɾ/	
+gitmiyorsun	B2	/ɡitmijoɾsun/	
+gitmiyorum	B1	/ɡitmijoɾum/	
+gitmiyoruz	B2	/ɡitmijoɾuz/	
+gitsek	B2	/ɡitsek/	
+gitsem	B2	/ɡitsem/	first-person singular conditional of gitmek
+gitsen	B2	/ɡitsen/	
+gitsin	A2	/ɡitsin/	third-person singular imperative of gitmek
+gitti	A1	/ɡitti/	third-person singular indicative simple past of gitmek
+gittik	B2	/ɡittik/	first-person plural indicative simple past of gitmek
+gittikten	B2	/ɡittikten/	
+gittikçe	B1	/ɟitˈtic.t͡ʃe/	gradually, progressively, by degrees as time goes by
+gittiler	B1	/ɡittileɾ/	third-person plural indicative simple past of gitmek
+gittim	A2	/ɡittim/	first-person singular indicative simple past of gitmek
+gittin	B1	/ɡitˈtin/	second-person singular indicative simple past of gitmek
+giy	B2	/ɡij/	
+giyin	B2	/ɡijin/	
+gizemli	B1	/ɡizemli/	mysterious
+gizli	A2	/ɟiz.li/	secret
+gizlice	B1	/ɟizˈli.d͡ʒe/	pretty secret, fairly secret
+gloria	B2	/ɡloɾia/	
+go	B2	/ɡo/	
+golf	B1	/ɡolf/	
+gordon	B2	/ɡoɾdon/	
+grace	B1	/ɡɾadʒe/	
+graham	B2	/ɡɾaham/	
+grant	B2	/ɡɾant/	
+green	B2	/ɡɾeen/	
+greg	B1	/ɡɾeɡ/	
+gri	B2	/ɡ(ɯ)ɾi(ː)/	grey
+grubu	B1	/ɡɾubu/	accusative singular of grup
+grubun	B2	/ɡɾubun/	genitive singular of grup
+grup	A2	/ɡ(u)ɾup/	group
+gurur	A2	/ɡuɾuɾ/	pride; vanity
+gus	B2	/ɡus/	
+gökyüzü	B2	/ɡøkjyzy/	sky (atmosphere above a point), firmament
+göl	B2	/ɡøl/	lake, a large, landlocked stretch of water or similar liquid
+gölge	B2	/ɡølɡe/	shadow, shade
+gönder	B1	/ɡøndeɾ/	goad, prod
+gönderdi	B1	/ɡøndeɾdi/	
+gönderdim	B2	/ɡøndeɾdim/	
+gönderin	B2	/ɡøndeɾin/	
+göndermek	B2	/ɡøndeɾmek/	to send, send off, dispatch
+gönüllü	B1	[ɟø.nylˈly]	volunteer
+gör	B1	/ɡøɾ/	second-person singular imperative of görmek
+gördü	B1	/ɡøɾdy/	third-person singular indicative simple past of görmek
+gördük	B1	/ɡøɾdyk/	first-person plural indicative simple past of görmek
+gördüm	A1	/ɡøɾdym/	first-person singular indicative simple past of görmek
+gördün	A1	/ɡøɾdyn/	second-person singular indicative simple past of görmek
+gördünüz	A2	/ɡøɾdynyz/	second-person plural indicative simple past of görmek
+göre	A1	/ɡøɾe/	third-person singular optative of görmek
+görebilir	B1	/ɡøɾebiliɾ/	
+görebilirsin	B2	/ɡøɾebiliɾsin/	
+görebiliyor	B2	/ɡøɾebilijoɾ/	
+görebiliyorum	B1	/ɡøɾebilijoɾum/	
+görecek	B2	/ɡøɾedʒek/	third-person singular indicative future of görmek
+göreceksin	B1	/ɡøɾedʒeksin/	second-person singular indicative future of görmek
+göreceksiniz	B2	/ɡøɾedʒeksiniz/	second-person plural indicative future of görmek
+görelim	B1	/ɡøɾelim/	
+göremedim	B2	/ɡøɾemedim/	
+göremiyorum	B1	/ɡøɾemijoɾum/	
+gören	B1	/ɡøɾen/	present participle of görmek
+görev	A2	/ɡøɾev/	task, duty (that which one is morally or legally obligated to do)
+göreve	B2	/ɡøɾeve/	
+görevi	B1	/ɡøɾevi/	
+görevim	B2	/ɡøɾevim/	
+görevin	B2	/ɡøɾevin/	
+görevini	B2	/ɡøɾevini/	
+görevli	B2	/ɡøɾevli/	attendant, employee, incumbent
+görevlisi	B2	/ɡøɾevlisi/	
+göreyim	B2	/ɡøɾejim/	
+görgü	B2	/ɡøɾɡy/	good manners
+görme	B2	/ɡøɾme/	verbal noun of görmek
+görmeden	B2	/ɡøɾmeden/	
+görmedi	B2	/ɡøɾmedi/	
+görmedim	A2	/ɡøɾmedim/	
+görmedin	B1	/ɡøɾmedin/	
+görmek	A1	/ɡøɾmek/	to see, watch
+görmem	B2	/ɡøɾmem/	
+görmeye	A2	/ɡøɾmeje/	
+görmeyi	B1	/ɡøɾmeji/	
+görmezden	B1	/ɡøɾmezden/	
+görmüyor	B1	/ɡøɾmyjoɾ/	
+görmüyorum	B1	/ɡøɾmyjoɾum/	
+görün	B2	/ɡøɾyn/	second-person plural imperative of görmek
+görünce	B1	/ɡøɾyndʒe/	
+göründü	B2	/ɡøɾyndy/	
+görünen	B1	/ɡøɾynen/	
+görünmek	B2	/ɡøɾynmek/	to seem, to appear
+görünmez	B2	/ɡøɾynmez/	invisible
+görünmüyor	B1	/ɡøɾynmyjoɾ/	
+görünmüyorsun	B2	/ɡøɾynmyjoɾsun/	
+görüntü	B1	/ɟœ.ɾynˈty/	View, sight, scenery.
+görünür	B2	/ɡøɾynyɾ/	
+görünüyor	A1	/ɡøɾynyjoɾ/	
+görünüyordu	B1	/ɡøɾynyjoɾdu/	
+görünüyorlar	B2	/ɡøɾynyjoɾlaɾ/	
+görünüyorsun	A2	/ɡøɾynyjoɾsun/	
+görünüyorsunuz	B2	/ɡøɾynyjoɾsunuz/	
+görünüyorum	B2	/ɡøɾynyjoɾum/	
+görüp	B2	/ɡøɾyp/	
+görür	B1	/ɡøɾyɾ/	third-person singular indicative aorist of görmek
+görürsün	B2	/ɡøɾyɾsyn/	second-person singular indicative aorist of görmek
+görüyor	A2	/ɡøɾyjoɾ/	
+görüyorsun	B1	/ɡøɾyjoɾsun/	
+görüyorsunuz	B2	/ɡøɾyjoɾsunuz/	
+görüyorum	A2	/ɡøɾyjoɾum/	
+görüyoruz	B2	/ɡøɾyjoɾuz/	
+göster	A2	/ɡøsteɾ/	second-person singular imperative of göstermek
+gösterdi	B1	/ɡøsteɾdi/	third-person singular indicative simple past of göstermek
+gösterecek	B2	/ɡøsteɾedʒek/	
+gösteren	B2	/ɡøsteɾen/	
+göstereyim	B1	/ɡøsteɾejim/	
+gösteri	B1	/ɡøsteɾi/	show
+gösterin	B2	/ɡøsteɾin/	
+gösterir	B1	/ɡøsteɾiɾ/	
+gösterisi	B2	/ɡøsteɾisi/	
+gösteriyor	A2	/ɡøsteɾijoɾ/	
+göstermek	B1	/ɟøs.tɛɾˈ.mek/	to show, to display
+göstermeye	B2	/ɡøsteɾmeje/	
+göt	B2	/ɡøt/	arse, ass (buttocks)
+götür	A2	/ɡøtyɾ/	
+götürdü	B1	/ɡøtyɾdy/	
+götürecek	B2	/ɡøtyɾedʒek/	
+götürelim	B2	/ɡøtyɾelim/	
+götüreyim	B2	/ɡøtyɾejim/	
+götürmek	B1	/ɡøtyɾmek/	to carry, convey, transport, accompany
+götürün	B1	/ɡøtyɾyn/	
+götürüp	B2	/ɡøtyɾyp/	
+götürür	B2	/ɡøtyɾyɾ/	
+götürürüm	B2	/ɡøtyɾyɾym/	
+götürüyor	B2	/ɡøtyɾyjoɾ/	
+götürüyorum	B2	/ɡøtyɾyjoɾum/	
+göz	A1	/ɡøz/	eye
+gözden	B1	/ɟœzden/	singular ablative of göz
+göze	B1	/ɡøze/	dative singular of göz
+gözle	B2	/ˈɟœz.le/<qq:noun>	with the eye, using the eye
+gözler	B2	/ɡøzleɾ/	nominative plural of göz
+gözleri	B1	/ɡøzleɾi/	definite accusative plural of göz
+gözlerim	B2	/ɡøzleɾim/	
+gözlerimi	B2	/ɡøzleɾimi/	
+gözlerin	B2	/ɡøzleɾin/	definite genitive plural of göz
+gözlerine	B2	/ɡøzleɾine/	
+gözlerini	A2	/ɡøzleɾini/	
+gözlerinin	B2	/ɡøzleɾinin/	
+gözlü	B2	/ɡøzly/	eyed
+gözü	B1	/ɡøzy/	accusative singular of göz
+gözüküyor	B1	/ɡøzykyjoɾ/	
+gözüm	B2	/ɡøzym/	first-person singular possessive of göz
+gözümün	B2	/ɡøzymyn/	
+gözün	B2	/ɡøzyn/	singular definite genitive of göz
+gözünde	B2	/ɡøzynde/	
+gözüne	B2	/ɡøzyne/	second-person singular simple present possessive dative of göz
+gözünü	B1	/ɡøzyny/	
+güce	B2	/ɡydʒe/	
+gücü	A2	/ɡydʒy/	accusative singular of güç
+gücüm	B2	/ɡydʒym/	first-person singular possessive of güç
+gücün	B2	/ɡydʒyn/	genitive singular of güç
+gücüne	B2	/ɡydʒyne/	second-person singular simple present possessive dative of güç
+gücünü	B1	/ɡydʒyny/	
+gül	B2	/ɡyl/	rose
+güle	A2	/ɡyle/	
+gülümse	B2	/ɡylymse/	
+gülünç	B2	[ɡylynt͡ʃ]	laughable
+gün	A1	/ɡyn/	day (Can we add an example for this sense?)
+günah	B1	/ɡynah/	sin
+günde	A2	/ɡynde/	locative singular of gün
+günden	B1	/ɡynden/	ablative singular of gün
+gündü	B2	/ɡyndy/	
+gündür	B1	/ɡyndyɾ/	
+gündüz	B1	/ɡyndyz/	daytime
+güne	B1	/ɡyne/	dative singular of gün
+güney	B1	/ɡynej/	south
+güneye	B2	/ɡyneje/	
+günler	A2	[ɟynˈlæɾ̝̊]	nominative plural of gün
+günlerde	B1	/ɡynleɾde/	
+günleri	B1	/ɡynleɾi/	definite accusative plural of gün
+günlük	B1	/ɟynˈlyc/	daily
+günü	A1	[ɟynʏ]	definite accusative singular of gün
+günüm	B2	/ɡynym/	
+günümüz	B2	/ɡynymyz/	
+günün	A2	/ɡynyn/	genitive singular of gün
+gününde	B2	/ɡynynde/	
+gününü	B1	/ɡynyny/	
+gürültü	B2	/ɟy.ɾylˈty/	noise
+güven	A2	[ɟyˈvæn]	trust, confidence
+güvende	A2	/ɡyvende/	
+güvenilir	B2	/ɡyveniliɾ/	reliable, trustworthy
+güveniyor	B2	/ɡyvenijoɾ/	
+güveniyorum	B2	/ɡyvenijoɾum/	
+güvenli	A2	/ɡyvenli/	safe, secure
+güvenlik	A2	/ɡyvenlik/	security, safety
+güvenmiyorum	B2	/ɡyvenmijoɾum/	
+güzel	A1	/ɡyzel/	beautiful
+güzelce	B2	/ɟy.zɛl.dʒe/	nicely
+güzeldi	A2	/ɡyzeldi/	
+güzeldir	B2	/ɡyzeldiɾ/	
+güzelim	B2	/ɡyzelim/	first-person singular possessive of güzel
+güzeller	B2	/ɡyzelleɾ/	nominative plural of güzel
+güzellik	B2	[ɟyzelːic]	beauty, beautifulness, fairness
+güzelsin	B1	/ɡyzelsin/	
+güç	A2	/ɡytʃ/	hard, difficult
+güçleri	B2	/ɡytʃleɾi/	definite accusative plural of güç
+güçlü	A2	/ɟytʃ.ly/	powerful, strong
+ha	A1	/ha/	yes; yeah
+haber	A1	/habeɾ/	news
+haberdar	B2	/ha.bɛɾ.daɾ/	cognizant, aware
+haberi	B1	/habeɾi/	definite accusative singular of haber
+haberim	B1	/habeɾim/	
+haberin	B1	/habeɾin/	
+haberler	B1	/habeɾleɾ/	
+haberleri	B1	/habeɾleɾi/	
+haberlerim	B2	/habeɾleɾim/	
+hadi	A1	/ˈha.di/	alternative form of hayde
+hafif	B1	/haˈfif/	Having little weight; light, not heavy.
+hafta	A1	/hafta/	week
+haftada	B1	/haftada/	
+haftaya	B1	/haf.taˈja/	next week
+hah	B2	/hah/	aha
+hain	B2	[haːin]	perfidious
+hak	A2	/hak/	justice, fairness
+hakaret	B2	/hɑkɑːˈɾet/	insult
+hakim	B1	/ha.cim/	wise
+hal	B2	/hal/	covered market
+hala	A1	/hɑˈɫɑ/	paternal aunt (father’s sister)
+halde	A1	/halde/	locative singular of hal
+hale	A2	/hale/	halo (atmospheric phenomenon)
+halen	B2	/halen/	
+haley	B2	/halej/	
+hali	B2	/hali/	
+halinde	B1	/halinde/	
+haline	A2	/haline/	second-person singular (“your”) possessive form of hal in the dative case.
+halini	B2	/halini/	
+halk	B1	/halk/	people
+halka	B2	/halka/	circle
+hallederim	B1	/halledeɾim/	
+hallederiz	B2	/halledeɾiz/	
+hallet	B2	/hallet/	
+hallettim	B2	/hallettim/	
+halt	B1	/halt/	
+hamile	A2	/haːmi.le/	pregnant (carrying developing offspring within the body)
+hamle	B2	/hamle/	attack, assault
+han	B1	/han/	khan
+hangi	A1	/haɲ.ɟi/	which
+hangisi	B1	/hanɡisi/	which one
+hangisini	B2	/hanɡisini/	
+hani	A2	/ha.ni/	where
+hank	B1	/hank/	
+hanna	B2	/hanna/	
+hannah	B2	/hannah/	
+hap	B2	/hap/	pill
+hapis	B2	/haˈpis/	prison, jail
+hapishane	B2	/hapishane/	prison
+hapishanede	B2	/hapishanede/	
+hapiste	B1	/hapiste/	
+hapisten	B2	/hapisten/	
+hapse	A2	/hapse/	
+hareket	A2	/haɾeket/	action
+harekete	B1	/haɾekete/	
+hareketi	B2	/haɾeketi/	accusative singular of hareket
+haricinde	B2	/haɾidʒinde/	
+harika	A1	/haː.ɾiˈka/	great, marvellous, fantastic, wonderful
+harita	B2	/hɑ.ɾi.tɑ/	map (visual representation of an area)
+hariç	B1	/haːɾitʃ/	exterior, outside
+harold	B2	/haɾold/	
+harper	B2	/haɾpeɾ/	
+harris	B2	/haɾɾis/	
+harry	A2	/haɾɾj/	
+harvey	B2	/haɾvej/	
+hasar	B1	/hasaɾ/	damage, detriment, harm, loss, mischief, prejudice
+hassas	B1	/hassas/	sensitive
+hassiktir	B2	/hassiktiɾ/	
+hasta	A2	/hasta/	ill, sick
+hastane	B1	/hastane/	hospital
+hastanede	B1	/hastanede/	
+hastaneden	B2	/hastaneden/	
+hastanesi	B2	/hastanesi/	third-person singular possessive of hastane
+hastaneye	B1	/hastaneje/	
+hat	B2	/hat/	line
+hata	A2	/ha.taː/	error, fault, mistake
+hatam	B1	/hatam/	first-person singular possessive of hata
+hatan	B2	/hatan/	
+hatta	A2	/hatˈta/	locative singular of hat
+hatun	B2	/hɑːˈtun/	an attractive young woman
+hava	A2	/hɑˈvɑ/	weather
+havada	B1	/havada/	locative singular of hava
+havaya	B1	/havaja/	dative singular of hava
+havlu	B2	/hɑvɫu/	towel
+havuz	B2	[hɑβuz]	pool, swimming pool
+hay	B1	/haj/	
+hayal	A1	/haˈjal/	dream, wish
+hayalet	B1	/hajalet/	ghost
+hayali	B2	/hɑ.jɑːli/	singular definite accusative of hayal
+hayalini	B2	/hajalini/	
+hayat	A2	/hajat/	life
+hayata	B1	/hajata/	
+hayati	B2	/hajati/	vital
+hayatta	A1	/hajatta/	
+haydi	A1	/ˈhaj.di/	alternative form of hayde
+hayir	B1	/hajiɾ/	
+hayli	B2	/haj.li/	much
+hayran	B2	/hajɾan/	admirer, enthusiast
+hayret	B2	/hajɾet/	used to express astonishment, surprise, bewilderment etc.
+hayvan	A2	/hajvan/	animal
+hayvanat	B2	/hajvanat/	Turkish plural of hayvan
+hayvanlar	B1	/hajvanlaɾ/	nominative plural of hayvan
+hazine	B2	/ha.ziː.ne/	treasure
+haziran	B2	/hɑzi(ː)ˈrɑn/	June
+he	B1	/he/	The name of the Latin script letter H/h.
+heather	B2	/heatheɾ/	
+hector	B2	/hedʒtoɾ/	
+hedef	B1	[he.ˈdef]	target
+hedefi	B2	/hedefi/	inflection of hedef: definite accusative singular third-person singular single-possession possessive
+hediye	A2	/hedije/	gift, present
+hediyesi	B2	/hedijesi/	
+hee	B2	/hee/	
+hele	B1	[heˈle]	especially
+helen	B1	/helen/	
+helikopter	B2	/he.li.kɔp.tɛɾ/	helicopter
+hem	A1	/hæm/	and also
+hemen	A1	/heˈmɛn/	immediately, without delay
+henry	A2	/henɾj/	
+henüz	A1	/henyz/	just, just now
+hep	A1	/hep/	altogether
+hepimiz	A2	/hepimiz/	first-person plural single-possession of hep; all of us
+hepimizi	B1	/hepimizi/	
+hepimizin	B1	/hepimizin/	
+hepiniz	A2	/hepiniz/	
+hepinize	B2	/hepinize/	
+hepinizi	B2	/hepinizi/	
+hepinizin	B2	/hepinizin/	
+hepsi	A1	/hepsi/	all, all of it, the whole.
+hepsinden	B2	/hepsinden/	
+hepsine	B2	/hepsine/	
+hepsini	A2	/hepsini/	
+hepsinin	B1	/hepsinin/	
+her	A1	/heɾ/	every
+hergün	B2	/heɾɡyn/	
+herhalde	A2	/heɾhalde/	
+herhangi	A1	/heɾhanɡi/	whichever, whatever
+herhâlde	B2	/ˈheɾ.hal.de/	presumably, supposedly, likely, possibly, probably
+herif	A2	/heɾif/	comrade, colleague
+herifi	B2	/heɾifi/	
+herifin	B2	/heɾifin/	
+herifler	B2	/heɾifleɾ/	
+herkes	A1	/hæɾˈcez/	everybody
+herkese	A2	/heɾkese/	
+herkesi	A2	/heɾkesi/	
+herkesin	A2	/heɾkesin/	
+herkesle	B2	/heɾkesle/	
+herkesten	B1	/heɾkesten/	
+herneyse	B2	/heɾnejse/	
+hesaba	B2	/hesaba/	dative singular of hesap
+hesap	B1	/heˈsap/	calculation
+hey	A1	/hej/	
+heyecan	B1	/hejedʒan/	excitement, thrill
+hikaye	A2	/hikaje/	alternative spelling of hikâye
+hikayesi	B2	/hikajesi/	
+hikayeyi	B2	/hikajeji/	singular definite accusative of hikaye
+hikâye	B1	/hi.cɑːje/	story
+hile	B2	/hile/	deceit, ruse, trick
+hill	B2	/hill/	
+hindistan	B1	/hindistan/	
+his	B1	/his/	feeling, sensation, emotion
+hisse	B2	/hisˈse/	A share, portion that is allotted to someone.
+hissedebiliyorum	B2	/hissedebilijoɾum/	
+hissediyor	B1	/hissedijoɾ/	
+hissediyorsun	B1	/hissedijoɾsun/	
+hissediyorum	A2	/hissedijoɾum/	
+hissetmek	B2	/hissetmek/	to feel
+hissetmiyorum	B1	/hissetmijoɾum/	
+hissettim	B1	/hissettim/	
+hissettiriyor	B2	/hissettiɾijoɾ/	
+hissi	B2	/hissi/	inflection of his: definite accusative singular third-person singular single-possession possessive
+hitap	B2	/hi.tɑp/	address; speech
+hitler	B1	/hitleɾ/	plural of hit
+hizmet	B1	/hizˈmet/	employment
+hizmetçi	B2	/hizmettʃi/	servant, one who is hired to perform regular household or other duties
+hiç	A1	/ˈhit͡ʃ/	Used to emphasize the verb in negative sentences; not at all, not in the least, no, any.
+hiçbir	A1	/hitʃ.biɾ/	no, none
+hiçbiri	B1	/hitʃbiɾi/	
+hiçbirini	B2	/hitʃbiɾini/	
+hmm	B1	/hmm/	
+ho	B2	/ho/	
+hocam	B2	/hodʒam/	the first-person singular possessive of hoca
+holly	B2	/hollj/	
+hollywood	B2	/holljwood/	
+holmes	B2	/holmes/	
+homer	B2	/homeɾ/	
+hong	B2	/honɡ/	
+hop	B2	/hop/	
+house	B2	/house/	
+howard	B1	/howaɾd/	
+huh	B2	/huh/	
+hukuk	B2	/hu.kuk/	law
+huzur	B1	/huzuɾ/	peace (state of mind)
+hâlde	B1	/hâlde/	locative singular of hâl
+hâle	B2	/hâle/	dative singular of hâl
+hâlâ	A1	[ˈhaːlaː]	still, yet
+hücre	B2	/hydʒ.ɾe/	cell
+hüküm	B2	/hykym/	rule (the act of ruling; administration of law; government; empire; authority; control)
+hükümet	B1	/hykymet/	misspelling of hükûmet
+hükümeti	B2	/hykymeti/	
+iade	B2	/iˈaːde/	refund (amount of money returned)
+ian	B2	/ian/	
+ibaret	B2	/ibaɾet/	consisting of .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with ablative]
+ibne	B2	/ibne/	faggot (homosexual)
+icat	B2	/idʒat/	invention
+icin	B2	/idʒin/	
+idam	B2	/idam/	execution (the act of killing as punishment)
+idare	B1	/iˈdaː.ɾe/	administration, management
+iddia	B1	/id.di.aː/	assertation, statement (declaration or remark)
+idi	B1	/idi/	third-person singular indicative simple past of imek
+ifade	A2	/ifade/	expression
+ihanet	B1	/ihanet/	betrayal
+ihbar	B2	/ihbaɾ/	tip-off, a report of suspicious behaviour, especially to an authority
+ihlal	B2	/ihlal/	violation, transgression
+ihtimal	B2	/ih.tiˈmal/	possibility, probability
+ihtimali	B2	/ihtimali/	
+ihtimalle	B1	/ihtimalle/	
+ihtiyar	B2	/ihtijaɾ/	old (person)
+ihtiyaç	B1	/ihtijatʃ/	need
+iki	A1	/iki/	two
+ikimiz	A2	/ikimiz/	
+ikimizin	B2	/ikimizin/	
+ikinci	A2	/ikindʒi/	second
+ikiniz	A2	/ikiniz/	
+ikinizin	B2	/ikinizin/	
+ikisi	B1	/ikisi/	the two of them
+ikisini	B2	/ikisini/	
+ikisinin	B2	/ikisinin/	
+ikiye	B2	/ikije/	
+ikna	A2	/ikna/	persuasion
+ikram	B2	/ikɾam/	a treat, a gift
+ilan	B1	/iːlan/	announcement, notice
+ilaç	B1	/ilatʃ/	medicine
+ile	A1	/iˈle/	and (joining two noun phrases)
+ileri	B1	/ileɾi/	forward (at the front)
+ileride	B2	/ileɾide/	later on
+ilerleme	B2	/ileɾleme/	verbal noun of ilerlemek
+ilerliyor	B2	/ileɾlijoɾ/	
+ilgi	B1	/ilɡi/	relation, connection
+ilgilendirmez	B1	/ilɡilendiɾmez/	
+ilgilenirim	B2	/ilɡileniɾim/	
+ilgileniyor	B2	/ilɡilenijoɾ/	
+ilgili	A1	/ilɡili/	related (standing in relation or connection)
+ilginç	A2	/ilɡintʃ/	interesting
+ilgisi	A2	/ilɡisi/	
+ilham	B2	/il.hɑm/	inspiration
+ilk	A1	/ilc/	first
+im	B1	/im/	
+ima	B2	/ima/	hint
+imha	B2	/imha/	destruction, annihilation
+imza	B2	/imˈzaː/	signature (person’s autograph name)
+in	A1	/in/	lair, den, burrow
+inan	B1	/inan/	second-person singular imperative of inanmak
+inanabiliyor	B2	/inanabilijoɾ/	
+inanmak	B1	/inanmak/	to believe, have faith (someone's abilities, chances etc.; someone's existence; the power, value etc. of something; the existence of something)
+ince	B1	/inˈd͡ʒe/	Having little thickness; thin, narrow.
+incitmek	B2	/indʒitmek/	causative of incimek: to hurt
+indir	B1	/indiɾ/	
+inek	B2	[iˈne̞c]	cow
+inkar	B2	/inkaɾ/	
+insan	A1	/insan/	human
+insana	B2	/insana/	dative singular of insan
+insanlar	A1	/insanlaɾ/	nominative plural of insan
+insanlara	A2	/insanlaɾa/	
+insanlardan	B2	/insanlaɾdan/	
+insanlarla	B1	/insanlaɾla/	
+internet	B2	/intæɾˈnet/	internet
+intihar	B1	/in.ti.haɾ/	suicide (intentional killing of oneself)
+intikam	B1	/in.ti.kam/	vengeance, revenge, retaliation
+ip	B2	/ip/	string, (a long, thin and flexible structure made from threads twisted together)
+iptal	A2	/ip.tal/	cancellation
+ipucu	B1	/iˈpu.d͡ʒu/	clue
+irak	B2	/iɾak/	
+iri	B2	/iɾi/	large
+is	B2	/ˈis/	soot, lampblack, particles of amorphous carbon and tar produced by the incomplete combustion of coal
+isabet	B2	/i.saːˈbet/	Hitting or reaching the target.
+ise	A1	/ise/	if
+isim	A2	/i.sim/	name
+isimleri	B2	/isimleɾi/	
+isimli	B2	/isimli/	named
+ismi	B1	/ismi/	accusative singular of isim
+ismini	B1	/ismini/	
+iste	B2	/iste/	locative singular of is
+istedi	A2	/istedi/	third-person singular indicative simple past of istemek
+istedik	B2	/istedik/	first-person plural indicative simple past of istemek
+istedikleri	B2	/istedikleɾi/	
+istediklerini	B2	/istedikleɾini/	
+istediler	B2	/istedileɾ/	third-person plural indicative simple past of istemek
+istedim	A1	/istedim/	first-person singular indicative simple past of istemek
+istedin	B1	/istedin/	second-person singular indicative simple past of istemek
+istediniz	B2	/istediniz/	second-person plural indicative simple past of istemek
+istemedi	B1	/istemedi/	third-person singular indicative negative simple past of istemek
+istemedim	A2	/istemedim/	first-person singular indicative negative simple past of istemek
+istemek	B2	/istemek/	to want, desire, wish
+istemem	A2	/istemem/	first-person singular indicative negative aorist of istemek
+istemeyiz	B2	/istemejiz/	first-person plural indicative negative aorist of istemek
+istemez	B1	/istemez/	third-person singular indicative negative aorist of istemek
+istemezdim	B2	/istemezdim/	
+istemezsin	B1	/istemezsin/	second-person singular indicative negative aorist of istemek
+istemiyor	A2	/istemijoɾ/	third-person negative present imperfect of istemek
+istemiyorsan	B2	/istemijoɾsan/	
+istemiyorsun	B1	/istemijoɾsun/	
+istemiyorum	A1	/istemijoɾum/	
+istemiyoruz	B2	/istemijoɾuz/	
+ister	A1	/isteɾ/	third-person singular indicative aorist of istemek
+isterdi	B2	/isteɾdi/	
+isterdim	A2	/isteɾdim/	
+isterim	A2	/isteɾim/	first-person singular indicative aorist of istemek
+isteriz	B2	/isteɾiz/	first-person plural indicative aorist of istemek
+isterse	B2	/isteɾse/	
+istersem	B2	/isteɾsem/	
+istersen	A2	/isteɾsen/	
+isterseniz	B1	/isteɾseniz/	
+istersin	A2	/isteɾsin/	second-person singular indicative aorist of istemek
+istersiniz	B2	/isteɾsiniz/	second-person plural indicative aorist of istemek
+isteyecek	B2	/istejedʒek/	third-person singular indicative future of istemek
+isteyen	A2	/istejen/	
+istifa	B2	/istifa/	resignation
+istihbarat	B2	/istihbaɾat/	news, information, intelligence
+istiyor	A1	/istijoɾ/	
+istiyordu	B1	/istijoɾdu/	
+istiyordum	B1	/istijoɾdum/	
+istiyordun	B2	/istijoɾdun/	
+istiyorlar	A2	/istijoɾlaɾ/	
+istiyorsa	B2	/istijoɾsa/	
+istiyorsan	A2	/istijoɾsan/	
+istiyorsun	A1	/istijoɾsun/	
+istiyorsunuz	A2	/istijoɾsunuz/	
+istiyorum	A1	/istijoɾum/	first-person singular indicative present continuous of istemek
+istiyoruz	A2	/istijoɾuz/	
+it	B1	/it/	dog
+itaat	B2	/i.ta.atʲ/	obedience (quality of being obedient)
+itibaren	B1	/iːti.baːɾɛn/	starting from, as from
+itiraf	A2	/itiɾaf/	confession
+iyi	A1	/iji/	good
+iyice	B1	/ijidʒe/	pretty good, fairly good, or close to good
+iyidir	A2	/ijidiɾ/	
+iyilik	A2	/ijiˈlic/	favor, favour
+iyisi	A2	/ijisi/	
+iyisin	B1	/ijisin/	
+iyisini	B1	/ijisini/	
+iyiydi	B1	/ijijdi/	
+iyiye	B2	/ijije/	accusative singular of iyi
+iyiyim	A2	/ijijim/	
+iyiyiz	B2	/ijijiz/	
+iz	B1	[iz]	footprint
+izi	B1	/izi/	inflection of iz: definite accusative singular third-person singular possessive
+izin	A1	[iˈzin]	permission
+izini	B1	/izini/	
+izle	B1	/izle/	second-person singular imperative of izlemek
+izledim	B2	/izledim/	
+izlemek	B1	/izlemec/	to follow
+izlemeye	B2	/izlemeje/	
+izler	B2	/izleɾ/	
+izleri	B1	/izleɾi/	
+izlerini	B2	/izleɾini/	
+izleyin	B2	/izlejin/	
+izliyor	B2	/izlijoɾ/	
+izni	B1	/izni/	accusative singular of izin
+iç	A2	/itʃ/	inside, interior part of something
+içecek	B2	[it͡ʃɛˈdʒɛc]	beverage
+içelim	B1	/itʃelim/	
+içer	B2	/iˈt͡ʃer/	third-person singular indicative aorist of içmek
+içerde	B2	/itʃeɾde/	
+içeri	A1	/itʃeɾi/	inside, interior
+içeride	B1	/itʃeɾide/	
+içerisinde	B1	/itʃeɾisinde/	
+içeriye	B2	/itʃeɾije/	
+içi	B1	/it͡ʃi/	accusative singular of iç
+içimde	B2	/itʃimde/	
+için	A1	/itʃin/	genitive singular of iç
+içinde	A1	/itʃinde/	
+içindeki	B1	/itʃindeki/	
+içinden	B1	/itʃinden/	
+içindi	B1	/itʃindi/	
+içindir	B1	/itʃindiɾ/	
+içine	A2	/itʃine/	in
+içini	B2	/itʃini/	
+içip	B2	/itʃip/	
+içiyor	B2	/itʃijoɾ/	
+içki	A2	/itʃki/	alcoholic beverage, drink
+içmek	B1	/it͡ʃˈmɛc/	to drink, to swallow a liquid
+içmeye	B2	/itʃmeje/	
+içten	B2	/it͡ʃˈten/	sincere, cordial, genuine, from the heart
+içtim	B2	/itʃtim/	
+jack	A1	/ʒadʒk/	
+jackie	B1	/ʒadʒkie/	
+jackson	B1	/ʒadʒkson/	
+jacob	B2	/ʒadʒob/	
+jake	B1	/ʒake/	
+james	A2	/ʒames/	
+jamie	B2	/ʒamie/	
+jane	A2	/ʒane/	
+janet	B2	/ʒanet/	
+japon	B1	/ʒapon/	
+japonya	B2	/ʒaponja/	
+jason	B1	/ʒason/	
+jay	B2	/ʒaj/	
+jean	B2	/ʒean/	
+jeff	B1	/ʒeff/	
+jen	B2	/ʒen/	
+jenna	B2	/ʒenna/	
+jennifer	B2	/ʒennifeɾ/	
+jenny	B1	/ʒennj/	
+jeremy	B2	/ʒeɾemj/	
+jerry	B1	/ʒeɾɾj/	
+jersey	B2	/ʒeɾsej/	
+jess	B2	/ʒess/	
+jesse	B1	/ʒesse/	
+jessica	B2	/ʒessidʒa/	
+ji	B2	/ʒi/	
+jill	B2	/ʒill/	
+jim	A2	/ʒim/	
+jimmy	A2	/ʒimmj/	
+jin	B2	/ʒin/	
+jo	B2	/ʒo/	
+joan	B2	/ʒoan/	
+joe	A2	/ʒoe/	
+joel	B2	/ʒoel/	
+joey	B1	/ʒoej/	
+john	A1	/ʒohn/	
+johnny	A2	/ʒohnnj/	
+johnson	B2	/ʒohnson/	
+jonathan	B2	/ʒonathan/	
+jones	B1	/ʒones/	
+jordan	B2	/ʒoɾdan/	
+joseph	B2	/ʒoseph/	
+josh	B1	/ʒosh/	
+juan	B2	/ʒuan/	
+judy	B2	/ʒudj/	
+jules	B2	/ʒules/	
+julia	B1	/ʒulia/	
+julian	B2	/ʒulian/	
+julie	B1	/ʒulie/	
+juliet	B2	/ʒuliet/	
+jung	B2	/ʒunɡ/	
+justin	B1	/ʒustin/	
+jüri	B2	/ʒy.ɾi/	jury
+kaba	B1	/kaba/	rude; coarse, unrefined; vulgar
+kabul	A1	/kɑˈbul/	acceptation
+kabus	B2	/kabus/	
+kadar	A1	/kɑˈdɑɾ/	
+kadeh	B1	/kaˈdeh/	glass, goblet
+kader	B2	/kaˈder/	destiny, fate
+kafa	A2	/kɑfɑ/	head
+kafam	B1	/kafam/	
+kafama	B2	/kafama/	
+kafamda	B2	/kafamda/	
+kafan	B2	/kafan/	
+kafana	B1	/kafana/	
+kahraman	B1	/kɑh.ɾɑ.mɑn/	hero
+kahretsin	A1	/kahɾetsin/	
+kahve	A2	[ɡɑ(h)ˈve]	coffee
+kahverengi	B2	/kɑhˈve.ɾen.ɟi/	brown
+kal	A1	/kal/	second-person singular imperative of kalmak
+kalabilir	B2	/kalabiliɾ/	
+kalabilirsin	B2	/kalabiliɾsin/	
+kalacak	A2	/kaladʒak/	
+kalamam	B2	/kalamam/	
+kalan	A2	[kʰäˈɫän]	(present participle of kalmak) remaining, staying
+kalanlar	B2	/kalanlaɾ/	
+kalbi	B1	/kalbi/	definite accusative of kalp (“heart, core”)
+kalbim	B1	/kalbim/	
+kalbimi	B2	/kalbimi/	
+kalbin	B2	/kalbin/	
+kalbine	B2	/kalbine/	
+kalbini	B1	/kalbini/	
+kalbinin	B2	/kalbinin/	
+kale	B2	/kɑˈle/	fort, castle, fortress, stronghold
+kalem	B2	/kaˈlem/	pen, pencil, or any similar writing tool
+kaliforniya	B2	/kalifoɾnija/	
+kaliteli	B2	/ka.li.te.li/	quality (being of good worth, well made, fit for purpose)
+kalk	A2	/kalk/	second-person singular imperative of kalkmak
+kalkma	B2	/kalkma/	
+kalma	B1	/kalma/	
+kalmak	A2	/kɑɫmɑk/	to remain, be left; to be left over
+kalmam	B2	/kalmam/	
+kalmaya	B2	/kalmaja/	
+kalmayacak	B2	/kalmajadʒak/	
+kalmaz	B1	/kalmaz/	
+kalp	A2	[kalp]	heart
+kaltak	B1	/kaltak/	slut, bitch
+kamera	B1	/kɑˈmeɾɑ/	video camera
+kamp	B2	/kamp/	
+kamu	B2	/ˈkamu/	whole, solely
+kamyon	B2	/kamjon/	truck, lorry
+kan	A1	/ˈkan/	blood
+kana	B2	/kana/	dative singular of kan
+kanada	B2	/kanada/	
+kanal	B2	/kɑ.nɑɫ/	canal (waterway used for transportation of vessels)
+kang	B2	/kanɡ/	
+kanka	B2	/kanka/	best friend
+kanser	B2	/kɑnˈsæɾ/	cancer (disease of uncontrolled cellular proliferation)
+kanun	B1	[ˈkɑː.nun]	law, statute, code, written set of rules
+kapa	A2	/kaˈpa/	second-person singular imperative of kapamak
+kapat	A2	/kapat/	second-person singular imperative of kapatmak
+kapatmak	B2	/kapatmak/	to close
+kaplan	B2	/kaplan/	tiger
+kaptan	A2	/kaptan/	captain
+kar	B1	/kaɾ/	snow
+kara	A2	/kaˈɾa/	black, dark
+karakter	B2	[kɑ.ɾɑk.tæɾ]	character, a symbol such as a letter of an alphabet
+karar	A1	/ka.ɾaɾ/	decision
+karen	B1	/kaɾen/	
+karl	B2	/kaɾl/	
+kart	B1	/kɑɾt/	hoary, old
+kartal	B2	/kɐɾˈtɐɫ/	eagle
+kasa	B2	/ˈkɑ.sɑ/	case
+kasaba	B1	/kasaba/	casbah
+kasabada	B2	/kasabada/	
+kasabaya	B2	/kasabaja/	
+kaset	B2	/ka.set/	cassette
+kastediyorsun	B2	/kastedijoɾsun/	
+kat	A2	/kat/	floor, storey, level
+kata	B2	/kata/	
+kate	B1	/kate/	
+katherine	B2	/katheɾine/	
+katie	B2	/katie/	
+katil	A2	/katil/	murderer, killer
+katili	B1	/katili/	
+katilin	B2	/katilin/	
+katolik	B2	/katolik/	
+katta	B1	/katta/	
+kavga	A2	/kavɡa/	brawl
+kay	B2	/kaj/	second-person singular imperative of kaymak
+kaya	B2	/kaja/	huge rock; large rock mass
+kaybedecek	B2	/kajbededʒek/	
+kaybeden	B2	/kajbeden/	
+kaybetme	B2	/kajbetme/	verbal noun of kaybetmek
+kaybetmek	B1	/kajbetmek/	to lose
+kaybetti	B1	/kajbetti/	
+kaybettik	B1	/kajbettik/	
+kaybettim	A2	/kajbettim/	
+kaybettin	B1	/kajbettin/	
+kaybol	B2	/kajbol/	second-person singular imperative of kaybolmak
+kayboldu	B1	/kajboldu/	third-person singular indicative simple past of kaybolmak
+kayda	B2	/kajda/	dative singular of kayıt
+kaynak	B2	/kajnak/	spring (water source)
+kaza	A2	[kɑˈzɑː]	accident
+kazanacak	B2	/kazanadʒak/	
+kazanan	B2	/kazanan/	
+kazanmak	B1	/kɑzɑnˈmɑk/	to win, gain, acquire
+kazara	B2	/kaˈzaːɾa/	by accident, accidentally, unintentionally
+kaç	A1	/katʃ/	how many
+kaçak	B1	/katʃak/	fugitive, outlaw, bandit
+kaçan	B2	/katʃan/	
+kaçma	B2	/katʃma/	verbal noun of kaçmak
+kaçmak	B1	/katʃmak/	to run away, to escape
+kaçmaya	B2	/katʃmaja/	
+kaçta	B2	/katʃta/	
+kedi	B1	/kedi/	cat
+keith	B2	/keith/	
+kek	B2	/kek/	cake
+kel	B2	/ˈcæl/	bald
+kelime	A2	[cʰe̞.ˈli.mɛ]	word
+kelimeler	B2	[cɛlimɛˈleɾ]	nominative plural of kelime
+kelimeleri	B2	/kelimeleɾi/	
+kelimesini	B2	/kelimesini/	
+kelimeyi	B2	[cɛlimɛˈji]	accusative singular of kelime
+kelly	B1	/kellj/	
+kemik	B2	/ceˈmic/	bone
+ken	B2	/ken/	
+kenara	B1	/kenaɾa/	
+kendi	A1	/cendi/	self, oneself
+kendileri	B2	/kendileɾi/	
+kendilerine	B2	/kendileɾine/	
+kendilerini	B1	/kendileɾini/	
+kendim	A2	/kendim/	
+kendimden	B2	/kendimden/	
+kendime	A2	/kendime/	
+kendimi	A1	/kendimi/	
+kendimiz	B2	/kendimiz/	
+kendimize	B2	/kendimize/	
+kendimizi	B1	/kendimizi/	
+kendin	A2	/kendin/	
+kendinden	B1	/kendinden/	
+kendine	A1	/kendine/	dative singular of kendi
+kendini	A1	/kendini/	
+kendiniz	B2	/kendiniz/	
+kendinize	B1	/kendinize/	
+kendinizi	B1	/kendinizi/	
+kendisi	A2	/kendisi/	
+kendisine	B1	/kendisine/	
+kendisini	B1	/kendisini/	
+kendisinin	B2	/kendisinin/	
+kennedy	B2	/kennedj/	
+kenny	B2	/kennj/	
+kent	B2	/cænt/	city
+kere	A2	/ceˈɾe/	time, occasion (an instance or occurrence)
+keresinde	B1	/keɾesinde/	
+kes	A1	/kes/	second-person singular imperative of kesmek
+keser	B2	[ce̞ˈsɛɾ̞̊]	adze
+kesik	B2	/ceˈsic/	Having been cut.
+kesildi	B2	/kesildi/	
+kesin	A2	/kesin/	certain, definitive
+kesinlikle	A1	/kesinlikle/	by all means, certainly, definitely, exactly, absolutely
+kesip	B2	/kesip/	
+keskin	B1	/ces.cin/	sharp
+kesmek	B2	/kesmek/	to cut
+kesti	B2	/kesti/	
+kevin	B1	/kevin/	
+keyfini	B2	/kejfini/	
+keyif	B2	/kejif/	joy, pleasure, glee, delight, amusement, fun
+keyifli	B2	/kejifli/	delighted, blissful, joyous, cheerful
+kez	A1	[cɛz̪]	time, occasion (an instance or occurrence)
+keçi	B2	/ke.tʃi/	goat
+ki	A1	/ci/	so that, so
+kibar	B1	/kibaɾ/	polite, kind
+kilise	B1	/kiˈli.se/	church
+kilisede	B2	/kilisede/	
+kiliseye	B2	/kiliseje/	
+kilit	B2	/kilit/	lock
+kilitli	B1	/kilitli/	
+kilo	B1	/kilo/	clipping of kilogram
+kilometre	B1	/ci.lo.met.ɾe/	kilometer/kilometre (unit of length)
+kim	A1	/kim/	who
+kimden	B1	/kimden/	
+kimdi	B1	/kimdi/	
+kime	B1	/kime/	
+kimi	A2	[ˈcimi]	some; an unspecified quantity or number of.
+kimin	A2	/kimin/	definite genitive singular of kim
+kiminle	B1	/kiminle/	
+kimler	B2	/kimleɾ/	
+kimlik	B1	/cimˈlic/	identity
+kimse	A1	/kimse/	somebody, anybody
+kimsenin	A2	/kimsenin/	
+kimseye	A2	/kimseje/	
+kimseyi	A2	/kimseji/	
+kimseyle	B1	/kimsejle/	
+kimsin	A2	/kimsin/	
+kimsiniz	B1	/kimsiniz/	
+kimyasal	B2	/kimjasal/	chemical; of or relating to chemistry.
+king	B2	/kinɡ/	
+kira	B2	/kiɾa/	rent, tenancy
+kirk	B2	/kiɾk/	
+kirli	B1	/kiɾli/	dirty
+kitap	A2	/kitap/	book
+kitaplar	B2	/kitaplaɾ/	nominative plural of kitap
+kitty	B2	/kittj/	
+klasik	B1	/klasik/	classical
+km	B1	/km/	
+koca	A2	/kodʒa/	large, big
+kocam	B1	/kodʒam/	
+kocaman	B1	/kodʒaman/	huge, enormous
+kocan	B2	/kodʒan/	
+kod	B2	/kod/	symbol, sign
+kodu	B2	/kodu/	
+kokain	B2	/kokain/	cocaine (the drug)
+koku	B1	/koˈku/	smell, odor/odour
+kokusu	B1	/kokusu/	
+kokusunu	B2	/kokusunu/	
+kokuyor	B1	/kokujoɾ/	
+kokuyorsun	B2	/kokujoɾsun/	
+kol	B2	/koɫ/	arm
+kola	B2	/kola/	cola
+kolay	A1	[koˈɫaj]	easy
+kolayca	B1	/koˈɫaj.d͡ʒa/	rather easy, fairly easy
+koltuk	B2	/koltuk/	armchair, seat
+kolu	B2	/kolu/	inflection of kol: definite accusative singular third-person singular possessive singular
+kolunu	B2	/kolunu/	
+komik	A2	/koˈmik/	funny
+komiser	B1	q1=standard	commissioner (an official in charge of a government department, especially a police force)
+komplo	B2	/komplo/	plot, conspiracy
+komuta	B2	/komuta/	
+komutan	B1	/komutan/	commander
+kong	B2	/konɡ/	
+kongre	B2	/konɡɾe/	congress
+konsantre	B2	/kon.sanˈtɾe/	concentrated
+konser	B2	/kɔn.sɛɾ/	concert
+kont	B2	/kont/	count
+kontrol	A1	/kon.tɾol/	control, check
+kontrolden	B2	/kontɾolden/	
+kontrolü	B1	/kontɾoly/	definite accusative of kontrol
+kontrolünü	B2	/kontɾolyny/	
+konu	A2	/konu/	topic, subject, issue
+konuda	A1	/konuda/	
+konusu	B1	[konusu]	third-person singular possessive of konu
+konusunda	A1	/konusunda/	third-person singular single-possession possessive locative of konu
+konusunu	B2	/konusunu/	
+konuya	B2	/konuja/	dative singular of konu
+konuyla	B2	/konujla/	
+konuyu	A2	/konuju/	accusative singular of konu
+kopya	B2	/ˈkop.ja/	imitative
+kore	B2	/koɾe/	
+korkak	B1	/koɾkak/	cowardly
+korkma	B1	/koɾkma/	verbal noun of korkmak
+korkmuyorum	B2	/koɾkmujoɾum/	
+korktum	B2	/koɾktum/	first-person singular indicative simple past of korkmak
+korktun	B2	/koɾktun/	
+korku	B1	/koɾˈku/	fear, horror, scare, dread, trepidation
+korkunç	A2	/koɾkuntʃ/	scary, frightening
+korkutmak	B2	/koɾ.kutˈmɑk/	browbeat, intimidate, bully
+korkuttun	B2	/koɾkuttun/	
+korkutucu	B1	/koɾkutudʒu/	frightening
+korkutuyor	B2	/koɾkutujoɾ/	
+korkuyor	B1	/koɾkujoɾ/	
+korkuyorsun	B1	/koɾkujoɾsun/	
+korkuyorum	A2	/koɾkujoɾum/	first-person singular present continuous of korkmak
+korsan	B2	/koɾsan/	pirate
+koru	B2	/koɾu/	grove
+koruma	B1	/koɾuma/	verbal noun of korumak: protection
+korumak	A2	/ko.ɾu.ˈmak/	to protect, to shield
+korumaya	B1	/koɾumaja/	
+korusun	B2	/koɾusun/	
+koruyucu	B2	/ko.ɾu.juˈdʒu/	protector
+kovboy	B2	/ˈkov.boj/	cowboy
+koy	A2	[kʰo̞j]	bay
+koydu	B2	/kojdu/	
+koydum	B1	/kojdum/	
+koydun	B2	/kojdun/	
+koymak	B2	[kojˈmɑk]	to put
+koyu	B2	/koˈju/	dark, deep
+koyun	B1	/koˈjun/<qq:noun>	sheep
+koyup	B2	/kojup/	
+koç	B1	/kotʃ/	ram
+kral	A2	[kɾɑɫ]	king (head of a country)
+kraliyet	B2	/kɾalijet/	kingdom
+kraliçe	B1	/k(ɯ)ɾɑˈlitʃe/	queen (female monarch)
+kraliçesi	B2	/kɾalitʃesi/	
+kredi	B1	/kɾedi/	credit
+kritik	B2	/kɾitik/	
+kriz	B2	/kɾiz/	crisis
+krizi	B1	/kɾizi/	definite accusative singular of kriz
+kulak	A2	/kulak/	ear
+kullan	B1	/kullan/	
+kullanabilir	B2	/kullanabiliɾ/	
+kullanan	B2	/kullanan/	
+kullanarak	B1	/kullanaɾak/	
+kullanma	B2	/kullanma/	verbal noun of kullanmak
+kullanmak	B1	/kullanmak/	to use, to utilize, to employ
+kullanmaya	B2	/kullanmaja/	
+kulübe	B2	/kulybɛ/	dative singular of kulüp
+kulübü	B1	/kulyby/	definite singular of kulüp
+kulüp	B2	/kuˈlyp/	club (association)
+kum	B2	/kum/	sand
+kumar	B2	/kumaɾ/	gambling
+kur	B2	/kuɾ/	exchange rate
+kurabiye	B2	/ku.ɾaː.bi.ˈje/	biscuit, cookie
+kural	B1	/kuɾal/	rule
+kurallar	B2	/kuɾallaɾ/	
+kurallara	B2	/kuɾallaɾa/	
+kurban	A2	/kuɾban/	victim
+kurdu	B2	/kuɾdu/	accusative singular of kurt
+kurmak	B2	/kuɾmak/	to assemble
+kurmaya	B2	/kuɾmaja/	
+kurt	B1	/ˈkuɾt/	A wolf; Canis lupus or any of several related canines resembling in appearance, especially those of the genus Canis.
+kurtar	B2	/kuɾtaɾ/	
+kurtaracak	B2	/kuɾtaɾadʒak/	
+kurtarma	B2	/kuɾtaɾma/	verbal noun of kurtarmak
+kurtarmak	A2	/kuɾtaɾmak/	to save, rescue (to help someone or something to survive); to disentangle, set free
+kurtarmaya	B1	/kuɾtaɾmaja/	
+kurtulmak	B1	/kuɾtulmak/	to be rescued, be saved, be freed; to escape
+kuru	B1	/kuɾu/	dry, arid
+kurulu	B2	/kuɾulu/	cocked
+kurusu	B2	/kuɾusu/	
+kusura	A2	/kusuɾa/	
+kusursuz	B1	/ku.suɾˈsuz/	flawless, perfect
+kutlama	B2	/kutlama/	verbal noun of kutlamak
+kutlamak	B2	/kut.laˈmak/	to congratulate
+kutlu	B2	/kutlu/	fortunate, lucky, prosperous
+kutsal	A2	/kutsal/	holy, sacred
+kutu	B1	/kutu/	box
+kutusu	B2	/kutusu/	third-person singular possessive of kutu
+kutuyu	B2	/kutuju/	accusative singular of kutu
+kuvvetleri	B2	/kuvvetleɾi/	definite accusative plural of kuvvet
+kuvvetli	B2	/kuvvetli/	strong
+kuzen	B2	/kuˈzæn/	cousin
+kuzenim	B2	/kuzenim/	
+kuzey	B1	/kuzej/	north (compass point)
+kuzeye	B2	/kuzeje/	
+kyle	B1	/kjle/	
+köle	B2	/cø.ˈle/	slave; a person who is held in servitude as the property of another person
+köpek	A2	/køpek/	dog
+köpekler	B2	/køpekleɾ/	nominative plural of köpek
+köprü	B2	/køpɾy/	bridge
+kör	B1	/køɾ/	blind
+kötü	A1	/køty/	bad
+kötülük	B2	/køtylyk/	badness, evilness
+kötüsü	B1	/køtysy/	
+kötüydü	B2	/køtyjdy/	
+kötüye	B2	/køtyje/	accusative singular of kötü
+köy	B2	/køj/	village, settlement (a rural habitation of a size between a hamlet and a town)
+kül	B2	/ˈcyl/	ash (solid remains of a fire)
+küçücük	B2	/kytʃydʒyk/	diminutive of küçük (“small”)
+küçük	A1	/cyˈtʃyc/	small, little
+küçükken	B2	/kytʃykken/	
+la	A1	/la/	ulan
+laf	B1	/laf/	word, speech (something said)
+lakin	B2	/lakin/	but, however
+lan	A2	/ɫɑn/	alternative form of ulan
+lana	B2	/lana/	
+lane	B2	/lane/	
+lanet	A1	/laːnet/	curse, malediction, damnation
+lar	B1	/laɾ/	
+lara	B2	/laɾa/	
+larry	B1	/laɾɾj/	
+las	B2	/las/	
+lastik	B2	[läsˈtic]	rubber
+laura	B1	/lauɾa/	
+lauren	B2	/lauɾen/	
+le	A1	/le/	The name of the Latin script letter L/l.
+lee	A2	/lee/	
+lemon	B2	/lemon/	
+leo	B1	/leo/	
+leon	B2	/leon/	
+leonard	B2	/leonaɾd/	
+ler	B1	/leɾ/	
+leri	B2	/leɾi/	
+lerin	B2	/leɾin/	
+leslie	B2	/leslie/	
+lewis	B2	/lewis/	
+lex	B2	/lex/	
+leydi	B2	/lejdi/	
+leydim	B2	/lejdim/	
+lezbiyen	B2	[l̠ʲe̞z̪biˈjæn̪]	lesbian
+lezzetli	B1	/lezzetli/	delicious
+li	B1	/li/	
+liam	B2	/liam/	
+lider	B2	/liːdæɾ/	leader
+lideri	B2	/lideɾi/	
+lik	B2	/lik/	
+lily	B1	/lilj/	
+lincoln	B2	/lindʒoln/	
+linda	B2	/linda/	
+lindsay	B2	/lindsaj/	
+lisa	B1	/lisa/	
+lise	B2	/ˈli.se/	high school
+lisede	B2	/lisede/	
+liste	B2	/lisˈte/	list
+listesi	B2	/listesi/	
+listesini	B2	/listesini/	
+liz	B2	/liz/	
+lloyd	B2	/llojd/	
+logan	B2	/loɡan/	
+lois	B1	/lois/	
+londra	A2	/londɾa/	
+long	B2	/lonɡ/	
+lord	B1	[ɫoɾd]	English lord or nobleman
+lordum	B1	[ɫoɾˈdum]	first-person singular possessive of lord
+los	B1	/los/	
+lou	B2	/lou/	
+louis	B1	/louis/	
+louise	B2	/louise/	
+lu	B2	/lu/	
+lucas	B1	/ludʒas/	
+lucy	B1	/ludʒj/	
+luke	B1	/luke/	
+lydia	B2	/ljdia/	
+lüks	B2	/lyks/	luxury
+lütfen	A1	/ˈlyt.fɛn/	please
+ma	B2	/ma/	
+maalesef	B1	[mɑːleˈsef]	unfortunately
+mac	B1	/madʒ/	
+macera	B2	/madʒeɾa/	adventure
+madam	B1	/madam/	madam
+madde	B1	/madːe/	article (section of a legal document)
+madem	B1	/madem/	now that
+maggie	B1	/maɡɡie/	
+mahkeme	B1	/mah.ce.ˈme/	A court of law, court of justice, tribunal.
+mahkemede	B2	/mahkemede/	
+mahkemeye	B1	/mahkemeje/	dative singular of mahkeme
+mahkum	B1	/mahkum/	alternative spelling of mahkûm
+mahvettin	B2	/mahvettin/	
+majesteleri	A2	/maʒesteleɾi/	
+makine	B1	/maˈci.ne/	machine
+makinesi	B1	/makinesi/	
+makul	B2	/makul/	reasonable, sensible
+makyaj	B2	/makjaʒ/	makeup
+mal	A2	/ˈmɑɫ/	cattle
+malcolm	B2	/maldʒolm/	
+mali	B2	/maːˈliː/	financial, fiscal
+malzeme	B2	/ˈmɑl.zeme/	equipment
+man	B2	/man/	
+manhattan	B2	/manhattan/	
+manny	B2	/mannj/	
+manyak	B1	/manˈjak/	maniac
+manzara	B2	/manˈza.ɾa/	view, landscape, scenery
+marco	B2	/maɾdʒo/	
+marcus	B1	/maɾdʒus/	
+margaret	B2	/maɾɡaɾet/	
+marge	B2	/maɾɡe/	
+maria	B1	/maɾia/	
+marie	B1	/maɾie/	
+mark	A2	/maɾk/	
+marka	B2	/ˈmɑɾ.kɑ/	brand
+mars	B2	/maɾs/	
+marshall	B2	/maɾshall/	
+mart	B2	/maɾt/	March
+martha	B2	/maɾtha/	
+martin	B1	/maɾtin/	
+marty	B2	/maɾtj/	
+maruz	B2	/maːˈɾuz/	exposed to
+mary	A2	/maɾj/	
+masa	B1	[mɑˈsɑ]	table
+masada	B2	/masada/	locative singular of masa
+masaj	B2	/masaʒ/	massage (rubbing, kneading, or hitting muscled part of a body)
+masaya	B2	/masaja/	singular dative of masa
+mason	B2	/mason/	
+masum	B1	/mɑːsum/	innocent
+matematik	B2	/mɑtemɑˈtic/	mathematics
+matt	B1	/matt/	
+matthew	B2	/matthew/	
+mavi	A2	[mɑːˈvɪ]	blue
+max	A2	/max/	
+may	B2	/maj/	
+maya	B2	/maja/	yeast (fungus; froth used in medicine, baking and brewing; cake or dried granules used to make bread dough rise)
+maymun	B1	/majmun/	monkey, ape, primate, simian, any mammal in the order Primates except hominids
+maç	B1	/mɑtʃ/	match
+mcgee	B2	/mdʒɡee/	
+me	B2	/ˈme/	baa (sound of a sheep)
+mecbur	B2	/medʒbuɾ/	forced, compelled
+meclis	B2	/medʒlis/	parliament
+meg	B2	/meɡ/	
+megan	B2	/meɡan/	
+meksika	B1	/meksika/	
+mektubu	B1	/mektubu/	inflection of mektup: definite accusative singular third-person singular single-possession possessive
+mektup	B1	/mektup/	letter (written message)
+mel	B2	/mel/	
+melek	B1	/melek/	angel, an incorporeal and holy messenger from a deity, traditionally depicted as a youthful, winged figure
+melissa	B2	/melissa/	
+meme	B2	/meme/	breast
+memnun	A2	/mɛm.nun/	grateful, glad
+memnuniyetle	B2	/mem.nuːniˈjet.le/	with pleasure, gladly, willingly
+memnunum	B2	/memnunum/	
+memur	B1	/meːmʊɾ/	civil servant
+memuru	B2	/memuɾu/	
+merak	A1	/meɾɑːk/	curiosity
+meredith	B2	/meɾedith/	
+merhaba	A1	/ˈmæɾ.ha.baː/	hello, hi
+merhamet	B2	/mɛɾ.ha.met/	compassion
+merkez	B1	[mærkez]	center (point on a line midway between the ends)
+merkeze	B2	/meɾkeze/	
+merkezi	B1	/mæɾ.ce.ˈziː/	alternative spelling of merkezî
+merkezinde	B2	/meɾkezinde/	
+merkezine	B2	/meɾkezine/	
+mermi	B2	[mæɾmi]	bullet, round
+meryem	B2	/meɾjem/	
+mesafe	B2	/meˈsaːfe/	distance
+mesaj	A2	/mesaʒ/	message
+mesela	A2	/me.se.laː/	for example
+mesele	A2	/me.seˈle/	matter (an affair, condition, or subject)
+meselesi	B1	/meselesi/	
+metal	B2	/me.tal/	metal
+metre	B1	/ˈmetɾe/	metre, meter (unit of measure, 100 cm)
+mevcut	B2	/mevdʒut/	available
+meydan	B1	/mejdan/	square, piazza, esplanade
+meydana	B2	/mejdana/	dative singular of meydan
+meyve	B1	/mejve/	fruit
+mezar	B2	/meˈzɑɾ/	grave
+mezun	B2	/mezun/	graduated
+mezuniyet	B2	/meː.zuː.niˈjet/	graduation
+mi	A1	/mi/	Used to form interrogatives.
+mia	B2	/mia/	
+miami	B2	/miami/	
+michael	A2	/midʒhael/	
+michelle	B2	/midʒhelle/	
+mick	B2	/midʒk/	
+mickey	B2	/midʒkej/	
+mide	B2	/miːde/	stomach
+midir	B2	/midiɾ/	
+mike	A2	/mike/	
+mikey	B2	/mikej/	
+miktar	B2	/mic.taɾ̥/	quantity, amount, portion
+miktarda	B2	/miktaɾda/	
+mil	B1	/ˈmil/	mile (measure of length)
+miles	B2	/miles/	
+miller	B2	/milleɾ/	
+millet	A2	/millet/	nation
+milyar	B2	/mil.jaɾ/	billion
+milyon	A2	/milˈjon/	million
+milyonlarca	B1	/miljonlaɾdʒa/	millions of
+minik	B1	/minik/	tiny, little and pretty
+minnettar	B2	/min.netˈtar/	grateful, thankful
+miranda	B2	/miɾanda/	
+miras	B2	/miː.ɾas/	inheritance
+misafir	B2	/mi.saː.fiɾ/	guest
+misin	A1	/misin/	
+misiniz	A1	/misiniz/	
+mitch	B2	/mitdʒh/	
+mitchell	B2	/mitdʒhell/	
+miydi	A2	/mijdi/	
+miydim	B1	/mijdim/	
+miydin	A2	/mijdin/	
+miydiniz	B2	/mijdiniz/	
+miyim	A1	/mijim/	first-person singular simple of mi
+miyiz	A1	/mijiz/	
+mm	B2	/mm/	
+mmm	B2	/mmm/	
+moda	B2	/mɔda/	fashion
+model	B1	/model/	model (person who serves as a human template for artwork; person who is hired to show fashion items to the public)
+modern	B1	/moˈdæɾn/	modern
+mola	B2	/ˈmo.ɫa/	rest, break, pause
+molly	B1	/mollj/	
+mona	B2	/mona/	
+monica	B2	/monidʒa/	
+monk	B2	/monk/	
+morgan	B1	/moɾɡan/	
+morris	B2	/moɾɾis/	
+moskova	B2	/moskova/	
+motor	B1	/moˈtoɾ/	engine (mechanical device)
+motoru	B2	/motoɾu/	definite accusative singular of motor
+mu	A1	/mu/	Used to form interrogatives.
+muayene	B2	/muajene/	examination (particularly, an inspection by a medical professional to establish the extent and nature of any sickness or injury)
+muazzam	B2	/muazzam/	enormous, immense, huge
+mucize	B1	[muːdʒiˈzɛ]	miracle
+mudur	B2	/muduɾ/	
+muhammed	B2	/muhammed/	
+muhtemel	B2	/muhtemel/	probable
+muhtemelen	A1	/muh.te.me.lɛn/	probably
+mulder	B2	/muldeɾ/	
+mum	B2	/mum/	candle
+murphy	B2	/muɾphj/	
+musun	A1	/musun/	second-person singular of mu
+musunuz	A1	/musunuz/	second-person plural of mu
+mutfak	B2	/mutfak/	kitchen (room)
+mutfakta	B2	/mutfakta/	singular locative of mutfak
+mutlaka	B1	/ˈmut.ɫa.kaː/	definitely, absolutely, unconditionally
+mutlu	A1	/mutlu/	happy
+mutluluk	B1	/mutluluk/	happiness, joy
+mutluyum	B1	/mutlujum/	
+mutsuz	B2	/mutˈsuz/	sad, unhappy
+muydu	A2	/mujdu/	
+muydun	A2	/mujdun/	
+muydunuz	B2	/mujdunuz/	
+muyum	A2	/mujum/	first-person singular simple of mu
+muyuz	B1	/mujuz/	
+my	B2	/mj/	
+mösyö	B2	/møs.jø/	monsieur, sir
+mü	A1	/my/	Used to form interrogatives.
+mücadele	B1	/mydʒadele/	challenge
+müdahale	B2	/my.da.ha.le/	interference
+müdür	B1	[mydyr]	schoolmaster, director, principal
+müdürü	B2	/mydyɾy/	
+mükemmel	A1	/mycemˈmel/	perfect
+mümkün	A2	/mym.cyn/	possible
+müsaade	B1	/my.saː.ˈde/	permission
+müsait	B2	[mʏ.sɑːˈit]	suitable, convenient
+müsün	B2	/mysyn/	
+müzik	A2	/myzik/	music
+na	A2	/na/	here it is! take it!
+naber	B2	[ˈnaːbæɾ]	what's up (greeting used to ask for information)
+nadir	B2	/nadiɾ/	rare
+nakit	B1	/nɑˈcit/	cash
+nancy	B2	/nandʒj/	
+naomi	B2	/naomi/	
+nasil	B2	/nasil/	
+natalie	B2	/natalie/	
+nate	B1	/nate/	
+nathan	B1	/nathan/	
+nazi	B2	/nazi/	
+nazik	B1	/naː.zic/	polite, kind
+nda	B1	/nda/	
+ndaki	B2	/ndaki/	
+ndan	B1	/ndan/	
+nde	B1	/nde/	
+ndeki	B2	/ndeki/	
+nden	B1	/nden/	
+ne	A1	/nɛ/	what
+neal	B2	/neal/	
+ned	B2	/ned/	
+neden	A1	/neˈdæn/	why
+nedeni	A2	/nedeni/	inflection of neden: definite accusative singular third-person singular single-possession possessive
+nedenini	B1	/nedenini/	
+nedeniyle	B2	/nedenijle/	
+nedenle	B1	/nedenle/	
+nedense	B2	/neˈden.se/	Due to an unknown, uncertain reason; for some reason, somehow, for whatever reason.
+nedir	A1	/nediɾ/	third-person singular predicative of ne: what is?
+nefes	A2	/nefes/	breath
+nefret	A1	/nefɾet/	hate, hatred
+negatif	B2	/neɡatif/	negative
+nehir	B2	/ne.hiɾ/	river
+nehri	B2	/nehɾi/	definite singular accusative of nehir
+neil	B2	/neil/	
+neler	A1	/neleɾ/	plural of ne
+nelson	B2	/nelson/	
+nerde	B1	/neɾde/	where, in what place
+nerden	B1	/neɾden/	
+nerdeyse	B2	/neɾdejse/	
+nerede	A1	/ˈne.ɾe.de/	where, in what place
+neredeler	B2	/neɾedeleɾ/	
+nereden	A1	/ˈne.ɾe.den/	from where, whence
+neredesin	A2	/neɾedesin/	
+neredeydin	B1	/neɾedejdin/	
+neredeyim	B2	/neɾedejim/	
+neredeyiz	B2	/neɾedejiz/	where are we
+neredeyse	A1	[ˈnere.dejse]	almost, nearly
+nerelerdeydin	B2	/neɾeleɾdejdin/	
+neresi	B1	/neɾesi/	what place?
+nereye	A1	/ˈne.ɾe.je/	whereto, whither
+nesi	A2	/nesi/	
+nesin	B2	/nesin/	
+net	B1	/net/	clear
+nevi	B2	/nevi/	superseded spelling of nev; kind, variety
+new	A2	/new/	
+neyden	B2	/nejden/	
+neydi	A2	/nejdi/	
+neye	A2	/neje/	
+neyi	A2	/neji/	which, which one (definite accusative singular of ne)
+neyim	B2	/nejim/	
+neyin	A2	/nejin/	
+neyle	B1	/nejle/	
+neyse	A1	/nejse/	It's not important, it doesn't matter anymore. Whatever.
+ni	B1	/ni/	
+nick	A2	/nidʒk/	
+nicky	B2	/nidʒkj/	
+nicole	B2	/nidʒole/	
+nihayet	B1	[nihaːjet]	To finish (with); last, lastly, finally.
+nin	A1	/nin/	
+nina	B2	/nina/	
+nisan	B2	/nisan/	April
+niye	A1	/nije/	why
+niyetim	B2	/nijetim/	
+niçin	A2	/ˈniː.t͡ʃin/	why
+no	B1	/no/	
+noah	B2	/noah/	
+noel	A2	/noel/	
+noeller	B2	/noelleɾ/	
+nokta	B1	/nok.tɑ/	dot
+noktada	B2	/noktada/	
+noktaya	B2	/noktaja/	
+nora	B2	/noɾa/	
+normal	A2	/noɾˈmɑl/	normal
+normalde	B1	/nɔɾ.malˈde/	normally (sense 1)
+norman	B2	/noɾman/	
+not	B1	/ˈnot/	a short message; note
+notu	B2	/notu/	
+nu	B1	/nu/	
+numara	A2	/nʊ.ma.ɾɐ/	number
+nun	A1	/nun/	Letter of the Arabic alphabet: ن
+nöbet	B2	/nøbet/	shift, watch, turn (period on duty)
+nükleer	B1	/nyc.leˈæɾ/	nuclear
+ocak	B2	/oˈd͡ʒɑk/	stove, oven, fireplace
+oda	A2	/oda/	room, chamber
+odada	B1	/odada/	
+odadan	B2	/odadan/	
+odaklan	B2	/odaklan/	
+odama	B2	/odama/	
+odamda	B2	/odamda/	
+odana	B2	/odana/	
+odaya	B1	/odaja/	
+of	A2	/of/	oof (often expressing that some task requires great effort)
+ofis	B2	/ofis/	office
+ofise	B2	/ofise/	
+ofisi	B2	/ofisi/	singular definite accusative of ofis
+ofisime	B2	/ofisime/	
+ofisinde	B2	/ofisinde/	
+ofisine	B2	/ofisine/	
+ofiste	B2	/ofiste/	
+oh	A1	/oh/	exclamation of relief, joy, admiration, liking, etc.
+ok	B2	/ok/	arrow
+oksijen	B2	[oksiʒɛn]	oxygen (chemical element) .mw-parser-output .defdate{font-size:smaller}
+oku	B1	/oˈku/	inflection of ok: definite accusative singular third-person singular single-possession possessive
+okudum	B1	/okudum/	first-person singular indicative simple past of okumak
+okudun	B2	/okudun/	second-person singular indicative simple past of okumak
+okul	A2	/oˈkuɫ/	school
+okula	A2	/okula/	dative singular of okul
+okulda	B1	/okulda/	locative singular of okul
+okuldaki	B2	/okuldaki/	
+okuldan	B1	/okuldan/	ablative singular of okul
+okulu	B1	/okulu/	inflection of okul: definite accusative singular third-person singular single-possession possessive
+okulun	B2	/okulun/	inflection of okul: genitive singular second-person singular single-possession possessive
+okuluna	B2	/okuluna/	
+okuma	B2	/okuˈma/	reading
+okumak	B2	/okumak/	to read
+okuyor	B2	/okujoɾ/	third-person singular present continuous of okumak
+okuyorum	B2	/okujoɾum/	first-person singular present continuous of okumak
+okyanus	B2	/o.cɑ.nus/	ocean
+ol	A1	/ˈol/	second-person singular imperative of olmak
+olabilecek	B1	/olabiledʒek/	
+olabilir	A1	/olabiliɾ/	
+olabilirdi	B1	/olabiliɾdi/	
+olabilirim	A2	/olabiliɾim/	
+olabiliriz	B1	/olabiliɾiz/	
+olabilirler	B1	/olabiliɾleɾ/	
+olabilirsin	A2	/olabiliɾsin/	
+olabilirsiniz	B2	/olabiliɾsiniz/	
+olabiliyor	B2	/olabilijoɾ/	
+olacak	A1	/oladʒak/	third-person singular indicative future of olmak
+olacaklar	B2	/oladʒaklaɾ/	
+olacaksa	B2	/oladʒaksa/	
+olamam	B1	/olamam/	
+olamaz	A1	/olamaz/	
+olan	A1	/oɫˈɑn/	subject non-past participle of olmak
+olana	B2	/olana/	
+olanlar	A2	/olanlaɾ/	
+olanlara	B2	/olanlaɾa/	
+olanlardan	B1	/olanlaɾdan/	
+olarak	A1	/olaɾak/	being, as
+olay	A2	/olaj/	event, happening, incident, phenomenon
+olaya	B1	/olaja/	
+olaydan	B2	/olajdan/	
+olaylar	B1	/olajlaɾ/	
+oldu	A1	/oldu/	third-person singular indicative simple past of olmak
+oldugunu	B2	/olduɡunu/	
+olduk	B1	/olduk/	
+oldukça	A1	/oɫduktʃɑ/	quite
+oldular	B2	/oldulaɾ/	
+oldum	A1	/oldum/	
+oldun	A2	/oldun/	
+oldunuz	B2	/oldunuz/	
+olduysa	B2	/oldujsa/	
+oliver	B1	/oliveɾ/	
+olivia	B2	/olivia/	
+olma	A2	/oɫmɑ/	verbal noun of olmak
+olmadan	A2	/olmadan/	
+olmak	A1	/olmak/	to become, come to exist, come into being
+olmakla	B2	/olmakla/	
+olmaktan	B1	/olmaktan/	
+olmam	A2	/olmam/	
+olmama	B2	/olmama/	
+olman	A2	/olman/	
+olmana	B2	/olmana/	
+olmasa	B1	/olmasa/	
+olmaya	A2	/olmaja/	
+olmayabilir	B1	/olmajabiliɾ/	
+olmayacak	A2	/olmajadʒak/	
+olmayan	A2	/olmajan/	missing
+olmaz	A1	/oɫmɑz/	third-person singular indicative negative aorist of olmak
+olmazsa	B1	/olmazsa/	if it doesn't happen
+olmuyor	B1	/olmujoɾ/	
+olsa	A1	/olsa/	third-person singular present conditional of olmak
+olsam	A2	/olsam/	
+olsan	B1	/olsan/	
+olsun	A1	/oɫsun/	third-person singular imperative of olmak
+olumlu	B2	/olumlu/	positive
+olumsuz	B2	[oɫumsuz]	negative
+olun	A1	/ˈo.ɫun/	second-person plural imperative of olmak
+olunca	B1	/olundʒa/	
+olup	A2	/oˈɫup/	to be [something] and, to become [something] and
+olur	A1	/oluɾ/	third-person singular indicative aorist of olmak
+olurdu	A2	/oluɾdu/	
+olurdum	B2	/oluɾdum/	
+olurdun	B2	/oluɾdun/	
+olurlar	B2	/oluɾlaɾ/	
+olursa	A1	/oluɾsa/	if it happens
+olursak	B2	/oluɾsak/	
+olursam	B2	/oluɾsam/	
+olursan	B1	/oluɾsan/	
+olursun	B1	/oluɾsun/	
+olursunuz	B2	/oluɾsunuz/	
+olurum	A2	/oluɾum/	
+oluruz	B1	/oluɾuz/	
+oluyor	A1	/olujoɾ/	
+oluyordu	B2	/olujoɾdu/	
+oluyorlar	B2	/olujoɾlaɾ/	
+oluyorsun	B1	/olujoɾsun/	
+oluyorum	B1	/olujoɾum/	
+on	A1	/on/	ten
+ona	A1	/ona/	
+onay	B2	/onaj/	
+onca	B1	/ondʒa/	
+onda	B1	/onda/	
+ondan	A1	/ondan/	
+one	B2	/one/	
+onlar	A1	/onlaɾ/	
+onlara	A1	/onlaɾa/	
+onlarda	B2	/onlaɾda/	locative plural of o
+onlardan	A2	/onlaɾdan/	
+onlarla	A2	/onlaɾla/	
+onsuz	B2	/onsuz/	
+onu	A1	/onu/	
+onun	A1	/onun/	
+onunla	A1	/onunla/	
+onur	B1	/onuɾ/	honour (objectification of praiseworthiness, respect)
+oo	B2	/oo/	
+ooh	B2	/ooh/	
+operasyon	B2	/opeɾasjon/	
+operasyonu	B2	/opeɾasjonu/	
+orada	A1	/oɾada/	
+oradaki	B1	/oɾadaki/	
+oradan	A2	/oɾadan/	
+oralarda	B2	/oɾalaɾda/	
+oraya	A1	/oɾaja/	
+orda	B1	/oɾda/	
+ordu	B1	/oɾdu/	
+ordusu	B2	/oɾdusu/	
+organize	B2	/oɾɡanize/	
+orijinal	B2	/oɾiʒinal/	
+orman	B2	/oɾman/	
+ormana	B2	/oɾmana/	
+ormanda	B1	/oɾmanda/	
+orospu	A2	/oɾospu/	
+orta	B1	/oɾta/	
+ortada	B1	/oɾtada/	
+ortadan	A2	/oɾtadan/	
+ortak	A2	/oɾtak/	
+ortaya	A2	/oɾtaja/	
+oscar	B2	/osdʒaɾ/	
+ot	B2	/ot/	
+otel	B1	/otel/	
+otelde	B2	/otelde/	
+otele	B2	/otele/	
+oteli	B2	/oteli/	
+otobüs	B1	/otobys/	
+otobüse	B2	/otobyse/	
+otomatik	B2	/otomatik/	
+otopsi	B2	/otopsi/	
+otur	A2	/otuɾ/	
+oturan	B2	/otuɾan/	
+oturma	B2	/otuɾma/	
+oturmak	B2	/otuɾmak/	
+otursana	B2	/otuɾsana/	
+oturun	B1	/otuɾun/	
+oturup	A2	/otuɾup/	
+oturuyor	B1	/otuɾujoɾ/	
+oturuyorum	B2	/otuɾujoɾum/	
+otuz	B2	/otuz/	
+owen	B2	/owen/	
+oy	B1	/oj/	
+oydu	B1	/ojdu/	
+oyna	B2	/ojna/	
+oynama	B2	/ojnama/	
+oynamak	B1	/ojnamak/	
+oynamaya	B2	/ojnamaja/	
+oynuyor	B1	/ojnujoɾ/	
+oynuyorsun	B2	/ojnujoɾsun/	
+oysa	B2	/ˈoj.sa/	
+oyun	A2	/ojun/	
+oyuna	B1	/ojuna/	
+oyuncak	B1	/ojundʒak/	
+oyuncu	B1	/ojundʒu/	
+oyunda	B2	/ojunda/	
+oyunu	A2	/ojunu/	
+oyunun	B2	/ojunun/	
+paige	B2	/paiɡe/	
+paket	B1	/paket/	
+paketi	B2	/paketi/	
+palmer	B2	/palmeɾ/	
+palyaço	B2	/paljatʃo/	
+pam	B2	/pam/	
+pamuk	B2	/pamuk/	
+panik	B2	/paˈnic/	panic
+pantolon	B2	/pɑn.tɑ.ɫon/	trousers, pants
+papa	B2	/pɑˈpɑ/	pope
+papaz	B2	[pɑ.ˈpɑz]	clergyman, priest
+papel	B2	/papel/	money
+para	A1	/paɾa/	money
+param	B1	/paɾam/	
+paramparça	B2	/pa.ɾam.paɾ.tʃa/	shattered
+paran	B1	/paɾan/	
+paraya	B1	/paɾaja/	dative singular of para
+parayla	B1	/paɾajla/	
+pardon	A2	/paɾdon/	pardon!, pardon me!, excuse me!, I beg your pardon!, sorry!
+paris	A2	/paɾis/	
+park	A2	/pɑɾk/	park
+parker	B2	/paɾkeɾ/	
+parkta	B2	/paɾkta/	
+parlak	B1	/paɾlak/	bright (as in light)
+parmak	A2	/paɾmak/	finger, toe, digit
+parti	A2	/paɾ.ti/	party (social gathering)
+partide	B2	/paɾtide/	locative singular of parti (“party”)
+partisi	B1	/paɾtisi/	third-person singular possessive of parti
+partisine	B2	/paɾtisine/	
+partiye	B1	/paɾtije/	
+partiyi	B2	/paɾtiji/	definite accusative singular of parti
+parça	A2	/pɑɾˈtʃɑ/	component
+parçalar	B2	/paɾtʃalaɾ/	nominative plural of parça
+parçalara	B2	/paɾtʃalaɾa/	
+pas	B2	/pas/	rust
+pasta	B1	/pɑs.tɑ/	cake
+pat	B2	/pat/	oxeye daisy, any widespread flowering plant in the genus Leucanthemum
+patates	B1	/patates/	potato
+patlama	B1	/pɑt.ɫɑmɑ/	verbal noun of patlamak
+patrick	B1	/patɾidʒk/	
+patron	A2	/pat.ɾɔn/	boss
+patronu	B2	/patɾonu/	
+patronum	B2	/patɾonum/	
+patronun	B2	/patɾonun/	
+patty	B2	/pattj/	
+paul	A2	/paul/	
+pazar	B1	/pɑ.zɑɾ/	Sunday
+pazartesi	B1	/pazaɾtesi/	Monday
+peder	A2	[pʰe̞.ˈd̟æɾ̞̊]	clergyman, priest
+pek	A1	/pek/	very
+pekala	A1	/pekala/	
+peki	A1	/peˈci/	okay
+pekâlâ	A1	/pekâlâ/	all right
+pembe	B2	/pæmˈbe/	pink
+pencere	B2	/pendʒeɾe/	window
+pencereden	B2	/pendʒeɾeden/	
+penny	B2	/pennj/	
+peri	B2	/peˈɾi/	fairy, pixie
+personel	B2	/pæɾ.soˈnæl/	personnel (employees, office staff)
+pes	B1	/pes/	Used when accepting defeat; "I yield!" or "Uncle!"
+pete	B1	/pete/	
+peter	A2	/peteɾ/	
+petrol	B2	/pet.ɾɔl/	petroleum, oil
+peynir	B2	[pʰe̞j.ˈniɾ]	cheese
+phil	B1	/phil/	
+philip	B2	/philip/	
+phoebe	B2	/phoebe/	
+pierce	B2	/pieɾdʒe/	
+pierre	B2	/pieɾɾe/	
+pilot	B2	/piˈlot/	pilot
+piper	B2	/pipeɾ/	
+pirinç	B2	/piˈɾint͡ʃ/	rice
+pis	A2	/pis/	dirty
+pislik	A2	/pislik/	the state or quality of being dirty: dirtiness
+piyano	B2	/pijɑno/	piano
+pizza	B1	/ˈpi(z)zɑ/	pizza (Italian dish)
+piç	B1	/pitʃ/	bastard (near-all senses)
+plan	A2	/p(i)ˈlɑn/	plan
+plana	B2	/plana/	
+plastik	B2	/plʲɑs.tic/	plastic (a stiff but usually slightly flexible synthetic material)
+poirot	B2	/poiɾot/	
+poker	B2	/ˈpo.cæɾ/	poker
+polis	A1	/poˈlis/	police (an organisation that enforces the law)
+polise	B1	/polise/	dative singular of polis
+polisi	A2	/poliˈsi/	inflection of polis: accusative singular third-person singular possessive
+polisin	B1	/polisin/	
+polisler	B1	/polisˈleɾ/	nominative plural of polis
+polisleri	B2	/polisleɾi/	
+politik	B2	/ˈpo.li.tic/	political
+popüler	B2	/pɔ.py.lɛɾ̥/	popular
+porno	B2	[ˈpoɾno]	porn
+portakal	B2	/poɾtakal/	orange (tree and fruit)
+posta	B1	/posta/	mail, post
+pound	B2	/pound/	pound (unit of currency used in the United Kingdom and its dependencies)
+pozitif	B2	/pozitif/	positive, absolute
+pratik	B2	/pɾatik/	practical
+prens	B1	/pɾens/	prince (son of a king, male ruler or head of a principality)
+prenses	B1	[pɾɛn.se̞s]	princess
+problem	B1	/pɾob.lɛm/	problem
+problemi	B2	/pɾoblemi/	
+profesyonel	B1	/pɾofesjonel/	professional
+profesör	A2	/pɾofesøɾ/	professor
+program	B1	/pɾɔɡˈɾam/	program
+proje	B2	/pɾoˈʒe/	project
+prova	B2	/pɾova/	rehearsal
+psikolojik	B2	/psi.kɔ.lɔ.ʒic/	psychological
+puan	B2	/puˈan/	point (unit of scoring in a game or competition)
+quinn	B2	/quinn/	
+rachel	B1	/ɾadʒhel/	
+radyasyon	B2	/ɾɑd.jɑs.jon/	radiation
+radyo	B1	/ɾɑdjo/	radio
+rahat	A1	[ɾ̞äˈhätʰ]	comfort, ease, peace of mind
+rahatla	B1	/ɾahatla/	
+rahibe	B1	/ɾahibe/	nun
+rahip	B1	/ɾahip/	monk
+ralph	B2	/ɾalph/	
+randevu	B1	/ɾɑn.de.vu/	date (pre-arranged social meeting), rendezvous
+randevum	B2	/ɾandevum/	
+randy	B2	/ɾandj/	
+rapor	B1	/ɾa.pɔɾ/	report
+raporu	B1	/ɾapoɾu/	accusative singular of rapor
+rastgele	B2	/ˈɾast.ɟe.le/	random
+ray	A2	/ɾaj/	rail
+raymond	B2	/ɾajmond/	
+rebecca	B2	/ɾebedʒdʒa/	
+red	B1	/ɾed/	alternative form of ret (“refusal, rejection”)
+reed	B2	/ɾeed/	
+reese	B2	/ɾeese/	
+rehin	B2	/ɾe.hin/	pledge; an asset temporarily handed over to guarantee the fulfilment of something promised, under threat of permanent loss of the thing handed over
+reklam	B2	/ɾec.lʲɑm/	advertisement
+rengi	B2	/ɾenɡi/	
+renk	B1	/ɾeɲc/	color, shade
+renkli	B2	/ɾenkli/	colorful
+resim	B1	/ɾe.ˈsim/	picture
+resimler	B2	/ɾesimleɾ/	nominative plural of resim
+resimleri	B2	/ɾesimleɾi/	definite accusative plural of resim
+resmen	B1	/ɾesmæn/	officially
+resmi	A2	/ɾes.miː/	alternative form of resmî (“official”)
+resmini	B2	/ɾesmini/	
+restoran	B2	/ɾestoɾan/	restaurant
+rezil	B1	/ɾezil/	crappy, shitty
+rica	A2	/ɾiˈd͡ʒaː/	request
+richard	A2	/ɾidʒhaɾd/	
+rick	B1	/ɾidʒk/	
+ricky	B2	/ɾidʒkj/	
+riley	B2	/ɾilej/	
+risk	B1	/risc/	risk (all senses)
+riske	B1	/ɾiske/	
+riski	B2	/ɾiski/	
+riskli	B2	/ɾiskli/	risky
+rita	B2	/ɾita/	
+rob	B2	/ɾob/	
+robert	B1	/ɾobeɾt/	
+robin	B1	/ɾobin/	
+robot	B2	/ɾoˈbot/	robot
+rock	B1	/ɾodʒk/	
+roger	B1	/ɾoɡeɾ/	
+rol	B1	/ˈɾol/	role
+rolü	B2	/ɾoly/	definite accusative of rol
+roma	B1	/ɾoma/	
+roman	B2	/ɾoman/	A novel (work of fiction).
+romantik	B1	/ɾomantik/	romantic
+romeo	B2	/ɾomeo/	
+ron	B2	/ɾon/	
+ronnie	B2	/ɾonnie/	
+rory	B2	/ɾoɾj/	
+rose	B1	/ɾose/	
+ross	B1	/ɾoss/	
+roy	B1	/ɾoj/	
+ruh	B1	/ɾuh/	
+ruhu	B1	/ɾuhu/	
+ruhunu	B2	/ɾuhunu/	
+rus	B1	/ɾus/	
+russell	B2	/ɾussell/	
+rusya	B2	/ɾusja/	
+ruth	B2	/ɾuth/	
+ryan	A2	/ɾjan/	
+röportaj	B2	/ɾøpoɾtaʒ/	
+rüya	B1	/ɾyja/	
+rüyalar	B2	/ɾyjalaɾ/	
+rüzgar	B1	/ɾyzɡaɾ/	
+saat	A1	/saat/	
+saate	B1	/saate/	
+saati	B1	/saati/	
+saatin	B2	/saatin/	
+saatler	B2	/saatleɾ/	nominative plural of saat
+saatlerce	B2	/saatleɾdʒe/	
+saatlik	B2	/saatlik/	hourly
+saatte	B1	/saatte/	
+saatten	B2	/saatten/	
+saattir	B2	/saattiɾ/	
+sabah	A1	/sabah/	
+sabaha	B2	/sabaha/	
+sabit	B1	/sabit/	
+sade	B2	/sade/	
+sadece	A1	/sadedʒe/	
+saf	B1	/saf/	pure
+saha	B2	/saha/	
+sahi	A2	/sahi/	
+sahibi	A2	/sahibi/	
+sahibim	B2	/sahibim/	
+sahiden	B1	/sahiden/	
+sahil	B2	/sahil/	
+sahip	A1	/sahip/	
+sahipsin	B2	/sahipsin/	
+sahne	B1	/sahne/	
+sahnede	B2	/sahnede/	
+sahneye	B2	/sahneje/	
+sahte	A2	/sahte/	
+sakin	A1	/sakin/	
+sakla	B2	/sakla/	
+saklamak	B2	/saklamak/	
+sal	B2	/sal/	
+salak	A2	/salak/	
+salim	B2	/salim/	
+salla	B2	/salla/	
+sally	B1	/sallj/	
+salonu	B2	/salonu/	
+salonunda	B2	/salonunda/	
+sam	A2	/sam/	
+samantha	B2	/samantha/	
+samimi	B2	/samimi/	
+sammy	B2	/sammj/	
+san	B1	/san/	
+sana	A1	/sana/	dative of sen: you
+sanat	B1	/sanat/	
+sandalye	B2	/sandalje/	
+sandviç	B1	/sandvitʃ/	
+sandy	B2	/sandj/	
+saniye	A1	/sanije/	
+saniyede	B2	/sanijede/	
+sanki	A1	/sanki/	
+sanmam	B2	/sanmam/	
+santa	B2	/santa/	
+sapan	B2	/sapan/	
+sara	B1	/saˈra/	epilepsy
+sarah	A2	/saɾah/	
+saray	B2	/saɾaj/	
+satan	B2	/satan/	present participle of satmak
+satmak	B2	/satˈmak/	to sell, to market
+savunma	B1	/savunma/	verbal noun of savunmak
+say	B2	/saj/	second-person singular imperative of saymak
+sayede	B2	/sajede/	
+sayende	B2	/sajende/	
+sayesinde	B1	/sajesinde/	thanks to, with the help of, because of
+sayfa	B2	/sajfa/	page
+saç	B1	/satʃ/	
+saçma	A2	/satʃma/	
+saçmalama	B1	/satʃmalama/	
+scott	B1	/sdʒott/	
+scully	B2	/sdʒullj/	
+sean	B1	/sean/	
+seattle	B2	/seattle/	
+sebastian	B2	/sebastian/	
+sebebi	A2	/sebebi/	inflection of sebep: definite accusative singular third-person singular single-possession possessive
+sebebini	B2	/sebebini/	
+sebep	A2	/sebep/	reason
+sebepten	B2	/sebepten/	
+sefer	A2	/sefeɾ/	journey, trip
+seferde	B2	/sefeɾde/	
+sefere	B1	/sefeɾe/	
+seferinde	B1	/sefeɾinde/	
+seferki	B2	/sefeɾki/	
+sefil	B2	/sefil/	miserable
+sekiz	A2	/seˈciz/	eight
+seks	A2	/seks/	sex (sexual category)
+seksi	A2	/sec.siː/	sexy
+selam	A1	/selam/	hi
+selamlar	B2	/selamlaɾ/	
+sen	A1	/sen/	you , thou
+senaryo	B2	/senaɾjo/	scenario
+senatör	B1	/senatøɾ/	senator
+sence	A1	/sendʒe/	in your opinion
+sende	A2	/sænˈde/	locative of sen
+senden	A1	/senden/	ablative of sen
+sendin	B1	/sendin/	
+sene	A2	/se.ne/	year
+senedir	B2	/senediɾ/	
+seni	A1	/seni/	accusative of sen: you
+senin	A1	/senin/	genitive of sen: your, of you.
+senindir	B2	/senindiɾ/	
+seninki	B1	/seninki/	
+seninle	A1	/seninle/	
+senle	B1	/senle/	
+sensin	A2	/sén.sin/	predicative of sen (“you”)  you are you it’s you
+sensiz	B1	/sensiz/	
+sent	B2	/sent/	cent ("currency")
+serbest	A2	/seɾbest/	free (unconstrained)
+serena	B2	/seɾena/	
+seri	B1	q1=standard	series
+sersem	B2	/seɾˈsem/	stunned; stupefied; unconscious
+serseri	B1	/seɾseɾi/	vagrant
+sert	A2	/ˈseɾt/	hard
+servet	B2	/sɛɾ.vet/	riches, wealth; multitude
+servis	B1	/sæɾˈvis/	service
+servisi	B2	/seɾvisi/	
+ses	A2	/ˈses/	voice, sound
+sesi	A2	/seˈsi/	accusative singular of ses
+sesin	B2	/sesin/	genitive singular of ses
+sesini	A2	/sesini/	
+sesle	B2	/sesle/	
+sesler	B2	/sesleɾ/	nominative plural of ses
+sesleri	B2	/sesleɾi/	
+sesli	B2	/sesli/	vowel
+sessiz	A2	/ses.ˈsiz/	silent, quiet
+sessizce	B2	/sesˈsiz.d͡ʒe/	quietly, without making noise
+sessizlik	B1	[ses.siz.lic]	silence
+seth	B2	/seth/	
+sevdim	A2	/sevdim/	first-person singular indicative simple past of sevmek
+sevdin	B2	/sevdin/	second-person singular indicative simple past of sevmek
+seve	B2	/seve/	third-person singular optative of sevmek
+seven	B1	/seven/	loving, affectionate
+sever	A2	/seveɾ/	third-person singular indicative aorist of sevmek
+severdi	B2	/seveɾdi/	
+severim	A2	/seveɾim/	first-person singular indicative aorist of sevmek
+seversin	B2	/seveɾsin/	second-person singular indicative aorist of sevmek
+sevgi	B1	/sev.ɟi/	love (strong affection)
+sevgili	A2	/sev.ɟi.li/	beloved, lover, darling
+sevgililer	B2	/sevɡilileɾ/	nominative plural of sevgili
+sevgilim	A2	/sevɡilim/	
+sevgilin	B2	/sevɡilin/	
+sevgilisi	B2	/sevɡilisi/	
+sevimli	B1	/sevimli/	cute, lovely
+sevindim	A2	/sevindim/	
+seviye	B2	/se.viˈje/	level
+seviyede	B2	/sevijede/	
+seviyor	A2	/sevijoɾ/	
+seviyorsun	B1	/sevijoɾsun/	
+seviyorum	A1	/sevijoɾum/	
+seviyoruz	B2	/sevijoɾuz/	
+sevmedim	B2	/sevmedim/	
+sevmem	B2	/sevmem/	
+sevmez	B2	/sevmez/	
+sevmiyor	B2	/sevmijoɾ/	
+sevmiyorum	B1	/sevmijoɾum/	
+sey	B1	/sej/	
+seyahat	B1	/sejahat/	voyage
+seyirler	A2	/sejiɾleɾ/	
+sezon	B1	/sezon/	
+seç	B2	/setʃ/	
+seçenek	B1	/setʃenek/	option
+seçim	B1	/setʃim/	choice
+seçimi	B2	/setʃimi/	
+seçme	B2	/setʃme/	verbal noun of seçmek; selecting, opting
+seçti	B2	/setʃti/	
+seçtim	B2	/setʃtim/	
+seçtin	B2	/setʃtin/	
+shane	B2	/shane/	
+sharon	B2	/shaɾon/	
+shaw	B2	/shaw/	
+shawn	B2	/shawn/	
+sheldon	B2	/sheldon/	
+si	B1	/si/	si (musical note B)
+sid	B2	/sid/	
+sigara	A2	/siɡaɾa/	
+sigorta	B1	/siɡoɾta/	
+sihir	B2	/sihiɾ/	
+sihirli	B1	/sihiɾli/	
+sik	B2	/sik/	
+sikeyim	B2	/sikejim/	
+siktir	A2	/siktiɾ/	
+silah	A2	/silah/	
+silahla	B2	/silahla/	
+silahlar	B2	/silahlaɾ/	
+simdi	B2	/simdi/	
+simon	B1	/simon/	
+simpson	B2	/simpson/	
+sin	B2	/sin/	
+sinema	B2	/sinema/	cinema; movie theater .mw-parser-output .defdate{font-size:smaller}
+sinemaya	B2	/sinemaja/	
+sinir	B1	/siniɾ/	
+sinirli	B2	/siniɾli/	
+sinyal	B1	/sinjal/	
+sinyali	B2	/sinjali/	
+sir	B2	/siɾ/	
+sistem	B2	/sistem/	
+sistemi	B1	/sistemi/	
+sistemini	B2	/sistemini/	
+sivil	B2	/sivil/	
+siyah	A2	/sijah/	
+siyasi	B2	/sijasi/	
+siz	A1	/siz/	
+sizce	B1	/sizdʒe/	
+sizde	B1	/sizde/	
+sizden	A2	/sizden/	
+size	A1	/siˈzɛ/	
+sizi	A1	/sizi/	accusative of siz
+sizin	A1	/sizin/	your, of you (plural)
+sizinle	A2	/sizinle/	
+sizler	B1	/sizleɾ/	Formal version of siz (“you”)
+sizlere	B2	/sizleɾe/	
+sizleri	B2	/sizleɾi/	
+sizsiniz	B2	/sizsiniz/	
+smith	B1	/smith/	
+sohbet	B1	/sohbet/	
+sok	B2	/sok/	
+sokak	B1	/sokak/	
+sokaklarda	B2	/sokaklaɾda/	
+sokakta	B1	/sokakta/	
+sokmak	B2	/sokmak/	to insert, to put in
+sol	A2	[soɫ]	left (side)
+sola	B1	/sola/	
+solucan	B2	/soludʒan/	worm
+son	A1	/son/	last, final
+sona	A2	/sona/	
+sonra	A1	/sonɾa/	
+sonradan	B2	/sonɾadan/	
+sonraki	A2	/sonɾaki/	
+sonsuz	B1	/sonsuz/	
+sonsuza	A2	/sonsuza/	
+sonu	A2	/sonu/	
+sonuca	B2	/sonudʒa/	dative singular of sonuç
+sonucu	B1	/sonudʒu/	
+sonuna	A2	/sonuna/	
+sonunda	A1	/sonunda/	
+sonunu	B2	/sonunu/	
+sonuç	B1	/sonutʃ/	
+sonuçlar	B2	/sonutʃlaɾ/	nominative plural of sonuç
+sonuçta	A2	/sonutʃta/	
+soo	B2	/soo/	
+sophie	B2	/sophie/	
+sor	B1	/soɾ/	
+sorabilir	B1	/soɾabiliɾ/	
+sordu	B1	/soɾdu/	
+sordum	B1	/soɾdum/	first-person singular indicative simple past of sormak
+sordun	B2	/soɾdun/	
+sorma	B2	/soɾma/	
+sormak	B1	[soɾˈmak]	to ask, to ask about, to inquire
+sormam	B2	/soɾmam/	
+sormaya	B2	/soɾmaja/	
+soru	A2	/soɾu/	question
+sorular	B1	/soɾulaɾ/	nominative plural of soru
+sorum	B1	/soɾum/	responsibility
+sorumlu	B1	[soɾumɫu]	responsible
+sorumluluk	B2	[soɾumɫuɫuk]	responsibility
+sorumlusu	B2	/soɾumlusu/	
+sorun	A1	/soɾun/	problem, difficulty, issue
+sorunlar	B2	/soɾunlaɾ/	nominative plural of sorun
+sorunu	A2	/soɾunu/	definite singular accusative of sorun
+sorunum	B1	/soɾunum/	
+sorunumuz	B1	/soɾunumuz/	
+sorunun	A2	/soɾunun/	
+sorusu	B2	/soɾusu/	
+soruya	B2	/soɾuja/	
+soruyor	B2	/soɾujoɾ/	
+soruyorsun	B2	/soɾujoɾsun/	
+soruyorum	B1	/soɾujoɾum/	
+soruyu	B2	/soɾuju/	
+sosyal	B1	/sos.jæl/	social (relating to society)
+soygun	B2	/sojɡun/	robbery, theft, heist
+spencer	B2	/spendʒeɾ/	
+spor	B1	/spoɾ/	
+stan	B1	/stan/	
+standart	B2	/standaɾt/	
+stanley	B2	/stanlej/	
+star	B2	/staɾ/	
+stark	B2	/staɾk/	
+stefan	B2	/stefan/	
+stephen	B2	/stephen/	
+steve	A2	/steve/	
+steven	B2	/steven/	
+stone	B2	/stone/	
+stres	B2	/stɾes/	
+stuart	B2	/stuaɾt/	
+su	A1	/su/	
+subay	B2	/subaj/	
+suda	B2	/suda/	
+sudan	B2	/sudan/	
+sue	B2	/sue/	
+sun	B2	/sun/	
+surat	B2	/suɾat/	
+sus	B1	/sus/	Used to show agreement, that the addressee need not say any more
+susan	B1	/susan/	
+susun	B2	/susun/	
+suya	B1	/suja/	
+suyu	B1	/suju/	
+suyun	B1	/sujun/	
+suç	A2	/sutʃ/	
+suçlama	B2	/sutʃlama/	
+suçlu	A2	/sutʃlu/	
+suçluluk	B2	/sutʃluluk/	
+suçu	B1	/sutʃu/	
+suçum	B1	/sutʃum/	
+suçun	B1	/sutʃun/	
+sydney	B2	/sjdnej/	
+sör	B2	/søɾ/	
+söyle	A1	/søjle/	second-person singular imperative of söylemek
+söyledi	A1	/søjledi/	
+söyledikleri	B2	/søjledikleɾi/	
+söylediklerimi	B2	/søjledikleɾimi/	
+söylediklerini	B2	/søjledikleɾini/	
+söylediler	B1	/søjledileɾ/	
+söyledim	A1	/søjledim/	
+söyledin	A2	/søjledin/	
+söylediniz	B2	/søjlediniz/	
+söyleme	A2	/søjleme/	verbal noun of söylemek
+söylemeden	B2	/søjlemeden/	
+söylemedi	B1	/søjlemedi/	
+söylemedim	B1	/søjlemedim/	
+söylemedin	B1	/søjlemedin/	
+söylemek	A1	/søjlemek/	to say, to tell
+söylemekten	B2	/søjlemekten/	
+söylemelisin	B2	/søjlemelisin/	
+söylemeliyim	B1	/søjlemelijim/	
+söylemem	A2	/søjlemem/	
+söylememi	B2	/søjlememi/	
+söylemen	B2	/søjlemen/	
+söylemeni	B2	/søjlemeni/	
+söylemesi	B2	/søjlemesi/	
+söylemeye	B1	/søjlemeje/	
+söylemeyi	B1	/søjlemeji/	
+söylemiyor	B2	/søjlemijoɾ/	
+söylemiyorsun	B2	/søjlemijoɾsun/	
+söylemiyorum	B2	/søjlemijoɾum/	
+söylendi	B2	/søjlendi/	
+söyler	A2	/søjleɾ/	
+söylerdi	B2	/søjleɾdi/	
+söylerim	B1	/søjleɾim/	
+söylerken	B2	/søjleɾken/	
+söylerler	B2	/søjleɾleɾ/	third-person plural indicative aorist of söylemek
+söylersem	B2	/søjleɾsem/	
+söylersen	B2	/søjleɾsen/	
+söylersin	B2	/søjleɾsin/	
+söylesem	B2	/søjlesem/	
+söylesene	B1	/søjlesene/	
+söyleyebilir	B1	/søjlejebiliɾ/	
+söyleyebilirim	B1	/søjlejebiliɾim/	
+söyleyebilirsin	B2	/søjlejebiliɾsin/	
+söyleyecek	A2	/søjlejedʒek/	
+söyleyeceksin	B2	/søjlejedʒeksin/	
+söyleyemem	B1	/søjlejemem/	
+söyleyen	B1	/søjlejen/	
+söyleyeyim	A2	/søjlejejim/	
+söyleyin	A2	/søjlejin/	
+söyleyip	B2	/søjlejip/	
+söylüyor	A1	/søjlyjoɾ/	
+söylüyordu	B2	/søjlyjoɾdu/	
+söylüyorlar	B1	/søjlyjoɾlaɾ/	
+söylüyorsun	A2	/søjlyjoɾsun/	
+söylüyorsunuz	B2	/søjlyjoɾsunuz/	
+söylüyorum	A2	/søjlyjoɾum/	
+söz	A1	/søz/	
+sözde	B2	/sœzˈde/	
+sözler	B2	/søzleɾ/	nominative plural of söz
+sözleri	B2	/søzleɾi/	definite accusative plural of söz
+sözü	B1	/søzy/	definite singular accusative of söz
+sözümü	B2	/søzymy/	
+sözünü	B2	/søzyny/	
+süper	A2	/sypeɾ/	
+sür	B2	/syɾ/	
+sürdü	B1	/syɾdy/	
+süre	A1	/syɾe/	
+sürece	A2	/syɾedʒe/	
+sürecek	B1	/syɾedʒek/	
+sürede	B1	/syɾede/	
+süredir	A2	/syɾediɾ/	
+sürekli	A2	/syɾekli/	
+süren	B2	/syɾen/	
+sürer	B1	/syɾeɾ/	
+sürmez	B2	/syɾmez/	
+sürpriz	A2	/syɾpɾiz/	surprise
+sürtük	B1	/syɾtyk/	slut, bitch
+sürü	A2	/syɾy/	
+sürücü	B2	/syɾydʒy/	
+sürüyor	B2	/syɾyjoɾ/	
+süt	B1	/syt/	
+ta	A2	/ta/	Used with postpositions like dek, değin, kadar, beri etc. to emphasize the beginning or the end of a thing with regards to time or distance.
+tabi	A1	/tabi/	
+tabii	A1	/tabii/	
+tabiki	B2	/tabiki/	
+taciz	B2	/tadʒiz/	
+tae	B2	/tae/	
+tahliye	B1	/tahlije/	
+tahmin	A2	/tahmin/	
+tahrik	B2	/tahɾik/	An act of arousing sexual desire; excitation, stimulation.
+tahta	B2	/tahta/	board
+tak	B1	/tak/	arch
+takas	B2	/takas/	trade, barter, swap
+takdim	B2	/takdim/	
+takdir	B1	/takdiɾ/	
+takdirde	B2	/takdiɾde/	
+taki	B1	/taki/	
+takip	A1	/takip/	follow-up
+taklit	B2	/tak.lit/	counterfeit
+takma	B1	/takma/	verbal noun of takmak
+taksi	B1	/taksi/	taxi
+talep	B1	/tɑˈlep/	demand
+tam	A1	/tam/	exactly
+tamam	A1	/tɑˈmɑm/	complete, without defects
+tamamen	A1	/tamamen/	completely, fully
+tamir	B1	/tamiɾ/	
+tan	A2	/tan/	
+tane	A1	/tane/	
+tanesi	B1	/tanesi/	
+tanesini	B2	/tanesini/	
+tara	B2	/taɾa/	
+taraf	B1	/taɾaf/	
+tarafa	A2	/taɾafa/	
+tarafta	A2	/taɾafta/	
+taraftan	A2	/taɾaftan/	
+tarif	B2	/taɾif/	
+tarih	B1	/taɾih/	
+tarihi	B1	/taɾihi/	
+tarz	B1	/taɾz/	
+tatil	B1	/tatil/	
+tatile	B2	/tatile/	
+tatmin	B1	/tatmin/	
+tavan	B2	/tavan/	
+tavsiye	B1	/tavsije/	recommendation
+tavuk	B1	/tavuk/	
+taylor	B1	/tajloɾ/	
+taze	B1	/taze/	
+te	A2	/te/	The name of the Latin script letter T/t.
+tebrik	B1	/tebɾik/	
+tebrikler	A2	/tebɾikleɾ/	
+tecavüz	B1	/tedʒavyz/	
+ted	B1	/ted/	
+tedavi	A2	/tedavi/	
+tedavisi	B2	/tedavisi/	
+teddy	B2	/teddj/	
+tehdit	A2	/tehdit/	
+tehlike	B1	/tehlike/	
+tehlikede	B1	/tehlikede/	
+tehlikeli	A2	/tehlikeli/	
+tehlikeye	B1	/tehlikeje/	
+tek	A1	/tek/	
+teker	B2	/tekeɾ/	
+tekerlekli	B2	/tekeɾlekli/	
+teki	A2	/teki/	
+tekisin	B2	/tekisin/	
+teklif	A2	/tec.lif/	
+teklifi	B2	/teklifi/	
+tekne	B2	/tec.ne/	trough
+teknik	B1	/teknik/	technical
+teknoloji	B2	/teknoloˈʒi/	technology
+tekrar	A1	/tekɾaɾ/	again
+tekrardan	B2	/tekɾaɾdan/	
+teksas	B2	/teksas/	
+telafi	B2	/telafi/	
+telefon	A2	/telefon/	
+telefona	B2	/telefona/	
+telefonda	B1	/telefonda/	
+telefonla	B2	/telefonla/	
+telefonu	A2	/telefonu/	
+telefonum	B2	/telefonum/	
+telefonumu	B2	/telefonumu/	
+telefonun	B2	/telefonun/	
+telefonunu	B1	/telefonunu/	
+televizyon	B1	/televizjon/	television
+televizyonda	B2	/televizjonda/	
+telsiz	B2	/telˈsiz/	wireless
+temas	B2	/temas/	contact
+temel	B1	/temel/	fundament, basics
+temin	B1	/temin/	rendering safe
+temiz	A2	/te.miz/	clean
+temizle	B2	/temizle/	
+temizlemek	B2	/temizlemek/	to clean
+temizlik	B2	/temizlik/	cleanliness
+temmuz	B2	/temmuz/	
+temsil	B1	/temsil/	
+ten	A2	/ten/	skin
+tenis	B2	/tenis/	
+tepki	B1	/tepki/	
+tercih	A2	/teɾdʒih/	
+tereddüt	B2	/teɾeddyt/	
+terfi	B2	/teɾfi/	
+terk	A2	/teɾk/	
+terry	B1	/teɾɾj/	
+ters	B1	/teɾs/	
+tersi	B2	/teɾsi/	
+tersine	B2	/teɾsine/	
+terörist	B2	/teɾøɾist/	
+tesadüf	B1	/tesadyf/	coincidence, chance, accident
+teslim	A2	/teslim/	
+tespit	B1	/tespit/	
+tess	B2	/tess/	
+test	A2	/test/	
+testi	B1	/testi/	
+teyze	B1	/tejze/	
+that	B2	/that/	
+the	A2	/the/	
+thomas	B1	/thomas/	
+ticaret	B2	/tidʒaɾet/	trade, commerce, business
+tim	B1	/tim/	
+times	B2	/times/	
+tina	B2	/tina/	
+tip	B1	/tip/	
+tipi	B2	/tipi/	
+tipik	B2	/tipik/	
+tiyatro	B2	/tijatɾo/	
+to	B1	/to/	
+toby	B2	/tobj/	
+todd	B2	/todd/	
+tokyo	B2	/tokjo/	
+tom	A2	/tom/	
+tommy	A2	/tommj/	
+ton	B2	/ton/	tone (all senses)
+tony	A2	/tonj/	
+top	B1	/top/	
+topla	B1	/topla/	
+toplam	B2	/toplam/	
+toplamak	B2	/toplamak/	
+toplu	B2	/toplu/	
+toplum	B2	/toplum/	society
+toprak	B1	/topˈɾɑk/	earth, soil
+topu	B1	/topu/	definite singular accusative of top
+toz	B1	/toz/	
+tracy	B2	/tɾadʒj/	
+trafik	B1	/tɾafik/	
+trajik	B2	/tɾaʒik/	
+transfer	B2	/tɾansfeɾ/	
+travis	B2	/tɾavis/	
+travma	B2	/tɾavma/	
+tren	B1	/tɾen/	
+trene	B2	[tɾeˈne]	dative singular of tren
+treni	B2	[tɾeˈni]	inflection of tren: definite accusative singular third-person singular single-possession possessive
+troy	B2	/tɾoj/	
+tucker	B2	/tudʒkeɾ/	
+tuhaf	A2	/tuhaf/	strange (not normal)
+tur	B1	/tuɾ/	tour, a journey through a building, estate, country etc.
+turner	B2	/tuɾneɾ/	
+tut	A2	/tut/	second-person singular imperative of tutmak
+tutacak	B2	/tu.taˈdʒak/	potholder
+tutan	B2	/tutan/	
+tutar	B2	/tutaɾ/	total
+tutmak	B1	/tutmak/	to hold; to take hold of; to grip; to grab
+tutmaya	B2	/tutmaja/	
+tuttu	B2	/tuttu/	
+tuttum	B1	/tuttum/	
+tutuklama	B2	/tutuklama/	
+tutun	B1	/tutun/	
+tutup	B2	/tutup/	
+tutuyor	B1	/tutujoɾ/	
+tutuyorum	B2	/tutujoɾum/	
+tuvalet	B1	/tuvalet/	
+tuvalete	B1	/tuvalete/	
+tuz	B2	/tuz/	
+tuzak	B1	/tuzak/	
+tv	B1	/tv/	
+twitter	B2	/twitteɾ/	
+tyler	B1	/tjleɾ/	
+töreni	B2	/tøɾeni/	
+tüfek	B2	/ty.fɛc/	rifle
+tüm	A1	/tym/	entire, complete
+tür	A2	/tyɾ/	kind, variety
+türden	B2	/tyɾden/	
+türlü	A2	/tyɾˈly/	varied, various, assorted, miscellaneous
+türü	B2	/tyˈɾy/	accusative singular of tür
+ucu	B2	/udʒu/	
+ucube	B2	/udʒube/	
+ucunda	B2	/udʒunda/	
+ucuz	B1	/udʒuz/	
+ufak	A2	/ufak/	
+uh	B1	/uh/	
+ulan	B2	/ulan/	
+ulu	B2	/ulu/	elder
+ulusal	B1	/ulusal/	
+um	B1	/um/	
+umrumda	B1	/umɾumda/	
+umrunda	B2	/umɾunda/	
+umurumda	A2	/umuɾumda/	
+umurunda	B1	/umuɾunda/	
+umut	B1	/umut/	
+umutsuz	B2	/umutsuz/	
+umuyordum	B2	/umujoɾdum/	
+umuyorum	B1	/umujoɾum/	
+un	A1	/un/	flour, powder obtained by grinding or milling cereal grains and used to bake bread, cakes, and pastry
+unut	A2	/unut/	
+unutma	A2	/unutma/	
+unutmak	B2	/unutmak/	
+unuttum	B1	/unuttum/	
+unuttun	B1	/unuttun/	
+uslu	B2	/uslu/	
+usta	B1	/usta/	
+utanç	B1	/utantʃ/	
+uyan	B1	/ujan/	
+uyar	B2	/ujaɾ/	
+uydu	B2	/ujdu/	
+uygun	A2	/ujɡun/	
+uygunsuz	B2	/ujɡunsuz/	
+uyku	B1	/ujku/	
+uykuya	B2	/ujkuja/	
+uyu	B2	/uju/	
+uyum	B2	/ujum/	
+uyumak	B2	/ujumak/	
+uyumaya	B2	/ujumaja/	
+uyumlu	B2	/ujumlu/	
+uyurken	B2	/ujuɾken/	
+uyuyor	B1	/ujujoɾ/	
+uzak	A1	/uzak/	
+uzaklara	B2	/uzaklaɾa/	
+uzakta	B1	/uzakta/	
+uzaktan	B2	/uzaktan/	
+uzay	B1	/uzaj/	
+uzman	B2	/uzman/	expert, specialist, professional
+uzun	A1	/uzun/	
+uçak	B1	/utʃak/	
+uçakta	B2	/utʃakta/	
+uçan	B2	/utʃan/	
+vaftiz	B2	/vaftiz/	
+vakit	A2	/vakit/	
+vakti	A2	/vakti/	
+vaktim	B1	/vaktim/	
+vaktimiz	B1	/vaktimiz/	
+vaktin	B2	/vaktin/	
+vaktinde	B2	/vaktinde/	
+vali	B2	/vaː.li/	governor
+vampir	B1	[βampíɾ]	vampire
+van	B1	/van/	
+vanessa	B2	/vanessa/	
+var	A1	/vaɾ/	there is, there are (not a verb)
+varken	B1	/vaɾken/	
+varsa	A2	/vaɾsa/	
+vay	A1	/vaj/	
+vazgeç	B2	/vazɡetʃ/	
+ve	A1	/ve/	The name of the Latin script letter V/v.
+veda	B1	/veˈdɑː/	farewell, goodbye
+vegas	B1	/veɡas/	
+ver	A1	/veɾ/	second-person singular imperative of vermek
+verdi	A2	/veɾdi/	third-person singular indicative simple past of vermek
+verdik	B1	/veɾdik/	
+verdiler	B1	/veɾdileɾ/	
+verdim	A2	/veɾdim/	
+verdin	A2	/veɾdin/	
+verdiniz	B2	/veɾdiniz/	
+verebilir	B1	/veɾebiliɾ/	
+verebilirim	B1	/veɾebiliɾim/	
+verecek	A2	/veɾedʒek/	third-person singular indicative future of vermek
+vereceksin	B1	/veɾedʒeksin/	second-person singular indicative future of vermek
+verelim	B1	/veɾelim/	
+veremem	B1	/veɾemem/	
+veremeyiz	B2	/veɾemejiz/	
+veren	B1	/veɾen/	imperfect participle of vermek
+vereyim	B1	/veɾejim/	
+vergi	B2	/veɾɡi/	tax
+veri	B2	/veɾi/	data
+verici	A2	/veɾidʒi/	
+verildi	B1	/veɾildi/	
+verilen	B2	/veɾilen/	
+verin	A2	/veɾin/	
+verip	B1	/veɾip/	
+verir	A2	/veɾiɾ/	
+veririm	A2	/veɾiɾim/	
+veririz	B2	/veɾiɾiz/	
+verirsen	B1	/veɾiɾsen/	
+verirseniz	B2	/veɾiɾseniz/	
+verirsin	B2	/veɾiɾsin/	
+veriyor	A2	/veɾijoɾ/	
+veriyorlar	B2	/veɾijoɾlaɾ/	
+veriyorsun	B1	/veɾijoɾsun/	
+veriyorum	A2	/veɾijoɾum/	
+veriyoruz	B2	/veɾijoɾuz/	
+verme	A2	/veɾme/	
+vermeden	B2	/veɾmeden/	
+vermedi	B1	/veɾmedi/	
+vermedim	B2	/veɾmedim/	
+vermedin	B2	/veɾmedin/	
+vermek	A2	/veɾmek/	
+vermelisin	B2	/veɾmelisin/	
+vermeliyiz	B2	/veɾmelijiz/	
+vermem	B1	/veɾmem/	
+vermemi	B2	/veɾmemi/	
+vermen	B2	/veɾmen/	
+vermeni	B2	/veɾmeni/	
+vermesi	B2	/veɾmesi/	
+vermeye	B1	/veɾmeje/	
+vermeyecek	B2	/veɾmejedʒek/	
+vermeyi	B2	/veɾmeji/	
+vermeyin	B2	/veɾmejin/	
+vermez	B2	/veɾmez/	
+vermiyor	B1	/veɾmijoɾ/	
+vermiyorsun	B2	/veɾmijoɾsun/	
+veronica	B2	/veɾonidʒa/	
+versene	B2	/veɾsene/	
+versin	B2	/veɾsin/	
+veya	A1	/veja/	
+vic	B2	/vidʒ/	
+victor	B1	/vidʒtoɾ/	
+victoria	B2	/vidʒtoɾia/	
+video	B1	/video/	
+vietnam	B2	/vietnam/	
+vince	B1	/vindʒe/	
+vincent	B1	/vindʒent/	
+virginia	B2	/viɾɡinia/	
+virüs	B2	/viˈɾys/	
+viski	B1	/viski/	whiskey/whisky
+von	B2	/von/	
+votka	B2	/votka/	
+vur	B1	/vuɾ/	
+vurdu	B1	/vuɾdu/	
+vurdum	B2	/vuɾdum/	
+vurdun	B2	/vuɾdun/	
+vurma	B2	/vuɾma/	
+vurmak	B2	/vuɾˈmɑk/	
+vuruldu	B2	/vuɾuldu/	
+vücudu	B2	/vydʒudu/	
+vücudun	B2	/vydʒudun/	
+vücut	B1	/vydʒut/	
+wade	B2	/wade/	
+walker	B2	/walkeɾ/	
+wallace	B2	/walladʒe/	
+walt	B2	/walt/	
+walter	B1	/walteɾ/	
+warren	B2	/waɾɾen/	
+washington	B1	/washinɡton/	
+watson	B2	/watson/	
+wayne	B2	/wajne/	
+we	B2	/we/	
+wendy	B2	/wendj/	
+west	B2	/west/	
+white	B2	/white/	
+whoa	B2	/whoa/	
+will	A2	/will/	
+william	B1	/william/	
+williams	B2	/williams/	
+willie	B2	/willie/	
+wilson	B2	/wilson/	
+won	B2	/won/	
+woo	B2	/woo/	
+wow	B2	/wow/	
+ya	A1	/ja/	
+yada	A2	/jada/	
+yahu	B1	/jahu/	
+yahudi	B1	/jahudi/	
+yakala	B1	/jakala/	
+yakalamak	B1	/jakalamak/	
+yalan	A1	/jalan/	
+yan	B1	/jan/	
+yana	B1	/jana/	
+yanan	B2	/janan/	
+yandan	B2	/jandan/	
+yang	B2	/janɡ/	
+yani	A1	/jani/	
+yap	A1	/jap/	
+yapabilecek	B2	/japabiledʒek/	
+yapabilir	A2	/japabiliɾ/	
+yapabilirim	A2	/japabiliɾim/	
+yapabiliriz	B1	/japabiliɾiz/	
+yapabilirsin	A2	/japabiliɾsin/	
+yapacak	A2	/japadʒak/	
+yapacaklar	B2	/japadʒaklaɾ/	
+yapamam	A2	/japamam/	
+yapamaz	B1	/japamaz/	
+yapan	A2	/japan/	
+yapar	A2	/japaɾ/	
+yaparak	B2	/japaɾak/	
+yaparken	B1	/japaɾken/	
+yaparlar	B2	/japaɾlaɾ/	
+yaparsam	B2	/japaɾsam/	
+yaparsan	B1	/japaɾsan/	
+yapma	A1	/japma/	
+yapmadan	B2	/japmadan/	
+yapmak	A1	/japmak/	
+yapmaktan	B2	/japmaktan/	
+yapmam	A2	/japmam/	
+yapmama	B2	/japmama/	
+yapman	A2	/japman/	
+yapmana	B2	/japmana/	
+yapmaya	A2	/japmaja/	
+yapmaz	B1	/japmaz/	
+yara	B1	[jɑɾɑ]	
+yaramaz	A2	/jaɾamaz/	
+yarar	B1	/jaɾaɾ/	
+yaratmak	B2	/jaɾatmak/	
+yarayabilir	B2	/jaɾajabiliɾ/	
+yarayacak	B2	/jaɾajadʒak/	
+yasa	B2	/jasa/	
+yasak	B1	/jasak/	forbidden, prohibited
+yasal	B1	/jasal/	lawful, legal
+yat	B1	/jat/	
+yatak	A2	/jatak/	
+yatakta	B1	/jatakta/	
+yatan	B2	/jatan/	
+yatmak	B2	/jatmak/	
+yavru	B2	/javɾu/	
+yavrum	B2	/javɾum/	
+yaz	A2	/jaz/	
+yazan	B2	/jazan/	
+yazar	B1	/jazaɾ/	
+yazmak	B2	/jazmak/	
+ye	A1	/je/	
+yeah	B2	/jeah/	
+yedek	B2	/jedek/	
+yedi	A2	/je.di/	
+yedim	B2	/jedim/	
+yedin	B1	/jedin/	
+yem	B2	/ˈjem/	feed, fodder
+yeme	B2	/jeme/	verbal noun of yemek
+yemek	A1	/jemek/	
+yemekler	B2	/jemekleɾ/	
+yemekleri	B2	/jemekleɾi/	
+yemekte	B2	/jemekte/	
+yemekten	B2	/jemekten/	
+yemeye	B2	/jemeje/	
+yemin	A2	/jeˈmin/	oath
+yeni	A1	/jeni/	new
+yeniden	A1	/jeniden/	anew
+yepyeni	B2	/jepjeni/	brand new
+yer	A1	/jeɾ/	place, location
+yerde	A1	/jeɾde/	locative singular of yer
+yerden	A2	/jeɾden/	ablative singular of yer
+yere	A1	/jeɾe/	
+yerel	B1	/jeɾel/	
+yeri	A2	/jeɾi/	
+yerim	B1	/jeɾim/	
+yerime	B2	/jeɾime/	
+yerin	B1	/jeɾin/	
+yerinde	A2	/jeɾinde/	
+yerinden	B1	/jeɾinden/	
+yerine	A1	/jeɾine/	
+yerini	A2	/jeɾini/	
+yerle	B2	/jeɾle/	
+yerler	B2	/jeɾleɾ/	
+yerlerde	B1	/jeɾleɾde/	
+yerlere	B1	/jeɾleɾe/	
+yerleri	B2	/jeɾleɾi/	
+yerli	B2	/jeɾli/	
+yetecek	B2	/jetedʒek/	
+yetenek	B2	/jetenek/	
+yetenekli	B1	/jetenekli/	
+yeter	A1	/jeteɾ/	
+yeteri	B1	/jeteɾi/	
+yeterince	A2	/jeteɾindʒe/	
+yeterli	A2	/jeteɾli/	
+yetersiz	B2	/jeteɾsiz/	
+yetki	B2	/jetki/	
+yetkili	B2	/jetkili/	
+yetmez	B2	/jetmez/	
+yetti	B2	/jetti/	
+yi	A1	/ji/	
+yine	A1	/jine/	
+yirmi	B1	/jiɾmi/	
+yiyecek	A2	/jijedʒek/	
+yiyelim	B2	/jijelim/	
+yiyen	B2	/jijen/	
+yiyip	B2	/jijip/	
+yiyor	B2	/jijoɾ/	
+yiyorsun	B2	/jijoɾsun/	
+yla	A2	/jla/	
+yle	A2	/jle/	
+yo	A2	/jo/	
+yok	A1	/ˈjok/	
+yokken	B1	/jokken/	
+yoksa	A1	/joksa/	
+yoktu	A1	/joktu/	
+yoktur	A2	/joktuɾ/	
+yokum	B2	/jokum/	
+yol	A1	/jol/	
+yola	A2	/jola/	
+yolcu	B2	/joldʒu/	
+yolculuk	B1	/joldʒuluk/	
+yolda	A2	/jolda/	
+yoldan	A2	/joldan/	
+yolla	B2	/jolla/	
+yollar	B2	/jollaɾ/	
+yolu	A1	/jolu/	
+yolumdan	B2	/jolumdan/	
+yolun	B1	/jolun/	
+yoluna	A2	/joluna/	
+yolunda	A2	/jolunda/	
+yolunu	A2	/jolunu/	
+yoo	B2	/joo/	
+yorgun	B1	/joɾɡun/	
+yorgunum	B2	/joɾɡunum/	
+york	A2	/joɾk/	
+yoruldum	B2	/joɾuldum/	
+yorum	B2	/joɾum/	
+you	B1	/jou/	
+young	B2	/jounɡ/	
+yu	A2	/ju/	
+yumruk	B1	/jumɾuk/	
+yumurta	B1	/jumuɾta/	
+yön	B2	/jøn/	
+yönde	B2	/jønde/	
+yönden	B2	/jønden/	
+yöne	B2	/jøne/	
+yönetici	B2	/jønetidʒi/	executive, director, manager
+yönetim	B2	/jønetim/	
+yönetmen	B2	/jønetmen/	
+yöntem	B2	/jøntem/	
+yönünde	B2	/jønynde/	
+yüce	A2	/jydʒe/	sublime, supreme, lofty
+yük	B2	/jyc/	load
+yüksek	A2	/jyksek/	
+yürü	A2	/jyɾy/	
+yürümek	B2	/jyɾymek/	
+yürümeye	B2	/jyɾymeje/	
+yürüyün	B1	/jyɾyjyn/	
+yüz	A2	/jyz/	hundred
+yüzde	B1	/jyzde/	percent
+yüzden	A1	/jyzden/	
+yüze	B2	/jyze/	
+yüzlerce	B1	/jyzleɾdʒe/	
+yüzme	B2	/jyzme/	
+yüzü	B1	/jyzy/	
+yüzük	B2	/jyzyk/	
+yüzümden	B2	/jyzymden/	
+yüzüme	B1	/jyzyme/	
+yüzün	B2	/jyzyn/	
+yüzünde	B2	/jyzynde/	
+yüzünden	A1	/jyzynden/	
+yüzüne	B1	/jyzyne/	
+yüzünü	B1	/jyzyny/	
+zach	B2	/zadʒh/	
+zack	B2	/zadʒk/	
+zafer	B1	/za.fɛɾ/	victory, triumph, win
+zahmet	B2	/zahmet/	trouble, inconvenience, struggle, both
+zalim	B2	/zalim/	cruel, brutal
+zaman	A1	/zaman/	time (progression into the future with the passing of present and past events)
+zamana	A2	/zamana/	
+zamanda	A2	/zamanda/	
+zamandan	B1	/zamandan/	
+zamanki	B1	/zamanki/	
+zamankinden	B2	/zamankinden/	
+zamanla	B2	/zaˈman.ɫa/	in time, over time, as time goes by
+zamanlama	B2	/zamanlama/	verbal noun of zamanlamak: timing
+zamanlar	A2	/zamanlaɾ/	nominative plural of zaman
+zamanlarda	A2	/zamanlaɾda/	
+zar	B2	/zaɾ/	
+zarar	A2	/zaɾaɾ/	
+zaten	A1	/zaten/	
+zehir	B2	/zehiɾ/	
+zehirli	B2	/zehiɾli/	
+zeki	A2	/zeki/	
+zekice	B2	/zekidʒe/	
+zenci	B1	/zenˈdʒi/	black person of African descent, Negro
+zengin	A2	/zenɡin/	rich, wealthy
+zevk	B1	/zevk/	pleasure
+zeyna	B2	/zejna/	
+ziyaret	A2	/zijaɾet/	
+ziyarete	B2	/zijaɾete/	
+zoe	B2	/zoe/	
+zor	A1	/zoɾ/	
+zordu	B2	/zoɾdu/	
+zordur	B2	/zoɾduɾ/	
+zorla	B1	/zoɾla/	
+zorlama	B2	/zoɾlama/	
+zorlu	B2	/zoɾˈɫu/	
+zorluk	B2	[zoɾɫuk]	hardness, difficultness
+zorunda	A1	/zoɾunda/	forced, obliged
+çaba	B2	/tʃaba/	
+çabucak	B2	/tʃabudʒak/	
+çabuk	A1	/tʃabuk/	
+çal	B2	/tʃal/	
+çalan	B2	/tʃalan/	
+çalar	B2	/tʃalaɾ/	
+çalmak	B2	/t͡ʃɑɫˈmɑk/	to steal
+çalmaya	B2	/tʃalmaja/	
+çamur	B2	/tʃamuɾ/	mud
+çanta	B2	/tʃanta/	bag
+çaresine	B2	/tʃaɾesine/	
+çaresiz	B2	/tʃaɾesiz/	desperate, helpless
+çatlak	B2	[tʃɑtˈɫɑk]	split, slit, cracked, fissured
+çay	A2	/ˈt͡ʃaj/	tea (plant)
+çek	A2	/tʃek/	check, cheque
+çekecek	B2	/tʃekeˈdʒec/	shoehorn
+çeken	B2	/tʃeken/	
+çeker	B2	[t͡ʃɛˈcɛɾ]	third-person singular indicative aorist of çekmek
+çeki	B2	/tʃeki/	
+çekici	B1	/tʃekidʒi/	attractive, hot
+çekil	A2	/tʃekil/	
+çekilin	A2	/tʃekilin/	
+çekim	B1	/tʃekim/	the act of pulling
+çekin	B2	/tʃekin/	
+çekip	B1	/tʃekip/	
+çekiyor	B1	/tʃekijoɾ/	
+çekiyorum	B2	/tʃekijoɾum/	
+çekme	B2	/tʃekme/	
+çekmek	B1	/tʃekmek/	to pull
+çekmeye	B2	/tʃekmeje/	
+çekti	B1	/tʃekti/	
+çektim	B2	/tʃektim/	
+çektin	B2	/tʃektin/	
+çelik	B2	/tʃe.lic/	steel
+çeneni	A2	/tʃeneni/	
+çete	B2	/tʃete/	armed band (of irregulars, partisans, guerrillas, bandits, brigands)
+çevir	B2	/tʃeviɾ/	
+çeviren	B1	/tʃeviɾen/	
+çeviri	A2	/tʃeviɾi/	translation (act of translating between languages)
+çevre	B2	[t͡ʃevɾɛ]	environment
+çift	A2	[tʃift]	pair
+çifte	B2	/tʃifte/	dative singular of çift
+çiftlik	B2	/tʃiftlik/	farm
+çikolata	B1	/t͡ʃi.ko.ˈɫa.ta/	chocolate
+çin	B1	/tʃin/	
+çinli	B2	/tʃinli/	
+çirkin	B1	/tʃiɾkin/	ugly
+çizgi	B1	/tʃizɡi/	line; a path through two or more points; a continuous mark, including as made by a pen; any path, especially straight.
+çiçek	B1	/t͡ʃiˈt͡ʃec/	flower
+çiçekler	B2	/tʃitʃekleɾ/	nominative plural of çiçek
+çiçekleri	B2	/tʃitʃekleɾi/	definite accusative plural of çiçek
+çocuk	A1	/tʃodʒuk/	child
+çocukken	B1	/tʃodʒukken/	
+çocukla	B2	/tʃodʒukla/	
+çocuklar	A1	/tʃo.dʒukˈlaɾ/	nominative plural of çocuk
+çocuklara	B1	/tʃodʒuklaɾa/	dative plural of çocuk
+çocuklardan	B2	[t͡ʃoˈd͡ʒuklaɾˈdan]	ablative plural of çocuk
+çocuklarla	B1	/tʃodʒuklaɾla/	
+çocuksun	B2	/tʃodʒuksun/	
+çok	A1	[tʃɔk]	much, many, plenty, a lot
+çoktan	A2	/tʃoktan/	a long time ago
+çorba	B2	/tʃoɾba/	soup
+çök	B2	/tʃøk/	
+çöp	B1	[tʃœp]	A small thin branch of a bush or tree; a small straw-thin stick.
+çöpe	B2	/tʃøpe/	
+çörek	B2	/t͡ʃø.ˈɾec/	pastry, especially a kind of sweetened, flat bread or loaf, a sort of bun
+çözmek	B2	/t͡ʃœzˈmec/	to untie, unfasten, unbutton
+çözüm	B1	/tʃøzym/	solution
+çünkü	A1	/tʃyɲ.cy/	because
+öbür	B1	/ø.byɾ/	other
+ödeme	B1	/ødeme/	
+ödemek	B2	/ødemek/	to pay (give money in exchange for goods or services)
+öderim	B2	/ødeɾim/	
+ödeyecek	B2	/ødejedʒek/	
+ödül	B1	/ø.dyl/	prize, reward
+ödülü	B2	/ødyly/	
+ödünç	B1	/ødyntʃ/	That which is given or taken with the condition that it will be returned, any thing borrowed or loaned.
+öfke	B2	/øfke/	anger
+öfkeli	B2	/øf.ce.li/	furious, angry, enraged
+öldü	A1	/øldy/	third-person singular indicative simple past of ölmek
+öldükten	B2	/øldykten/	
+öldün	B2	/øldyn/	
+öldür	B1	/øldyɾ/	
+öldürdü	A2	/øldyɾdy/	
+öldürdüler	B2	/øldyɾdyleɾ/	
+öldürdüm	B1	/øldyɾdym/	
+öldürdün	B1	/øldyɾdyn/	
+öldürecek	B1	/øldyɾedʒek/	
+öldürecekler	B2	/øldyɾedʒekleɾ/	
+öldüren	B1	/øldyɾen/	
+öldürme	B2	/øldyɾme/	verbal noun of öldürmek
+öldürmedim	B2	/øldyɾmedim/	
+öldürmek	A2	/øldyɾmek/	to kill, to murder
+öldürmeye	A2	/øldyɾmeje/	
+öldürmeyi	B2	/øldyɾmeji/	
+öldürüldü	B1	/øldyɾyldy/	
+öldürün	B2	/øldyɾyn/	
+öldürüp	B2	/øldyɾyp/	
+öldürür	B1	/øldyɾyɾ/	third-person singular indicative aorist of öldürmek
+öldürürüm	B1	/øldyɾyɾym/	first-person singular present simple of öldürmek
+öldürüyor	B2	/øldyɾyjoɾ/	
+ölecek	B1	/øledʒek/	
+öleceksin	B2	/øledʒeksin/	
+ölen	B1	/ølen/	imperfect participle of ölmek
+ölene	B2	/ølene/	
+ölmeden	B1	/ølmeden/	
+ölmedi	B2	/ølmedi/	
+ölmek	B1	a=Konya,Diyarbakır	to die
+ölmesi	B2	/ølmesi/	
+ölmesini	B2	/ølmesini/	
+ölmeyi	B2	/ølmeji/	
+ölü	A2	/øly/	dead
+ölüm	A2	/øˈlym/	death
+ölümcül	B1	/ølymˈd͡ʒyl/	causing death; deadly, lethal, fatal, terminal
+ölümden	B2	/ølymden/	first-person singular simple present possessive ablative of ölü
+ölüme	B2	/ølyme/	first-person singular possessive dative singular of ölü
+ölümü	B1	/ølymy/	first-person singular simple present possessive accusative of ölü
+ölümün	B2	/ølymyn/	first-person singular simple present possessive genitive of ölü
+ölümünden	B2	/ølymynden/	
+ölümüne	B2	/ølymyne/	
+ölümünü	B2	/ølymyny/	
+ölür	B1	/ølyɾ/	third-person singular indicative aorist of ölmek
+ölürsün	B2	/ølyɾsyn/	
+ölüyor	B1	/ølyjoɾ/	
+ölüyorum	B2	/ølyjoɾum/	
+ömür	B2	/ømyɾ/	
+ön	A2	/øn/	
+önce	A1	/øndʒe/	
+önceden	A2	/øndʒeden/	
+önceki	A2	/øndʒeki/	
+öncelikle	B1	/øndʒelikle/	
+öncesi	B2	/øndʒesi/	
+öncesine	B2	/øndʒesine/	
+önceydi	B1	/øndʒejdi/	
+önde	B2	/ønde/	
+önden	B2	/ønden/	
+öne	B1	/øne/	
+önem	B2	/ønem/	
+önemi	A2	/ønemi/	
+önemli	A1	/ønemli/	
+önemlidir	B2	/ønemlidiɾ/	
+önemlisi	B2	/ønemlisi/	
+önemsiz	B2	/ønemsiz/	
+öneririm	B2	/øneɾiɾim/	
+önümüzdeki	B1	/ønymyzdeki/	
+önünde	A2	/ønynde/	
+önünden	B2	/ønynden/	
+önüne	B1	/ønyne/	
+öp	B2	/øp/	
+öpücük	B1	/øpydʒyk/	
+ördek	B2	/øɾdek/	
+örnek	B1	/øɾnek/	
+örümcek	B2	/øɾymdʒek/	
+öte	B2	/øte/	
+ötede	B2	/øtede/	
+öteki	B2	/øteki/	
+ötesinde	B2	/øtesinde/	
+ötürü	B2	/øtyɾy/	
+öyle	A1	/øjle/	
+öylece	A2	/øjledʒe/	
+öyledir	B1	/øjlediɾ/	
+öylesin	B2	/øjlesin/	
+öylesine	B1	/øjlesine/	exceedingly, so much so
+öyleydi	B1	/øjlejdi/	
+öyleyim	B1	/øjlejim/	
+öyleyse	A1	/øjlejse/	
+öz	B2	/øz/	
+özel	A1	/øzel/	
+özellikle	A2	/øzellikle/	
+özgür	B1	/øzɡyɾ/	
+özgürlük	B1	/øzɡyɾlyk/	freedom, liberty
+özledim	B1	/øzledim/	
+özlüyorum	B2	/øzlyjoɾum/	
+özür	A1	/øzyɾ/	
+ücret	B2	/ydʒɾet/	
+ülke	B1	/ylke/	
+ülkede	B2	/ylkede/	
+ülkenin	B1	/ylkenin/	
+ülkeye	B2	/ylkeje/	
+ülkeyi	B2	/ylkeji/	
+ümit	B2	/ymit/	
+ün	B1	/yn/	
+üniversite	B1	/yniveɾsite/	
+üniversitede	B2	/yniveɾsitede/	
+üniversitesi	B2	/yniveɾsitesi/	
+üniversiteye	B2	/yniveɾsiteje/	
+ünlü	B1	/ynly/	
+ürkütücü	B2	/yɾkytydʒy/	
+üst	A2	/yst/	
+üste	B2	/yste/	
+üstelik	B1	/ystelik/	
+üstesinden	B1	/ystesinden/	
+üstü	B1	/ysty/	
+üstümden	B2	/ystymden/	
+üstüme	B2	/ystyme/	
+üstün	B2	/ystyn/	
+üstünde	A2	/ystynde/	
+üstündeki	B2	/ystyndeki/	
+üstünden	B2	/ystynden/	
+üstüne	A2	/ystyne/	
+üstünü	B2	/ystyny/	
+üvey	B2	/yvej/	
+üyeleri	B2	/yjeleɾi/	
+üyesi	B1	/yjesi/	
+üzere	A2	/yzeɾe/	
+üzereyim	B2	/yzeɾejim/	
+üzerimde	B2	/yzeɾimde/	
+üzerimden	B2	/yzeɾimden/	
+üzerime	B2	/yzeɾime/	
+üzerinde	A1	/yzeɾinde/	
+üzerindeki	B1	/yzeɾindeki/	
+üzerinden	B1	/yzeɾinden/	
+üzerine	A2	/yzeɾine/	
+üzgün	A2	/yzɡyn/	
+üzgünüm	A1	/yzɡynym/	
+üzgünüz	B2	/yzɡynyz/	
+üzücü	B1	/yzydʒy/	
+üzüldüm	B1	/yzyldym/	
+üzülme	B2	/yzylme/	
+üç	A1	/ytʃ/	
+üçlü	B2	/ytʃly/	
+üçü	B2	/ytʃy/	
+üçüncü	A2	/ytʃyndʒy/	
